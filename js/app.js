@@ -55,6 +55,23 @@
   var GUARDAR_ESPERA_MS = 1500;
   var guardarTimer = null;
 
+  /* Medición ANÓNIMA de uso (supabase/uso/01-tablas.sql): qué pantallas se
+     abren y cómo salen las sesiones, en conjunto. No lleva user_id ni
+     email; `sesion` es un número al azar de esta pestaña que no se guarda,
+     así que cambia al recargar y no sirve para seguir a nadie. Fire and
+     forget: nunca bloquea ni rompe la app, y no mide nada en local. */
+  var SESION_USO = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+  function registrarUso(dato) {
+    try {
+      if (!sb || MODO_LOCAL || !usuarioId) return;
+      var w = window.innerWidth;
+      dato.sesion = SESION_USO;
+      dato.dispositivo = w < 768 ? 'movil' : (w < 1200 ? 'tablet' : 'escritorio');
+      var r = sb.from('euskaraz_uso').insert(dato);
+      if (r && r.then) r.then(function () {}, function () {});
+    } catch (e) { /* medir no es motivo para romper nada */ }
+  }
+
   var LARGO_REPASO = 15;   // ejercicios por sesión de repaso mezclado
   var LARGO_VOCAB  = 14;   // palabras por sesión de repaso de vocabulario
   var ESCUCHAR_PRACTICA = 2;  // preguntas de escuchar que se cuelan en la práctica de una unidad
@@ -1492,6 +1509,8 @@
   function mostrar(nombre) {
     estado.pantalla = nombre;
     document.body.setAttribute('data-pantalla', nombre);
+    registrarUso({ tipo: 'pantalla', pantalla: nombre,
+      unidad: estado.unidad && estado.unidad.id != null ? String(estado.unidad.id) : null });
     for (var k in el.screens) {
       el.screens[k].hidden = (k !== nombre);
     }
@@ -5563,6 +5582,11 @@
       total = estado.total;
       ratio = total ? estado.primeras / total : 0;
     }
+
+    registrarUso({ tipo: 'resultado', modo: estado.modo,
+      pantalla: estado.subnivel ? String(estado.subnivel) : null,
+      unidad: u && u.id != null ? String(u.id) : null,
+      valor: Math.max(0, Math.min(100, Math.round(ratio * 100))) });
 
     // Los repasos no pertenecen a ninguna unidad, así que no marcan nada
     // como completado: solo te dicen cómo ha ido. Lo que sí han hecho,
