@@ -54,5 +54,21 @@ console.log('\nAcierto medio por unidad · modo (más difícil primero; mínimo 
 [...grupos].filter(([, g]) => g.n >= 3).sort((a, b) => a[1].suma / a[1].n - b[1].suma / b[1].n).slice(0, 15)
   .forEach(([k, g]) => console.log('  ' + k.padEnd(34) + String(Math.round(g.suma / g.n)).padStart(4) + '%   (' + g.n + ' sesiones)'));
 
+// Respuestas (solo hay datos desde que se desplegó la v154).
+const resp = filas.filter((f) => f.tipo === 'respuesta');
+if (resp.length) {
+  const falloPor = (titulo, clave, min) => {
+    const m = new Map();
+    for (const f of resp) { const k = clave(f); if (k == null) continue; const g = m.get(k) || { n: 0, mal: 0 }; g.n++; if (!f.acierto) g.mal++; m.set(k, g); }
+    console.log('\n' + titulo);
+    [...m].filter(([, g]) => g.n >= min).sort((a, b) => b[1].mal / b[1].n - a[1].mal / a[1].n).slice(0, 15)
+      .forEach(([k, g]) => console.log('  ' + String(k).padEnd(22) + String(Math.round(100 * g.mal / g.n)).padStart(4) + '% fallo   (' + g.mal + ' de ' + g.n + ')'));
+  };
+  console.log('\nRespuestas registradas: ' + resp.length);
+  falloPor('Fallo por tipo de ejercicio', (f) => f.ejercicio, 5);
+  falloPor('Fallo por grupo de ejercicios (mínimo 5 respuestas)', (f) => f.grupo, 5);
+  falloPor('Fallo por modo', (f) => f.modo, 5);
+}
+
 // Visitas por día.
 tabla('Visitas por día', cuenta(filas, (f) => f.creado.slice(0, 10)).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([d]) => [d, new Set(filas.filter((f) => f.creado.startsWith(d)).map((f) => f.sesion)).size]));

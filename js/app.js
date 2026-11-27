@@ -5320,6 +5320,12 @@
       if (ej && ej.__clave) anotar(ej.__clave, ok);
       if (!ok && ej && ej.__palabra) estado.falladas.push(ej.__palabra);
     }
+    // Medición anónima: qué tipo de ejercicio y qué grupo se acierta o falla.
+    if (ej) registrarUso({ tipo: 'respuesta', modo: estado.modo,
+      ejercicio: ej.__escuchar ? 'escuchar' : (ej.tipo === 'opcion' && ej.teclea ? 'teclear' : String(ej.tipo || '')),
+      grupo: ej.__clave && ej.__clave.indexOf('g:') === 0 ? ej.__clave.slice(2) : null,
+      unidad: estado.unidad && estado.unidad.id != null ? String(estado.unidad.id) : null,
+      acierto: !!ok });
     registrar(ok);
     if (ok && ej && !ej.__escuchar) {
       var audio = audioDeRespuesta(ej);
