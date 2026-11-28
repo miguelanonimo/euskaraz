@@ -276,7 +276,7 @@
     },
     {
       "titulo": "«No quiero ir»: ez dut joan nahi",
-      "cuerpo": "Para negar con <i>nahi</i> y <i>behar</i> no hace falta nada nuevo: es el salto del auxiliar de la séptima unidad. El <b>ez</b> se lleva el auxiliar al principio, y lo demás se queda detrás, en su orden:\n\n<b>joan nahi dut</b> — Quiero ir.\n<b>ez dut joan nahi</b> — No quiero ir.\n\n<b>lan egin behar dut</b> — Tengo que trabajar.\n<b>ez dut lan egin behar</b> — No tengo que trabajar.\n\nLo que no se separa es la pareja del verbo con <i>nahi</i>: van juntos y en ese orden, <i>joan nahi</i>. El tropiezo de quien viene del castellano es copiar «no quiero ir» palabra por palabra: «ez nahi dut joan». En euskera el <i>ez</i> y el auxiliar van pegados, y <i>nahi</i> espera al final.\n\nSi no hay otro verbo, igual:\n\n<b>ez dut nahi</b> — No quiero.\n\nY <i>ezin</i>, que ya lleva la negación dentro, va con el orden que viste: <b>ezin dut joan</b>.",
+      "cuerpo": "Para negar con <i>nahi</i> y <i>behar</i> no hace falta nada nuevo: es el salto del auxiliar de la séptima unidad. El <b>ez</b> se lleva el auxiliar al principio, y lo demás se queda detrás, en su orden:\n\n<b>joan nahi dut</b> — Quiero ir.\n<b>ez dut joan nahi</b> — No quiero ir.\n\n<b>lan egin behar dut</b> — Tengo que trabajar.\n<b>ez dut lan egin behar</b> — No tengo que trabajar.\n\nLo que no se separa es la pareja del verbo con <i>nahi</i>: van juntos y en ese orden, <i>joan nahi</i>. El tropiezo de quien viene del castellano es copiar «no quiero ir» palabra por palabra: «ez nahi dut joan». En euskera el <i>ez</i> y el auxiliar van pegados, y <i>nahi</i> espera al final.\n\nSi no hay otro verbo, igual:\n\n<b>ez dut nahi</b> — No quiero.",
       "ejemplos": [
         {
           "eu": "joan nahi dut",
@@ -284,9 +284,9 @@
           "audio": "unidades/u8/joan-nahi-dut.mp3"
         },
         {
-          "eu": "ezin dut joan",
-          "es": "No puedo ir.",
-          "audio": "unidades/u8/ezin-dut-joan.mp3"
+          "eu": "ez dut joan nahi",
+          "es": "No quiero ir.",
+          "audio": "unidades/u8/ez-dut-joan-nahi.mp3"
         }
       ],
       "subnivel": "8.4"
