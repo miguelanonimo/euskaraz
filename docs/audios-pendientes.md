@@ -1,6 +1,29 @@
 # Audios pendientes — para Miguel
 
-## Lo último · Fichas nuevas de noviembre de 2026 (v138 a v149): 150 frases sin audio
+## Lo último · Repaso con Zubiri, lote 1 (28/11/2026): 3 frases y 3 palabras
+
+Ric ha repasado las fichas contra la gramática de Zubiri. La corrección más
+importante es del 8.4: con «ahal» y «ezin» el auxiliar es el del verbo, así que
+«joan ahal naiz» y «ezin naiz joan» (el Hiztegi Batua marca «*ezin du etorri»).
+Los audios viejos de «Joan ahal dut» y «ezin dut joan» ya no se usan en ninguna ficha.
+
+Frases de ficha (las encuentra `node generar-cuerpos.mjs`, como siempre):
+
+| Tema | Frase | Traducción |
+|---|---|---|
+| 8.4 | joan ahal naiz | Puedo ir |
+| 8.4 | ezin naiz joan | No puedo ir |
+| 8.4 | ezin dut jan | No puedo comer |
+
+Palabras nuevas del Diccionario (las encuentra `node generar-faltantes.mjs`):
+
+| Unidad | Palabra | Traducción |
+|---|---|---|
+| 1 | erlojua | el reloj |
+| 1 | arrazoia | la razón |
+| 4 | dauzkat | tengo (varias cosas) |
+
+## Antes · Fichas nuevas de noviembre de 2026 (v138 a v149): 150 frases sin audio
 
 Ric y Claude repasaron la gramática del curso contra los «Errores típicos» de la
 *Gramática didáctica* de Zubiri y salieron veinticinco fichas nuevas, y otras cuatro

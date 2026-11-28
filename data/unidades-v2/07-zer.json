@@ -294,7 +294,7 @@
     {
       "subnivel": "7.3",
       "titulo": "Un día entero, de la cama a la cama",
-      "cuerpo": "Con el mecanismo que acabas de aprender puedes contar tu día. Estos son los verbos que hacen falta, en el orden en que pasan:\n\n<b>esnatu</b> — despertarse\n<b>jaiki</b> — levantarse (salir de la cama)\n<b>dutxatu</b> — ducharse\n<b>jantzi</b> — vestirse\n<b>gosaldu</b> — desayunar\n<b>bazkaldu</b> — comer al mediodía\n<b>afaldu</b> — cenar\n<b>lo egin</b> — dormir\n\nCasi todos son de los que no llevan objeto, así que el auxiliar es <i>izan</i>, no <i>ukan</i>: <b>jaikitzen naiz</b>, no «jaikitzen dut».\n\nY dos más de la casa, que caen en la misma rutina:\n\n<b>garbitu</b> — limpiar\n<b>etxeko lanak</b> — las tareas de casa\n\n<i>Etxeko lanak</i> es transparente si lo abres: <b>etxe</b> + <b>-ko</b> (de) + <b>lanak</b> (los trabajos). Los trabajos de la casa. Ojo, que en el colegio significa además los deberes.",
+      "cuerpo": "Con el mecanismo que acabas de aprender puedes contar tu día. Estos son los verbos que hacen falta, en el orden en que pasan:\n\n<b>esnatu</b> — despertarse\n<b>jaiki</b> — levantarse (salir de la cama)\n<b>dutxatu</b> — ducharse\n<b>jantzi</b> — vestirse\n<b>gosaldu</b> — desayunar\n<b>bazkaldu</b> — comer al mediodía\n<b>afaldu</b> — cenar\n<b>lo egin</b> — dormir\n\nAquí la pregunta de siempre, «¿lleva objeto?», no basta: ninguno tiene un objeto a la vista. Así que estos se aprenden con su auxiliar.\n\nLos cuatro primeros van con <i>izan</i>: <b>jaikitzen naiz</b>, <i>esnatzen naiz</i>, <i>dutxatzen naiz</i>, <i>janzten naiz</i>.\n\nLas comidas y el sueño, con <i>ukan</i>: <i>gosaltzen dut</i>, <i>bazkaltzen dut</i>, <i>afaltzen dut</i>, <i>lo egiten dut</i>.\n\nCon las comidas oirás también <i>naiz</i> (<i>gosaltzen naiz</i>), y el diccionario de Euskaltzaindia acepta las dos. Aquí usamos <i>dut</i>, que es la que pone primero.\n\nY dos más de la casa, que caen en la misma rutina:\n\n<b>garbitu</b> — limpiar\n<b>etxeko lanak</b> — las tareas de casa\n\n<i>Etxeko lanak</i> es transparente si lo abres: <b>etxe</b> + <b>-ko</b> (de) + <b>lanak</b> (los trabajos). Los trabajos de la casa. Ojo, que en el colegio significa además los deberes.",
       "ejemplos": [
         {
           "eu": "goizean jaikitzen naiz",
@@ -3040,6 +3040,78 @@
           ],
           "correcta": 0,
           "explicacion": "gosaldu = desayunar."
+        }
+      ]
+    },
+    {
+      "id": "u7-g52",
+      "subnivel": "7.3",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Duermo bien. → ____",
+          "opciones": [
+            "Ondo lo egiten naiz",
+            "Ondo lo egiten dut",
+            "Ondo lo naiz",
+            "Ondo lo egiten da"
+          ],
+          "correcta": 1,
+          "explicacion": "Como todos los verbos con «egin», «lo egin» va con dut."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Por la mañana me ducho. → Goizean ____",
+          "opciones": [
+            "dutxatzen naiz",
+            "dutxatzen dut",
+            "dutxatu nago",
+            "dutxatzen da"
+          ],
+          "correcta": 0,
+          "explicacion": "«Dutxatu» va con naiz: te duchas tú."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Ceno en casa. → Etxean ____",
+          "opciones": [
+            "afaria dut",
+            "afaltzen dute",
+            "afaldu nago",
+            "afaltzen dut"
+          ],
+          "correcta": 3,
+          "explicacion": "El verbo de cenar es «afaldu», en -t(z)en y con su auxiliar: afaltzen dut.",
+          "teclea": false
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "De estos verbos, ¿cuál va con naiz?",
+          "opciones": [
+            "lo egin",
+            "jaiki",
+            "lan egin",
+            "hitz egin"
+          ],
+          "correcta": 1,
+          "explicacion": "«Jaiki» va con naiz (jaikitzen naiz). Los de «egin» van con dut."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿Por qué «lo egiten dut» lleva dut, si no se ve ningún objeto?",
+          "opciones": [
+            "Porque es pasado",
+            "Porque «lo egin» va siempre con dut, como todos los de egin",
+            "Porque es plural",
+            "Porque lleva «lo»"
+          ],
+          "correcta": 1,
+          "explicacion": "Con estos verbos la pregunta del objeto no basta: se aprenden con su auxiliar."
         }
       ]
     },

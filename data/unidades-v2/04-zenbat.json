@@ -10,7 +10,7 @@
       "id": "4.1",
       "titulo_eu": "Bat, bi, hiru",
       "titulo": "Números del 1 al 20",
-      "resumen": "Y por qué el euskera cuenta de veinte en veinte."
+      "resumen": "Los diez que hay que saberse, del once al veinte, y el nombre sin artículo detrás."
     },
     {
       "id": "4.2",
@@ -52,7 +52,7 @@
   "gramatica": [
     {
       "titulo": "Del uno al diez, que es lo que hay que saberse",
-      "cuerpo": "Estos diez no salen de ninguna regla: hay que aprendérselos, y con ellos se construye todo lo demás.\n\n<b>bat</b> — 1\n<b>bi</b> — 2\n<b>hiru</b> — 3\n<b>lau</b> — 4\n<b>bost</b> — 5\n<b>sei</b> — 6\n<b>zazpi</b> — 7\n<b>zortzi</b> — 8\n<b>bederatzi</b> — 9\n<b>hamar</b> — 10\n\nTres avisos que ahorran disgustos:\n\n<b>bat</b> no es solo «uno». Es también el artículo «un/una», y va <b>detrás</b> del nombre: <i>lagun bat</i>, un amigo o una amiga.\n<b>bi</b> es el único número que puede ir delante o detrás: <i>bi lagun</i> y <i>lagun bi</i> valen las dos. Los demás van <b>siempre delante</b> — <i>hiru lagun</i>, nunca «lagun hiru».\n<b>sei</b> se pronuncia con <b>s</b> clara, como en castellano «seis», no con «sh».\n\nY lo importante para lo que viene: <b>detrás de un número, el sustantivo va sin artículo y en singular</b>. Se dice <i>hiru lagun</i>, tres amigos. Con la <b>-ak</b> puesta, <i>hiru lagunak</i>, ya no cuentas: dices «<b>los</b> tres amigos». Esa diferencia tiene su ficha al final del tema.",
+      "cuerpo": "Estos diez no salen de ninguna regla: hay que aprendérselos, y con ellos se construye todo lo demás.\n\n<b>bat</b> — 1\n<b>bi</b> — 2\n<b>hiru</b> — 3\n<b>lau</b> — 4\n<b>bost</b> — 5\n<b>sei</b> — 6\n<b>zazpi</b> — 7\n<b>zortzi</b> — 8\n<b>bederatzi</b> — 9\n<b>hamar</b> — 10\n\nDos avisos que ahorran disgustos:\n\n<b>bat</b> no es solo «uno». Es también el artículo «un/una», y va <b>detrás</b> del nombre: <i>lagun bat</i>, un amigo o una amiga.\n<b>bi</b> es el único número que puede ir delante o detrás: <i>bi lagun</i> y <i>lagun bi</i> valen las dos. Los demás van <b>siempre delante</b> — <i>hiru lagun</i>, nunca «lagun hiru».\n\nY lo importante para lo que viene: <b>detrás de un número, el sustantivo va sin artículo y en singular</b>. Se dice <i>hiru lagun</i>, tres amigos. Con la <b>-ak</b> puesta, <i>hiru lagunak</i>, ya no cuentas: dices «<b>los</b> tres amigos». Esa diferencia tiene su ficha al final del tema.",
       "ejemplos": [
         {
           "eu": "lagun bat",
@@ -82,12 +82,6 @@
           "audio": "unidades/u4/hamaika-lagun-2.mp3"
         }
       ],
-      "subnivel": "4.1"
-    },
-    {
-      "titulo": "El sistema es de base veinte",
-      "cuerpo": "El euskera cuenta de veinte en veinte, como el francés con <i>quatre-vingts</i> pero llevado hasta el final:\n\n<b>hogei</b> (20)\n<b>berrogei</b> (40) = dos veintes\n<b>hirurogei</b> (60) = tres veintes\n<b>laurogei</b> (80) = cuatro veintes\n\nY 35 es <i>hogeita hamabost</i>: «veinte y quince». No hace falta que lo domines ahora, pero conviene saber por qué los números altos suenan tan largos.",
-      "ejemplos": [],
       "subnivel": "4.1"
     },
     {
@@ -121,7 +115,7 @@
     },
     {
       "titulo": "La -k del ergativo",
-      "cuerpo": "Esta es la idea más rara del euskera para un hispanohablante, y la más importante. Merece la pena entenderla despacio.\n\nEl sujeto lleva la marca <b>-k</b> solo cuando el verbo tiene complemento directo:\n\n<i>Ni ikaslea <b>naiz</b>.</i> → sin -k, porque «ser» no lleva objeto\n<i><b>Nik</b> txakurra <b>dut</b>.</i> → con -k, porque tengo <i>algo</i>\n\nDicho de otra forma: quien <b>hace</b> algo a algo lleva -k. Quien simplemente <b>es</b> o <b>está</b>, no.\n\nEn castellano el sujeto es siempre igual y no marcas nada. En euskera tienes que decidir cada vez. Al principio se falla mucho, y es completamente normal: es una categoría que tu lengua materna no tiene.\n\n<b>Por qué esta se resiste más que otras</b>\n\nHay tres cosas jugando en contra a la vez, y conviene saberlo para no frustrarse:\n\n<b>Casi no se oye.</b> Es una sola consonante al final, sin acento. En una frase rápida se pierde.\n<b>No hace falta para entender.</b> El auxiliar ya dice quién hace qué, así que quitarla no impide que te entiendan.\n<b>Tu idioma resuelve lo mismo sin ella.</b> El castellano no tiene caso, así que llegas con un sistema completo que no la necesita.\n\nTraducido: <b>esta marca no se pega por oírla mucho</b>. Hay que fijarse en ella a propósito, y practicarla produciéndola, no solo reconociéndola. Por eso los ejercicios de este tema te van a hacer elegir entre dos frases casi idénticas.\n\n<b>La pregunta que lo resuelve siempre</b>\n\nAntes de poner el sujeto, pregúntate: <b>¿hay algo a lo que se le hace la acción?</b>\n\nSí → el sujeto lleva <b>-k</b>, y el verbo es de la familia <i>dut</i>.\nNo → el sujeto va limpio, y el verbo es <i>naiz</i> o <i>nago</i>.\n\n<i>Ni</i> · <i>zu</i> · <i>hura</i> — sin objeto\n<b>Nik</b> · <b>zuk</b> · <b>hark</b> — con objeto",
+      "cuerpo": "Esta es la idea más rara del euskera para un hispanohablante, y la más importante. Merece la pena entenderla despacio.\n\nEl sujeto lleva la marca <b>-k</b> solo cuando el verbo tiene complemento directo:\n\n<i>Ni ikaslea <b>naiz</b>.</i> → sin -k, porque «ser» no lleva objeto\n<i><b>Nik</b> txakurra <b>dut</b>.</i> → con -k, porque tengo <i>algo</i>\n\nDicho de otra forma: quien <b>hace</b> algo a algo lleva -k. Quien simplemente <b>es</b> o <b>está</b>, no.\n\nEn castellano el sujeto es siempre igual y no marcas nada. En euskera tienes que decidir cada vez. Al principio se falla mucho, y es completamente normal: es una categoría que tu lengua materna no tiene.\n\n<b>Por qué esta se resiste más que otras</b>\n\nHay tres cosas jugando en contra a la vez, y conviene saberlo para no frustrarse:\n\n<b>Casi no se oye.</b> Es una sola consonante al final, sin acento. En una frase rápida se pierde.\n<b>No hace falta para entender.</b> El auxiliar ya dice quién hace qué, así que quitarla no impide que te entiendan.\n<b>Tu idioma resuelve lo mismo sin ella.</b> El castellano no tiene caso, así que llegas con un sistema completo que no la necesita.\n\nTraducido: <b>esta marca no se pega por oírla mucho</b>. Hay que fijarse en ella a propósito, y practicarla produciéndola, no solo reconociéndola. Por eso los ejercicios de este tema te van a hacer elegir entre dos frases casi idénticas.\n\n<b>La pregunta que lo resuelve siempre</b>\n\nAntes de poner el sujeto, pregúntate: <b>¿hay algo a lo que se le hace la acción?</b>\n\nSí → el sujeto lleva <b>-k</b>, y el verbo es de la familia <i>dut</i>.\nNo → el sujeto va limpio, y el verbo es <i>naiz</i> o <i>nago</i>.\n\nMás adelante verás frases en las que el objeto no se nombra, como <i>nik lan egiten dut</i>, trabajo. Ahí manda el verbo: si es de la familia de <i>dut</i>, quien lo hace lleva <b>-k</b>, aunque no veas el objeto.\n\n<i>Ni</i> · <i>zu</i> · <i>hura</i> — sin objeto\n<b>Nik</b> · <b>zuk</b> · <b>hark</b> — con objeto",
       "ejemplos": [
         {
           "eu": "ni Bilbokoa naiz",
@@ -373,7 +367,7 @@
     },
     {
       "titulo": "Seguir contando: de veinte en veinte",
-      "cuerpo": "Al empezar la unidad viste que el euskera cuenta en base veinte. Aquí está el resto de la escalera, y una vez ves el patrón ya no hay que memorizar nada:\n\n<b>hogei</b> (20) · <b>berrogei</b> (40) · <b>hirurogei</b> (60) · <b>laurogei</b> (80)\n\nSon «un veinte, dos veintes, tres veintes, cuatro veintes». Y las decenas intermedias son ese número más diez:\n\n<b>hogeita hamar</b> (30) — veinte y diez\n<b>berrogeita hamar</b> (50) — cuarenta y diez\n<b>hirurogeita hamar</b> (70) · <b>laurogeita hamar</b> (90)\n\nAhora lo importante: <b>desmontar uno de verdad</b>, despacio, porque es lo único que hace falta entender.\n\n<b>71 · hirurogeita hamaika</b>\n<i>hirurogei</i> (tres veintes = 60) + <i>ta</i> (y) + <i>hamaika</i> (11) → 60 + 11 = <b>71</b>\n\n<b>54 · berrogeita hamalau</b>\n<i>berrogei</i> (dos veintes = 40) + <i>ta</i> (y) + <i>hamalau</i> (14) → 40 + 14 = <b>54</b>\n\nFíjate en que el segundo trozo <b>nunca pasa de 19</b>. Por eso necesitabas el once al diecinueve antes de llegar aquí: son las piezas que rellenan el hueco entre veintena y veintena.\n\nY ese <b>-ta</b> es simplemente <i>eta</i> (y) pegada y acortada. «Sesenta y once». No hay más truco.\n\n<b>El francés hace lo mismo, a medias.</b> Dice <i>soixante-dix</i> (sesenta-diez) para 70 y <i>quatre-vingts</i> (cuatro veintes) para 80. Pero solo a partir de 60: hasta ahí cuenta de diez en diez como nosotros. El euskera lo lleva desde el principio y hasta el final. Nadie sabe con seguridad si el francés lo tomó de aquí, de otra lengua anterior al latín, o si salió por su cuenta — pero la coincidencia geográfica es difícil de ignorar.\n\nPara salir de la escalera: <b>ehun</b> (100) y <b>mila</b> (1000).",
+      "cuerpo": "El euskera cuenta de veinte en veinte. Una vez ves el patrón, ya no hay que memorizar nada:\n\n<b>hogei</b> (20) · <b>berrogei</b> (40) · <b>hirurogei</b> (60) · <b>laurogei</b> (80)\n\nSon «un veinte, dos veintes, tres veintes, cuatro veintes». Y las decenas intermedias son ese número más diez:\n\n<b>hogeita hamar</b> (30) — veinte y diez\n<b>berrogeita hamar</b> (50) — cuarenta y diez\n<b>hirurogeita hamar</b> (70) · <b>laurogeita hamar</b> (90)\n\nAhora lo importante: <b>desmontar uno de verdad</b>, despacio, porque es lo único que hace falta entender.\n\n<b>71 · hirurogeita hamaika</b>\n<i>hirurogei</i> (tres veintes = 60) + <i>ta</i> (y) + <i>hamaika</i> (11) → 60 + 11 = <b>71</b>\n\n<b>54 · berrogeita hamalau</b>\n<i>berrogei</i> (dos veintes = 40) + <i>ta</i> (y) + <i>hamalau</i> (14) → 40 + 14 = <b>54</b>\n\nFíjate en que el segundo trozo <b>nunca pasa de 19</b>. Por eso necesitabas el once al diecinueve antes de llegar aquí: son las piezas que rellenan el hueco entre veintena y veintena.\n\nY ese <b>-ta</b> es simplemente <i>eta</i> (y) pegada y acortada. «Sesenta y once». No hay más truco.\n\n<b>El francés hace lo mismo, a medias.</b> Dice <i>soixante-dix</i> (sesenta-diez) para 70 y <i>quatre-vingts</i> (cuatro veintes) para 80. Pero solo a partir de 60: hasta ahí cuenta de diez en diez como nosotros. El euskera lo lleva desde el principio y hasta el final. Nadie sabe con seguridad si el francés lo tomó de aquí, de otra lengua anterior al latín, o si salió por su cuenta — pero la coincidencia geográfica es difícil de ignorar.\n\nPara salir de la escalera: <b>ehun</b> (100) y <b>mila</b> (1000).",
       "ejemplos": [
         {
           "eu": "hirurogeita hamaika",
@@ -419,7 +413,7 @@
     {
       "subnivel": "4.3",
       "titulo": "Los ordinales: el número más «-garren»",
-      "cuerpo": "Ya sabes contar. Para decir «el primero, la segunda, el tercero» solo hace falta una pieza que se pega detrás del número: <b>-garren</b>. Y luego la <b>-a</b> del artículo, como en todo lo demás.\n\nAquí están los doce primeros, que es lo que se usa a diario — plantas, meses, turnos, capítulos:\n\n<b>1. lehena</b> — el primero, la primera\n<b>2. bigarrena</b> — el segundo, la segunda\n<b>3. hirugarrena</b> — el tercero, la tercera\n<b>4. laugarrena</b>\n<b>5. bosgarrena</b>\n<b>6. seigarrena</b>\n<b>7. zazpigarrena</b>\n<b>8. zortzigarrena</b>\n<b>9. bederatzigarrena</b>\n<b>10. hamargarrena</b>\n<b>11. hamaikagarrena</b>\n<b>12. hamabigarrena</b>\n<b>azkena</b> — el último, la última\n\nY ahora fíjate en una cosa: <b>los dos extremos de la serie son justo los que se escapan de la regla</b>.\n\n<b>El primero</b> no es «batgarrena» sino <b>lehena</b> (también <i>lehenengoa</i>). Es la excepción de siempre, la misma que en castellano hace «primero» y no «unoero».\n\n<b>El último</b> es <b>azkena</b>, y no se construye con ningún número. Tiene su lógica si lo piensas: «último» no es un puesto fijo, depende de cuántos haya. En una fila de tres, el tercero y el último son el mismo; en una de diez, no. Por eso necesita palabra propia.\n\nEntre esos dos, todo va con <i>-garren</i>. Con un solo detalle: <i>bost</i> pierde la t, <b>bosgarrena</b>. Oirás también <i>bostgarrena</i>, sobre todo en Bizkaia y Gipuzkoa, pero en batua se escribe sin t.\n\n<b>Y una cosa que conviene tener presente desde ya.</b> Habrás notado que arriba pone «el segundo, la segunda» para una sola palabra. No es por escribir de más: <b>en euskera esa distinción no existe</b>. <i>Bigarrena</i> es las dos cosas, y solo el contexto —o nada— dice de quién hablas. Lo mismo pasa con <i>laguna</i> (el amigo o la amiga) y con <i>irakaslea</i> (el profesor o la profesora). No hay que elegir, y no se te va a olvidar el género de nada, porque no hay ninguno.",
+      "cuerpo": "Ya sabes contar. Para decir «el primero, la segunda, el tercero» solo hace falta una pieza que se pega detrás del número: <b>-garren</b>. Y luego la <b>-a</b> del artículo, como en todo lo demás.\n\nAquí están los doce primeros, que es lo que se usa a diario — plantas, meses, turnos, capítulos:\n\n<b>1. lehena</b> — el primero, la primera\n<b>2. bigarrena</b> — el segundo, la segunda\n<b>3. hirugarrena</b> — el tercero, la tercera\n<b>4. laugarrena</b>\n<b>5. bosgarrena</b>\n<b>6. seigarrena</b>\n<b>7. zazpigarrena</b>\n<b>8. zortzigarrena</b>\n<b>9. bederatzigarrena</b>\n<b>10. hamargarrena</b>\n<b>11. hamaikagarrena</b>\n<b>12. hamabigarrena</b>\n<b>azkena</b> — el último, la última\n\nY ahora fíjate en una cosa: <b>los dos extremos de la serie son justo los que se escapan de la regla</b>.\n\n<b>El primero</b> no es «batgarrena» sino <b>lehena</b> (también <i>lehenengoa</i>). Es la excepción de siempre, la misma que en castellano hace «primero» y no «unoero».\n\n<b>El último</b> es <b>azkena</b>, y no se construye con ningún número. Tiene su lógica si lo piensas: «último» no es un puesto fijo, depende de cuántos haya. En una fila de tres, el tercero y el último son el mismo; en una de diez, no. Por eso necesita palabra propia.\n\nEntre esos dos, todo va con <i>-garren</i>. Con un solo detalle: <i>bost</i> pierde la t, <b>bosgarrena</b>. Oirás también <i>bostgarrena</i>, sobre todo en Bizkaia y Gipuzkoa, pero en batua se escribe sin t.\n\nY cuando va delante de un nombre, el ordinal pierde la <b>-a</b>, y el artículo se lo queda el nombre: <b>hirugarren solairua</b>, la tercera planta; <i>bigarren kalea</i>, la segunda calle. La <b>-a</b> solo la lleva cuando va solo: <i>bigarrena naiz</i>, soy el segundo.\n\n<b>Y una cosa que conviene tener presente desde ya.</b> Habrás notado que arriba pone «el segundo, la segunda» para una sola palabra. No es por escribir de más: <b>en euskera esa distinción no existe</b>. <i>Bigarrena</i> es las dos cosas, y solo el contexto —o nada— dice de quién hablas. Lo mismo pasa con <i>laguna</i> (el amigo o la amiga) y con <i>irakaslea</i> (el profesor o la profesora). No hay que elegir, y no se te va a olvidar el género de nada, porque no hay ninguno.",
       "ejemplos": [
         {
           "eu": "bigarrena naiz",
@@ -463,7 +457,7 @@
     {
       "subnivel": "4.5",
       "titulo": "Hay dos maneras de decir «tengo»",
-      "cuerpo": "Ya tienes <b>dut</b>, de <i>ukan</i>. Pues existe otra manera, y en la calle se oye tanto o más. Viene del verbo <b>eduki</b>, y este sí se conjuga entero y sin sorpresas:\n\n<b>nik daukat</b> — yo tengo\n<b>zuk daukazu</b> — tú tienes\n<b>hark dauka</b> — él tiene, ella tiene\n<b>guk daukagu</b> — nosotros tenemos, nosotras tenemos\n<b>zuek daukazue</b> — vosotros tenéis, vosotras tenéis\n<b>haiek daukate</b> — ellos tienen, ellas tienen\n\nFíjate en que todas empiezan por <b>dauka-</b> y solo cambia el final. Y en que quien tiene lleva la <b>-k</b> del ergativo que acabas de ver: <i>ni<b>k</b></i>, <i>zu<b>k</b></i>, <i>har<b>k</b></i>, <i>gu<b>k</b></i>. <i>Zuek</i> y <i>haiek</i> ya la llevan puesta de serie.\n\nPara las cosas del día a día, <i>dut</i> y <i>daukat</i> se usan casi indistintamente:\n\n<b>Kotxe bat dut.</b> = <b>Kotxe bat daukat.</b> — Tengo un coche.\n\nNo tienes que elegir: reconoce las dos y usa la que te salga.",
+      "cuerpo": "Ya tienes <b>dut</b>, de <i>ukan</i>. Pues existe otra manera, y en la calle se oye tanto o más. Viene del verbo <b>eduki</b>, y se conjuga entero:\n\n<b>nik daukat</b> — yo tengo\n<b>zuk daukazu</b> — tú tienes\n<b>hark dauka</b> — él tiene, ella tiene\n<b>guk daukagu</b> — nosotros tenemos, nosotras tenemos\n<b>zuek daukazue</b> — vosotros tenéis, vosotras tenéis\n<b>haiek daukate</b> — ellos tienen, ellas tienen\n\nFíjate en que todas empiezan por <b>dauka-</b> y solo cambia el final. Y en que quien tiene lleva la <b>-k</b> del ergativo que acabas de ver: <i>ni<b>k</b></i>, <i>zu<b>k</b></i>, <i>har<b>k</b></i>, <i>gu<b>k</b></i>. <i>Zuek</i> y <i>haiek</i> ya la llevan puesta de serie.\n\nY cuando tienes varias cosas entra una <b>z</b>, igual que <i>dut</i> pasaba a <i>ditut</i>: <i>dauzkat, dauzkazu, dauzka, dauzkagu, dauzkazue, dauzkate</i>.\n\nPara las cosas del día a día, <i>dut</i> y <i>daukat</i> se usan casi indistintamente:\n\n<b>Kotxe bat dut.</b> = <b>Kotxe bat daukat.</b> — Tengo un coche.\n\nNo tienes que elegir: reconoce las dos y usa la que te salga.",
       "ejemplos": [
         {
           "eu": "nik txakur bat daukat",
@@ -1363,6 +1357,13 @@
       "audio": "unidades/u4/nork.mp3",
       "categoria": "otros",
       "subnivel": "4.7"
+    },
+    {
+      "eu": "dauzkat",
+      "es": "tengo (varias cosas), con «eduki»",
+      "nota": "Con una sola cosa, «daukat».",
+      "categoria": "verbo",
+      "subnivel": "4.5"
     }
   ],
   "ejercicios": [
@@ -5220,6 +5221,77 @@
         }
       ],
       "subnivel": "4.3"
+    },
+    {
+      "id": "u4-g74",
+      "subnivel": "4.3",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "La tercera planta → ____",
+          "opciones": [
+            "hirugarrena solairua",
+            "hirugarren solairua",
+            "solairu hirugarrena",
+            "hiru solairua"
+          ],
+          "correcta": 1,
+          "explicacion": "Delante del nombre, el ordinal va sin -a; el artículo se lo queda el nombre."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "La segunda calle → ____",
+          "opciones": [
+            "bigarren kalea",
+            "bigarrena kalea",
+            "kale bigarrena",
+            "bi kalea"
+          ],
+          "correcta": 0,
+          "explicacion": "Igual que «hirugarren solairua»: el ordinal delante y sin -a."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Soy el segundo. → ____ naiz.",
+          "opciones": [
+            "Bigarren",
+            "Bi",
+            "Bigarrena",
+            "Bigarrenak"
+          ],
+          "correcta": 2,
+          "explicacion": "Cuando el ordinal va solo, lleva su -a."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "«Hiru solairua» y «hirugarren solairua» no son lo mismo. ¿Qué es la segunda?",
+          "opciones": [
+            "Tres plantas",
+            "La tercera planta",
+            "Las tres plantas",
+            "La planta tres veces"
+          ],
+          "correcta": 1,
+          "explicacion": "«Hiru» cuenta; «hirugarren» dice el orden."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿En cuál de estas el ordinal lleva bien su -a?",
+          "opciones": [
+            "hirugarrena solairua da",
+            "bigarrena kalea",
+            "hirugarrena naiz",
+            "laugarrena etxea"
+          ],
+          "correcta": 2,
+          "explicacion": "Solo cuando va solo, sin nombre detrás: «hirugarrena naiz», soy el tercero."
+        }
+      ]
     },
     {
       "id": "u4-g52",
