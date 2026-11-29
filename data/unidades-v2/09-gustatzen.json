@@ -230,7 +230,7 @@
     },
     {
       "titulo": "«Gustatu», y de qué suele gustar uno",
-      "cuerpo": "La forma de diccionario es <b>gustatu</b> (gustar), aunque en la práctica siempre la verás trabajando: <i>gustatzen zait</i>.\n\nY estas cuatro son las que más salen al hablar de gustos, porque sirven para cualquier cosa:\n\n<b>janaria</b> — la comida (en general)\n<b>edaria</b> — la bebida\n<b>gauza</b> — la cosa\n<b>guztia</b> — todo\n\n<i>Janaria</i> y <i>edaria</i> se explican solas si te fijas: llevan dentro <b>jan</b> (comer) y <b>edan</b> (beber), los dos verbos que llegan en la séptima unidad. Lo comido y lo bebido.\n\n<b>Gauza</b> es la palabra comodín para lo que no sabes nombrar todavía —y al principio son muchas—:\n\n<b>gauza hau gustatzen zait</b> — Me gusta esta cosa.\n\nY <b>guztia</b> es «todo», que te saca de cualquier apuro cuando no quieres detallar:\n\n<b>guztia gustatzen zait</b> — Me gusta todo.\n\nY hay otra palabra para exactamente lo mismo, que conviene conocer desde ya:\n\n<b>dena</b> — todo\n\nLas dos son correctas, y aquí son intercambiables:\n\n<b>dena gustatzen zait</b> — Me gusta todo.\n\nLa diferencia es de costumbre, no de corrección: <b>guzti</b> suele ir pegado a un nombre —<i>egun guztia</i> (todo el día)—, mientras que <b>dena</b> va suelto. Así que cuando «todo» va solo, como aquí, lo que más oirás es <b>dena</b>. En la última unidad volverá en plural: <b>denak</b>, «todos».",
+      "cuerpo": "La forma de diccionario es <b>gustatu</b> (gustar), aunque en la práctica siempre la verás trabajando: <i>gustatzen zait</i>.\n\nY estas cuatro son las que más salen al hablar de gustos, porque sirven para cualquier cosa:\n\n<b>janaria</b> — la comida (en general)\n<b>edaria</b> — la bebida\n<b>gauza</b> — la cosa\n<b>guztia</b> — todo\n\n<i>Janaria</i> y <i>edaria</i> se explican solas si te fijas: llevan dentro <b>jan</b> (comer) y <b>edan</b> (beber), los dos verbos que ya aprendiste. Lo comido y lo bebido.\n\n<b>Gauza</b> es la palabra comodín para lo que no sabes nombrar todavía —y al principio son muchas—:\n\n<b>gauza hau gustatzen zait</b> — Me gusta esta cosa.\n\nY <b>guztia</b> es «todo», que te saca de cualquier apuro cuando no quieres detallar:\n\n<b>guztia gustatzen zait</b> — Me gusta todo.\n\nY hay otra palabra para exactamente lo mismo, que conviene conocer desde ya:\n\n<b>dena</b> — todo\n\nLas dos son correctas, y aquí son intercambiables:\n\n<b>dena gustatzen zait</b> — Me gusta todo.\n\nLa diferencia es de costumbre, no de corrección: <b>guzti</b> suele ir pegado a un nombre —<i>egun guztia</i> (todo el día)—, mientras que <b>dena</b> va suelto. Así que cuando «todo» va solo, como aquí, lo que más oirás es <b>dena</b>. En la última unidad volverá en plural: <b>denak</b>, «todos».",
       "ejemplos": [
         {
           "eu": "janaria gustatzen zait",
@@ -249,6 +249,28 @@
         }
       ],
       "subnivel": "9.1"
+    },
+    {
+      "titulo": "«He visto», «he comprado»: la forma de diccionario y el auxiliar",
+      "cuerpo": "En esta unidad, y desde aquí en adelante, vas a ver muchas frases como estas:\n\n<b>liburua ikusi dut</b> — He visto el libro.\n<b>opari bat erosi dut</b> — He comprado un regalo.\n<b>etorri naiz</b> — He venido.\n\nHasta ahora el verbo iba con <i>-t(z)en</i>: <i>ikusten dut</i>, veo. Aquí va en su <b>forma de diccionario</b> —<i>ikusi</i>, <i>erosi</i>, <i>etorri</i>— y detrás, el mismo auxiliar de siempre. Esa forma desnuda dice que la cosa <b>ya ha pasado</b>:\n\n<b>ikusten dut</b> — Veo. (es lo que hago)\n<b>ikusi dut</b> — He visto. (ya está hecho)\n\nEl auxiliar no cambia: <i>dut</i> o <i>naiz</i>, el que lleve ese verbo. Solo cambia la primera pieza.\n\nCon <i>zait</i> pasa igual: <b>ahaztu zait</b>, se me ha olvidado, que sale en la ficha siguiente.\n\nDe momento basta con reconocerlo cuando lo veas. Más adelante, al contar el pasado, lo verás con calma.",
+      "ejemplos": [
+        {
+          "eu": "liburua ikusi dut",
+          "es": "He visto el libro.",
+          "audio": "unidades/u9/liburua-ikusi-dut.mp3"
+        },
+        {
+          "eu": "opari bat erosi dut",
+          "es": "He comprado un regalo.",
+          "audio": "unidades/u9/opari-bat-erosi-dut.mp3"
+        },
+        {
+          "eu": "etorri naiz",
+          "es": "He venido.",
+          "audio": "unidades/u10/etorri-naiz.mp3"
+        }
+      ],
+      "subnivel": "9.2"
     },
     {
       "titulo": "Otros verbos que funcionan igual",
@@ -347,7 +369,7 @@
     },
     {
       "titulo": "El cuerpo que ya usabas sin saberlo",
-      "cuerpo": "Antes de aprenderte la lista, fíjate en una cosa: <b>ya llevas usando partes del cuerpo desde hace tres unidades</b>, metidas dentro de palabras que te sabes.\n\nAcuérdate del <b>-z</b> de «por medio de», el de la octava unidad. Pégalo a una parte del cuerpo y sale sola:\n\n<i>oin</i> (pie) + <b>-z</b> → <b>oinez</b>, a pie\n<i>esku</i> (mano) + <b>-z</b> → <b>eskuz</b>, a mano\n<i>buru</i> (cabeza) + <b>-z</b> → <b>buruz</b>, de memoria\n\nLas dos primeras ya las has usado: <i>oinez nator</i> (vengo a pie) y <i>eskuz idazten dut</i> (escribo a mano) salieron las dos en su momento, y llevaban un pie y una mano dentro sin que hiciera falta saberlo.\n\nAsí que la lista de abajo no es material nuevo del todo: es abrir palabras que ya tenías cerradas. Y queda otra escondida en las gafas, pero esa la verás cuando llegue la ropa.",
+      "cuerpo": "Antes de aprenderte la lista, fíjate en una cosa: <b>ya llevas un tiempo usando partes del cuerpo</b>, metidas dentro de palabras que te sabes.\n\nAcuérdate del <b>-z</b> de «por medio de», el de <i>kotxez</i> y <i>trenez</i>. Pégalo a una parte del cuerpo y sale sola:\n\n<i>oin</i> (pie) + <b>-z</b> → <b>oinez</b>, a pie\n<i>esku</i> (mano) + <b>-z</b> → <b>eskuz</b>, a mano\n<i>buru</i> (cabeza) + <b>-z</b> → <b>buruz</b>, de memoria\n\nLas dos primeras ya las has usado: <i>oinez nator</i> (vengo a pie) y <i>eskuz idazten dut</i> (escribo a mano) salieron las dos en su momento, y llevaban un pie y una mano dentro sin que hiciera falta saberlo.\n\nAsí que la lista de abajo no es material nuevo del todo: es abrir palabras que ya tenías cerradas. Y queda otra escondida en las gafas, pero esa la verás cuando llegue la ropa.",
       "ejemplos": [
         {
           "eu": "oinez nator",
@@ -369,7 +391,7 @@
     },
     {
       "titulo": "Describirte: lo que ya sabes, aplicado",
-      "cuerpo": "Con el cuerpo puedes estrenar de golpe tres cosas que llevas guardadas: los posesivos de la segunda unidad, los adjetivos y colores de la quinta, y el plural de <i>izan</i>.\n\n<b>nire ilea beltza da</b> — Mi pelo es negro.\n<b>nire begiak handiak dira</b> — Mis ojos son grandes.\n<b>zure eskuak txikiak dira</b> — Tus manos son pequeñas.\n\nEl adjetivo va detrás y con el artículo, como siempre. Y si lo que describes va en plural, el verbo también: <i>da</i> → <b>dira</b>.\n\n<b>Lo que va por pares, va en plural</b>\n\nAquí hay una regularidad que ahorra trabajo. Las partes que tenemos dos veces se nombran casi siempre en plural, igual que en castellano:\n\n<b>begiak</b> — los ojos\n<b>belarriak</b> — las orejas\n<b>eskuak</b> — las manos\n\nY las que van solas, en singular:\n\n<b>burua</b> — la cabeza\n<b>sudurra</b> — la nariz\n<b>ahoa</b> — la boca\n<b>bihotza</b> — el corazón\n<b>gorputza</b> — el cuerpo entero\n\nY de las extremidades, dos que se nombran en singular cuando hablas de una:\n\n<b>besoa</b> — el brazo\n<b>hanka</b> — la pierna\n<b>oina</b> — el pie\n\n<i>Oina</i> ya la traías del tema: es el <i>oin</i> de <b>oinez</b>, a pie.\n\nSi tienes que hablar de una sola de las que van por pares, se puede: <i>esku bat</i>, una mano. Pero lo normal es el plural.",
+      "cuerpo": "Con el cuerpo puedes estrenar de golpe tres cosas que llevas guardadas: los posesivos, los adjetivos y los colores, y el plural de <i>izan</i>.\n\n<b>nire ilea beltza da</b> — Mi pelo es negro.\n<b>nire begiak handiak dira</b> — Mis ojos son grandes.\n<b>zure eskuak txikiak dira</b> — Tus manos son pequeñas.\n\nEl adjetivo va detrás y con el artículo, como siempre. Y si lo que describes va en plural, el verbo también: <i>da</i> → <b>dira</b>.\n\n<b>Lo que va por pares</b>\n\nComo en castellano: lo que tenemos dos veces se dice en plural cuando hablas de los dos, y en singular cuando hablas de uno.\n\n<b>begiak</b> — los ojos\n<b>begi bat</b> — un ojo\n\n<b>eskuak</b> — las manos\n<b>esku bat</b> — una mano\n\n<b>hankak</b> — las piernas\n<b>hanka bat</b> — una pierna\n\nY van igual las demás de dos: <b>belarriak</b> (las orejas), <b>besoak</b> (los brazos), <b>oinak</b> (los pies). <i>Oina</i>, el pie, ya la traías: es el <i>oin</i> de <b>oinez</b>, a pie.\n\n<b>Lo que tenemos una sola vez</b>\n\n<b>burua</b> — la cabeza\n<b>ilea</b> — el pelo\n<b>sudurra</b> — la nariz\n<b>ahoa</b> — la boca\n<b>bihotza</b> — el corazón\n<b>gorputza</b> — el cuerpo entero",
       "ejemplos": [
         {
           "eu": "nire begiak urdinak dira",
@@ -4673,6 +4695,77 @@
         }
       ],
       "subnivel": "9.2"
+    },
+    {
+      "id": "u9-g56",
+      "subnivel": "9.2",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿Qué significa «ikusi dut»?",
+          "opciones": [
+            "He visto",
+            "Veo",
+            "Estoy viendo",
+            "Quiero ver"
+          ],
+          "correcta": 0,
+          "explicacion": "La forma de diccionario (ikusi) + el auxiliar: ya ha pasado."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿Qué significa «erosten dut»?",
+          "opciones": [
+            "Compro",
+            "He comprado",
+            "Estoy comprando",
+            "Quiero comprar"
+          ],
+          "correcta": 0,
+          "explicacion": "Con -t(z)en es lo que haces normalmente: compro. «He comprado» sería erosi dut."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "He comprado un regalo. → Opari bat ____ dut.",
+          "opciones": [
+            "erosi",
+            "erosten",
+            "erostea",
+            "erosia"
+          ],
+          "correcta": 0,
+          "explicacion": "Para «he comprado», la forma de diccionario: erosi dut."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "He visto el libro. → Liburua ____ dut.",
+          "opciones": [
+            "ikusi",
+            "ikusten",
+            "ikustea",
+            "ikusia"
+          ],
+          "correcta": 0,
+          "explicacion": "Para «he visto», la forma de diccionario: ikusi dut."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "He venido a casa. → Etxera ____ naiz.",
+          "opciones": [
+            "etorri",
+            "etortzen",
+            "etortzea",
+            "etorria"
+          ],
+          "correcta": 0,
+          "explicacion": "Etorri va con naiz, y para «he venido», en su forma de diccionario: etorri naiz."
+        }
+      ]
     }
   ],
   "audiosExtra": [

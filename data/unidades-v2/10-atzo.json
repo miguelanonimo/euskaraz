@@ -40,17 +40,17 @@
   "gramatica": [
     {
       "titulo": "El pasado de «izan»",
-      "cuerpo": "El presente lo tienes desde la segunda unidad. El pasado se parece bastante:\n\n<b>ni nintzen</b> — yo era, yo fui\n<b>zu zinen</b> — tú eras\n<b>hura zen</b> — él/ella era\n<b>gu ginen</b> — nosotros éramos\n<b>zuek zineten</b> — vosotros erais\n<b>haiek ziren</b> — ellos eran\n\nMira la lógica: donde el presente pone <i>n-</i> para «yo» (<i>naiz</i>), el pasado también (<i>nintzen</i>); donde pone <i>z-</i> para «tú» (<i>zara</i>), el pasado también (<i>zinen</i>). Y todas las formas de pasado acaban en <b>-n</b>.\n\nEsa <b>-n</b> final es la marca del pasado en euskera. Una vez la ves, la reconoces en todas partes.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>ni</b> — naiz · <b>nintzen</b>\n<b>zu</b> — zara · <b>zinen</b>\n<b>hura</b> — da · <b>zen</b>\n<b>gu</b> — gara · <b>ginen</b>\n<b>zuek</b> — zarete · <b>zineten</b>\n<b>haiek</b> — dira · <b>ziren</b>\n\nLéelo en horizontal: <i>soy · era</i>. La inicial no se mueve en toda la fila —la <b>n-</b> de «yo», la <b>z-</b> de «tú»— y el pasado siempre acaba en <b>-n</b>.\n\n<b>Frases para verlo funcionar</b>\n\n<b>Ni ikaslea nintzen, eta orain irakaslea naiz.</b>\nYo era estudiante, y ahora soy profesor.\n\n<b>Nire aitona sukaldaria zen.</b>\nMi abuelo era cocinero.\n\n<b>Atzo jaieguna zen.</b>\nAyer era festivo.\n\n<b>Gu Bilbokoak ginen.</b>\nNosotros éramos de Bilbao.\n\n<b>Haiek euskaldunak ziren.</b>\nEllos hablaban euskera.\n\nFíjate en la primera: la misma frase lleva el pasado y el presente, y lo único que cambia entre <i>nintzen</i> y <i>naiz</i> es esa <b>-n</b> del final y la vocal de dentro. Es el mismo verbo mirando a dos sitios.",
+      "cuerpo": "El presente ya lo tienes: <i>naiz</i>, <i>zara</i>, <i>da</i>… El pasado se le parece bastante:\n\n<b>ni nintzen</b> — yo era, yo fui\n<b>zu zinen</b> — tú eras\n<b>hura zen</b> — él/ella era\n<b>gu ginen</b> — nosotros éramos\n<b>zuek zineten</b> — vosotros erais\n<b>haiek ziren</b> — ellos eran\n\nMira la lógica: donde el presente pone <i>n-</i> para «yo» (<i>naiz</i>), el pasado también (<i>nintzen</i>); donde pone <i>z-</i> para «tú» (<i>zara</i>), el pasado también (<i>zinen</i>). Y todas las formas de pasado acaban en <b>-n</b>.\n\nEsa <b>-n</b> final es la marca del pasado en euskera. Una vez la ves, la reconoces en todas partes.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>ni</b> — naiz · <b>nintzen</b>\n<b>zu</b> — zara · <b>zinen</b>\n<b>hura</b> — da · <b>zen</b>\n<b>gu</b> — gara · <b>ginen</b>\n<b>zuek</b> — zarete · <b>zineten</b>\n<b>haiek</b> — dira · <b>ziren</b>\n\nLéelo en horizontal: <i>soy · era</i>. Lo que se mantiene es la inicial de la persona —la <b>n-</b> de «yo», la <b>z-</b> de «tú»—; lo que avisa del pasado es la <b>-n</b> del final.",
       "ejemplos": [
         {
-          "eu": "ni Bilbon jaio nintzen",
-          "es": "Nací en Bilbao.",
-          "audio": "unidades/u11/ni-bilbon-jaio-nintzen.mp3"
+          "eu": "nintzen",
+          "es": "yo era, yo fui",
+          "audio": "unidades/u11/nintzen.mp3"
         },
         {
-          "eu": "atzo Bilbon zen",
-          "es": "Ayer estuvo en Bilbao.",
-          "audio": "unidades/u11/atzo-bilbon-zen.mp3"
+          "eu": "zen",
+          "es": "él/ella era",
+          "audio": "unidades/u11/zen.mp3"
         },
         {
           "eu": "gu lagunak ginen",
@@ -61,18 +61,25 @@
       "subnivel": "10.1"
     },
     {
-      "titulo": "El pasado de «ukan» (tener)",
-      "cuerpo": "Y el otro auxiliar, el de los verbos con objeto:\n\n<b>nik nuen</b> — yo tenía / lo hice\n<b>zuk zenuen</b> — tú tenías / lo hiciste\n<b>hark zuen</b> — él/ella tenía / lo hizo\n<b>guk genuen</b> — nosotros teníamos / lo hicimos\n<b>zuek zenuten</b> — vosotros teníais / lo hicisteis\n<b>haiek zuten</b> — ellos tenían / lo hicieron\n\nOtra vez la <b>-n</b> del final, y el sujeto con <b>-k</b> como siempre que hay objeto.\n\nSi el objeto es plural, se cuela el <b>-it-</b> de la séptima unidad:\n\n<b>nik nituen</b> — yo los/las tenía\n<b>zuk zenituen</b> — tú los/las tenías\n<b>hark zituen</b> — él/ella los/las tenía\n<b>guk genituen</b> — nosotros los/las teníamos\n<b>zuek zenituzten</b> — vosotros los/las teníais\n<b>haiek zituzten</b> — ellos los/las tenían\n\n<b>liburua irakurri nuen</b> — Leí el libro.\n<b>liburuak irakurri nituen</b> — Leí los libros.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>nik</b> — dut · <b>nuen</b>\n<b>zuk</b> — duzu · <b>zenuen</b>\n<b>hark</b> — du · <b>zuen</b>\n<b>guk</b> — dugu · <b>genuen</b>\n<b>zuek</b> — duzue · <b>zenuten</b>\n<b>haiek</b> — dute · <b>zuten</b>\n\nOtra vez la <b>-n</b> del final como única marca del pasado.\n\n<b>Frases para verlo funcionar</b>\n\n<b>Nik kotxe bat nuen, orain ez dut.</b>\nYo tenía un coche; ahora no.\n\n<b>Zer egin zenuen atzo?</b>\n¿Qué hiciste ayer?\n\n<b>Guk ez genuen dirurik.</b>\nNo teníamos dinero. (en negativa, el objeto con <i>-rik</i>, como en la séptima unidad)\n\n<b>Haiek bi seme zituzten.</b>\nEllos tenían dos hijos. (objeto plural, con el <i>-it-</i> de dentro)\n\n<b>Liburua irakurri nuen.</b>\nLeí el libro.\n\nEsa última es la que más juego da: <i>irakurri</i> no cambia nunca, y todo el trabajo de decir <b>cuándo</b> lo hace el auxiliar de detrás. Cambia <i>nuen</i> por <i>dut</i> y ya es «he leído el libro».",
+      "titulo": "«Era», «fui»: el pasado de «izan» en frases",
+      "cuerpo": "Con las formas delante, así funcionan dentro de una frase:\n\n<b>Ni ikaslea nintzen, eta orain irakaslea naiz.</b> — Yo era estudiante, y ahora soy profesor.\n\n<b>Nire aitona sukaldaria zen.</b> — Mi abuelo era cocinero.\n\n<b>Atzo jaieguna zen.</b> — Ayer era festivo.\n\n<b>Gu Bilbokoak ginen.</b> — Nosotros éramos de Bilbao.\n\n<b>Haiek euskaldunak ziren.</b> — Ellos hablaban euskera.\n\nFíjate en la primera: la misma frase lleva el pasado y el presente. <i>Nintzen</i> y <i>naiz</i> empiezan igual, por la <b>n-</b> de «yo», y lo que avisa del pasado es la <b>-n</b> del final. Es el mismo verbo mirando a dos sitios.",
       "ejemplos": [
         {
-          "eu": "atzo film bat ikusi nuen",
-          "es": "Ayer vi una película.",
-          "audio": "unidades/u11/atzo-film-bat-ikusi-nuen.mp3"
-        },
+          "eu": "ni Bilbon jaio nintzen",
+          "es": "Nací en Bilbao.",
+          "audio": "unidades/u11/ni-bilbon-jaio-nintzen.mp3"
+        }
+      ],
+      "subnivel": "10.1"
+    },
+    {
+      "titulo": "El pasado de «ukan» (tener)",
+      "cuerpo": "Y el otro auxiliar, el de los verbos con objeto:\n\n<b>nik nuen</b> — yo tenía / lo hice\n<b>zuk zenuen</b> — tú tenías / lo hiciste\n<b>hark zuen</b> — él/ella tenía / lo hizo\n<b>guk genuen</b> — nosotros teníamos / lo hicimos\n<b>zuek zenuten</b> — vosotros teníais / lo hicisteis\n<b>haiek zuten</b> — ellos tenían / lo hicieron\n\nOtra vez la <b>-n</b> del final, y el sujeto con <b>-k</b> como siempre que hay objeto.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>nik</b> — dut · <b>nuen</b>\n<b>zuk</b> — duzu · <b>zenuen</b>\n<b>hark</b> — du · <b>zuen</b>\n<b>guk</b> — dugu · <b>genuen</b>\n<b>zuek</b> — duzue · <b>zenuten</b>\n<b>haiek</b> — dute · <b>zuten</b>\n\nAquí el cambio es mayor que con <i>izan</i>. En presente todas empiezan por <i>d-</i>, y la persona va al final: <i>du<b>t</b></i>, <i>du<b>zu</b></i>, <i>du<b>gu</b></i>. En pasado, la persona pasa delante: <b>n</b>uen (yo), <b>z</b>enuen (tú), <b>g</b>enuen (nosotros). Y al final, la <b>-n</b> del pasado.",
+      "ejemplos": [
         {
-          "eu": "zer egin zenuen?",
-          "es": "¿Qué hiciste?",
-          "audio": "unidades/u11/zer-egin-zenuen.mp3"
+          "eu": "nuen",
+          "es": "yo tenía / lo hice",
+          "audio": "unidades/u11/nuen.mp3"
         },
         {
           "eu": "haiek etxe bat zuten",
@@ -83,8 +90,64 @@
       "subnivel": "10.2"
     },
     {
+      "titulo": "Si el objeto es plural: nituen",
+      "cuerpo": "Si lo que se tiene o se hace son varias cosas, se cuela el <b>-it-</b> de <i>ditut</i>, que ya conoces:\n\n<b>nik nituen</b> — yo los/las tenía\n<b>zuk zenituen</b> — tú los/las tenías\n<b>hark zituen</b> — él/ella los/las tenía\n<b>guk genituen</b> — nosotros los/las teníamos\n<b>zuek zenituzten</b> — vosotros los/las teníais\n<b>haiek zituzten</b> — ellos los/las tenían\n\nIgual que en presente, lo decide el objeto, no quien hace:\n\n<b>liburua irakurri nuen</b> — Leí el libro.\n<b>liburuak irakurri nituen</b> — Leí los libros.",
+      "ejemplos": [
+        {
+          "eu": "liburua irakurri nuen",
+          "es": "Leí el libro.",
+          "audio": "unidades/u10/liburua-irakurri-nuen.mp3"
+        },
+        {
+          "eu": "liburuak irakurri nituen",
+          "es": "Leí los libros.",
+          "audio": "unidades/u10/liburuak-irakurri-nituen.mp3"
+        }
+      ],
+      "subnivel": "10.2"
+    },
+    {
+      "titulo": "«Tenía», «hice»: el pasado de «ukan» en frases",
+      "cuerpo": "Así funciona dentro de una frase:\n\n<b>Nik kotxe bat nuen, orain ez dut.</b> — Yo tenía un coche; ahora no.\n\n<b>Zer egin zenuen atzo?</b> — ¿Qué hiciste ayer?\n\n<b>Guk ez genuen dirurik.</b> — No teníamos dinero. (en negativa, el objeto con <i>-rik</i>, como ya sabes)\n\n<b>Haiek bi seme zituzten.</b> — Ellos tenían dos hijos. (objeto plural, con el <i>-it-</i> de dentro)\n\n<b>Liburua irakurri nuen.</b> — Leí el libro.\n\nEsa última es la que más juego da: <i>irakurri</i> no cambia nunca, y todo el trabajo de decir <b>cuándo</b> lo hace el auxiliar de detrás. Cambia <i>nuen</i> por <i>dut</i> y ya es «he leído el libro».",
+      "ejemplos": [
+        {
+          "eu": "atzo film bat ikusi nuen",
+          "es": "Ayer vi una película.",
+          "audio": "unidades/u11/atzo-film-bat-ikusi-nuen.mp3"
+        },
+        {
+          "eu": "zer egin zenuen?",
+          "es": "¿Qué hiciste?",
+          "audio": "unidades/u11/zer-egin-zenuen.mp3"
+        }
+      ],
+      "subnivel": "10.2"
+    },
+    {
       "titulo": "El pasado de «egon»",
-      "cuerpo": "<b>ni nengoen</b> — yo estaba\n<b>zu zeunden</b> — tú estabas\n<b>hura zegoen</b> — él/ella estaba\n<b>gu geunden</b> — nosotros estábamos\n<b>zuek zeundeten</b> — vosotros estabais\n<b>haiek zeuden</b> — ellos estaban\n\nSirve igual que en presente: para dónde estaba algo y para cómo estaba alguien.\n\n<b>etxean nengoen</b> — Estaba en casa.\n<b>non zegoen?</b> — ¿Dónde estaba?\n<b>nekatuta geunden</b> — Estábamos cansados.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>ni</b> — nago · <b>nengoen</b>\n<b>zu</b> — zaude · <b>zeunden</b>\n<b>hura</b> — dago · <b>zegoen</b>\n<b>gu</b> — gaude · <b>geunden</b>\n<b>zuek</b> — zaudete · <b>zeundeten</b>\n<b>haiek</b> — daude · <b>zeuden</b>\n\nEste es el más irregular de los tres: la <i>-au-</i> del presente (<i>zaude, gaude</i>) se convierte en <b>-eu-</b> (<i>zeunden, geunden</i>). Lo demás, igual: la <b>-n</b> al final.\n\n<b>Frases para verlo funcionar</b>\n\n<b>Atzo etxean nengoen, eta gaur lanean nago.</b>\nAyer estaba en casa, y hoy estoy en el trabajo.\n\n<b>Non zegoen liburua?</b>\n¿Dónde estaba el libro?\n\n<b>Zu non zeunden atzo?</b>\n¿Dónde estabas tú ayer?\n\n<b>Gu ez geunden hor.</b>\nNosotros no estábamos ahí.\n\n<b>Haiek tabernan zeuden.</b>\nEllos estaban en el bar.\n\nLa primera vuelve a enseñar el truco: <i>nengoen</i> y <i>nago</i> en la misma frase, y entre las dos solo cambia el tiempo. El sitio se dice igual —<i>etxean</i>, <i>lanean</i>— con la <b>-n</b> de la quinta unidad.",
+      "cuerpo": "<b>ni nengoen</b> — yo estaba\n<b>zu zeunden</b> — tú estabas\n<b>hura zegoen</b> — él/ella estaba\n<b>gu geunden</b> — nosotros estábamos\n<b>zuek zeundeten</b> — vosotros estabais\n<b>haiek zeuden</b> — ellos estaban\n\nSirve igual que en presente: para dónde estaba algo y para cómo estaba alguien.\n\n<b>etxean nengoen</b> — Estaba en casa.\n<b>non zegoen?</b> — ¿Dónde estaba?\n<b>nekatuta geunden</b> — Estábamos cansados.\n\n<b>Presente y pasado, uno al lado del otro</b>\n\n<b>ni</b> — nago · <b>nengoen</b>\n<b>zu</b> — zaude · <b>zeunden</b>\n<b>hura</b> — dago · <b>zegoen</b>\n<b>gu</b> — gaude · <b>geunden</b>\n<b>zuek</b> — zaudete · <b>zeundeten</b>\n<b>haiek</b> — daude · <b>zeuden</b>\n\nEste es el más irregular de los tres: la <i>-au-</i> del presente (<i>zaude, gaude</i>) se convierte en <b>-eu-</b> (<i>zeunden, geunden</i>). Lo demás, igual: la inicial de la persona se mantiene y la <b>-n</b> va al final.",
+      "ejemplos": [
+        {
+          "eu": "etxean nengoen",
+          "es": "Estaba en casa.",
+          "audio": "unidades/u10/etxean-nengoen.mp3"
+        },
+        {
+          "eu": "nekatuta geunden",
+          "es": "Estábamos cansados.",
+          "audio": "unidades/u10/nekatuta-geunden.mp3"
+        },
+        {
+          "eu": "zeunden",
+          "es": "tú estabas",
+          "audio": "unidades/u11/zeunden.mp3"
+        }
+      ],
+      "subnivel": "10.3"
+    },
+    {
+      "titulo": "«Estaba»: el pasado de «egon» en frases",
+      "cuerpo": "Así funciona dentro de una frase:\n\n<b>Atzo etxean nengoen, eta gaur lanean nago.</b> — Ayer estaba en casa, y hoy estoy en el trabajo.\n\n<b>Non zegoen liburua?</b> — ¿Dónde estaba el libro?\n\n<b>Zu non zeunden atzo?</b> — ¿Dónde estabas tú ayer?\n\n<b>Gu ez geunden hor.</b> — Nosotros no estábamos ahí.\n\n<b>Haiek tabernan zeuden.</b> — Ellos estaban en el bar.\n\nLa primera vuelve a enseñar el truco: <i>nengoen</i> y <i>nago</i> en la misma frase, y entre las dos solo cambia el tiempo. El sitio se dice igual que siempre, con el «en»: <i>etxean</i>, <i>lanean</i>.",
       "ejemplos": [
         {
           "eu": "atzo etxean nengoen",
@@ -105,18 +168,18 @@
       "subnivel": "10.3"
     },
     {
-      "titulo": "«Comí», «he comido» y «comía»",
-      "cuerpo": "El euskera separa las tres con mucha limpieza. La pieza del verbo dice el aspecto, y el auxiliar dice el tiempo:\n\n<b>jan dut</b> — he comido (participio + presente)\n<b>jan nuen</b> — comí (participio + pasado)\n<b>jaten nuen</b> — comía, solía comer (forma en -t(z)en + pasado)\n\nY con los verbos sin objeto, igual:\n<b>etorri naiz</b> — he venido\n<b>etorri nintzen</b> — vine\n<b>etortzen nintzen</b> — venía, solía venir\n\nEs el mismo mecanismo de dos piezas de la séptima unidad. Lo único nuevo es el auxiliar.",
+      "titulo": "«He comido» y «comí»: la forma de diccionario y el auxiliar",
+      "cuerpo": "Para contar algo que ya ha pasado, el euskera usa la <b>forma de diccionario</b> del verbo —<i>jan</i>, <i>etorri</i>, <i>ikusi</i>— y detrás, el auxiliar. Ya la viste con los regalos: <i>opari bat erosi dut</i>, he comprado un regalo.\n\nEl auxiliar es el que dice cuándo:\n\n<b>jan dut</b> — he comido\n<b>jan nuen</b> — comí\n\nCon <i>dut</i>, el del presente, es «he comido»: algo de hoy, o que todavía cuenta ahora. Con <i>nuen</i>, el del pasado, es «comí»: algo de ayer, o de antes. Es la misma frontera que en castellano entre «hoy he comido» y «ayer comí».\n\nCon los verbos sin objeto, igual, con <i>naiz</i> y <i>nintzen</i>:\n\n<b>etorri naiz</b> — he venido\n<b>etorri nintzen</b> — vine\n\nEn muchos libros, esa forma de diccionario se llama <b>participio</b>. Es lo mismo con otro nombre: si lo lees, piensa en <i>jan</i>, <i>etorri</i>, <i>ikusi</i>.",
       "ejemplos": [
         {
-          "eu": "atzo Bilbora joan nintzen",
-          "es": "Ayer fui a Bilbao.",
-          "audio": "unidades/u11/atzo-bilbora-joan-nintzen.mp3"
+          "eu": "jan dut",
+          "es": "he comido",
+          "audio": "unidades/u10/jan-dut.mp3"
         },
         {
-          "eu": "txikitan Bilbon bizi nintzen",
-          "es": "De pequeño vivía en Bilbao.",
-          "audio": "unidades/u11/txikitan-bilbon-bizi-nintzen.mp3"
+          "eu": "jan nuen",
+          "es": "comí",
+          "audio": "unidades/u10/jan-nuen.mp3"
         },
         {
           "eu": "gaur ez naiz joan",
@@ -127,8 +190,42 @@
       "subnivel": "10.4"
     },
     {
+      "titulo": "«Comía»: la forma en -t(z)en y el pasado",
+      "cuerpo": "Para lo que hacías antes de costumbre —«comía», «solía comer»— no se usa la forma de diccionario, sino la de lo habitual, la de <i>jaten dut</i>, con el auxiliar en pasado:\n\n<b>jaten dut</b> — como (ahora, de costumbre)\n<b>jaten nuen</b> — comía (antes, de costumbre)\n\n<b>etortzen naiz</b> — vengo\n<b>etortzen nintzen</b> — venía\n\nLa primera pieza dice que es una costumbre; el auxiliar, que esa costumbre era de antes.\n\nUna excepción que ya conoces: <i>bizi</i> no tiene forma en <i>-t(z)en</i>. <i>Bilbon bizi naiz</i> es «vivo en Bilbao», y <b>Bilbon bizi nintzen</b>, «vivía en Bilbao».",
+      "ejemplos": [
+        {
+          "eu": "txikitan euskaraz hitz egiten nuen",
+          "es": "De pequeño hablaba en euskera.",
+          "audio": "unidades/u11/txikitan-euskaraz-hitz-egiten-nuen.mp3"
+        },
+        {
+          "eu": "jaten nuen",
+          "es": "comía",
+          "audio": "unidades/u10/jaten-nuen.mp3"
+        },
+        {
+          "eu": "txikitan Bilbon bizi nintzen",
+          "es": "De pequeño vivía en Bilbao.",
+          "audio": "unidades/u11/txikitan-bilbon-bizi-nintzen.mp3"
+        }
+      ],
+      "subnivel": "10.4"
+    },
+    {
+      "titulo": "Las tres juntas, con la misma frase",
+      "cuerpo": "Ahora, las tres una al lado de la otra. Es la misma frase; solo cambian la primera pieza y el auxiliar:\n\n<b>Gaur kafea edan dut.</b> — Hoy he tomado café.\n<b>Atzo kafea edan nuen.</b> — Ayer tomé café.\n<b>Lehen kafea edaten nuen.</b> — Antes tomaba café.\n\nY con un verbo sin objeto:\n\n<b>Gaur Bilbora joan naiz.</b> — Hoy he ido a Bilbao.\n<b>Atzo Bilbora joan nintzen.</b> — Ayer fui a Bilbao.\n<b>Lehen Bilbora joaten nintzen.</b> — Antes iba a Bilbao.\n\nLéelas de arriba abajo y se ve el reparto. La primera pieza dice <b>cómo</b>: <i>edan</i>, <i>joan</i> es una vez, ya hecho; <i>edaten</i>, <i>joaten</i> es una costumbre. El auxiliar dice <b>cuándo</b>: <i>dut</i>, <i>naiz</i> es hoy; <i>nuen</i>, <i>nintzen</i> es antes.",
+      "ejemplos": [
+        {
+          "eu": "atzo Bilbora joan nintzen",
+          "es": "Ayer fui a Bilbao.",
+          "audio": "unidades/u11/atzo-bilbora-joan-nintzen.mp3"
+        }
+      ],
+      "subnivel": "10.4"
+    },
+    {
       "titulo": "Los verbos que casi siempre se dicen en pasado",
-      "cuerpo": "Tener el pasado montado sirve de poco sin cosas que contar con él. Estos son los verbos del tema, y no están elegidos al azar: son los que uno usa mirando hacia atrás.\n\n<b>jaio</b> — nacer\n<b>ezagutu</b> — conocer\n<b>gogoratu</b> — recordar\n<b>ahaztu</b> — olvidar\n<b>hasi</b> — empezar\n<b>bukatu</b> — terminar\n<b>gertatu</b> — ocurrir, pasar\n\nY dos palabras para situarlos:\n\n<b>aspaldi</b> — hace mucho\n<b>berriro</b> — otra vez\n\nCon ellos y lo que acabas de aprender ya se cuenta media vida:\n\n<b>Bilbon jaio nintzen</b> — Nací en Bilbao.\n<b>atzo ezagutu nuen</b> — Lo conocí ayer.\n<b>zer gertatu zen?</b> — ¿Qué pasó?\n<b>lana bukatu dut</b> — He terminado el trabajo.\n\nDos que ya te sonaban de la novena unidad: <i>ahaztu</i> aparece casi siempre como <b>ahaztu zait</b> (se me ha olvidado), con la misma pieza que <i>gustatzen zait</i>. Y para «no me acuerdo» lo corriente es <b>ez naiz gogoratzen</b>.\n\nFíjate en que <i>jaio</i> y <i>gertatu</i> van con <i>izan</i> —<b>nintzen</b>, <b>zen</b>— y <i>ezagutu</i> y <i>bukatu</i> con <i>ukan</i> —<b>nuen</b>, <b>dut</b>—. Es la misma división de siempre: si hay objeto, <i>ukan</i>.",
+      "cuerpo": "Tener el pasado montado sirve de poco sin cosas que contar con él. Estos son los verbos del tema, y no están elegidos al azar: son los que uno usa mirando hacia atrás.\n\n<b>jaio</b> — nacer\n<b>ezagutu</b> — conocer\n<b>gogoratu</b> — recordar\n<b>ahaztu</b> — olvidar\n<b>hasi</b> — empezar\n<b>bukatu</b> — terminar\n<b>gertatu</b> — ocurrir, pasar\n\nY dos palabras para situarlos:\n\n<b>aspaldi</b> — hace mucho\n<b>berriro</b> — otra vez\n\nCon ellos y lo que acabas de aprender ya se cuenta media vida:\n\n<b>Bilbon jaio nintzen</b> — Nací en Bilbao.\n<b>atzo ezagutu nuen</b> — Lo conocí ayer.\n<b>zer gertatu zen?</b> — ¿Qué pasó?\n<b>lana bukatu dut</b> — He terminado el trabajo.\n\nDos que ya te sonaban: <i>ahaztu</i> aparece casi siempre como <b>ahaztu zait</b> (se me ha olvidado), con la misma pieza que <i>gustatzen zait</i>. Y para «no me acuerdo» lo corriente es <b>ez naiz gogoratzen</b>.\n\nFíjate en que <i>jaio</i> y <i>gertatu</i> van con <i>izan</i> —<b>nintzen</b>, <b>zen</b>— y <i>ezagutu</i> y <i>bukatu</i> con <i>ukan</i> —<b>nuen</b>, <b>dut</b>—. Es la misma división de siempre: si hay objeto, <i>ukan</i>.",
       "ejemplos": [
         {
           "eu": "Bilbon jaio nintzen",
@@ -155,13 +252,13 @@
     },
     {
       "titulo": "«He empezado a estudiar»: ikasten hasi naiz",
-      "cuerpo": "<b>Hasi</b>, empezar, es de los verbos de la lista. Solo, funciona como cualquier otro: <i>lana hasi dut</i>, he empezado el trabajo. Pero lo que más se empieza no es una cosa, sino <b>a hacer algo</b>, y ahí tiene su molde:\n\n<b>ikasten hasi naiz</b> — He empezado a estudiar.\n<b>euskara ikasten hasi naiz</b> — He empezado a aprender euskera.\n<b>lanean hasi da</b> — Ha empezado a trabajar.\n\nDos cosas que mirar.\n\n<b>El verbo va en -t(z)en</b>, la forma de la séptima unidad, la de <i>ikasten dut</i>. El castellano dice «empezar <b>a</b> estudiar», y eso empuja a buscar una terminación que haga de «a». No la hay: es <i>ikasten hasi</i>.\n\n<b>El auxiliar es <i>izan</i></b>, aunque lo que empieces a hacer lleve objeto: <i>euskara ikasten hasi naiz</i>, no «hasi dut». Es lo mismo que pasaba con <i>ari</i>: <i>ikasten ari naiz</i>. Y quien empieza va sin <b>-k</b>.\n\nCompara las dos, que es donde se ve:\n\n<b>liburua hasi dut</b> — He empezado el libro. Empiezas una cosa: <i>dut</i>.\n<b>irakurtzen hasi naiz</b> — He empezado a leer. Empiezas a hacer algo: <i>naiz</i>.\n\nY en pasado, igual: <b>atzo hasi nintzen</b>, empecé ayer.",
+      "cuerpo": "<b>Hasi</b>, empezar, es de los verbos de la lista. Solo, funciona como cualquier otro: <i>lana hasi dut</i>, he empezado el trabajo. Pero lo que más se empieza no es una cosa, sino <b>a hacer algo</b>, y ahí tiene su molde:\n\n<b>ikasten hasi naiz</b> — He empezado a estudiar.\n<b>euskara ikasten hasi naiz</b> — He empezado a aprender euskera.\n<b>lanean hasi da</b> — Ha empezado a trabajar.\n\nDos cosas que mirar.\n\n<b>El verbo va en -t(z)en</b>, la de <i>ikasten dut</i>. El castellano dice «empezar <b>a</b> estudiar», y eso empuja a buscar una terminación que haga de «a». No la hay: es <i>ikasten hasi</i>.\n\n<b>El auxiliar es <i>izan</i></b>, aunque lo que empieces a hacer lleve objeto: <i>euskara ikasten hasi naiz</i>, no «hasi dut». Es lo mismo que pasaba con <i>ari</i>: <i>ikasten ari naiz</i>. Y quien empieza va sin <b>-k</b>.\n\nCompara las dos, que es donde se ve:\n\n<b>liburua hasi dut</b> — He empezado el libro. Empiezas una cosa: <i>dut</i>.\n<b>irakurtzen hasi naiz</b> — He empezado a leer. Empiezas a hacer algo: <i>naiz</i>.\n\nY en pasado, igual: <b>atzo hasi nintzen</b>, empecé ayer.",
       "ejemplos": [],
       "subnivel": "10.4"
     },
     {
       "titulo": "Cuándo pasó",
-      "cuerpo": "Los que ya conoces: <b>atzo</b> (ayer), <b>bart</b> (anoche), <b>herenegun</b> (anteayer).\n\nY los nuevos:\n\n<b>lehen</b> — antes\n<b>orduan</b> — entonces\n<b>aspaldi</b> — hace mucho\n<b>iaz</b> — el año pasado\n<b>aurten</b> — este año\n<b>joan den astean</b> — la semana pasada\n<b>joan den hilean</b> — el mes pasado\n<b>duela bi urte</b> — hace dos años\n<b>txikitan</b> — de pequeño\n<b>garai hartan</b> — en aquella época\n\n<b>duela</b> se usa con cualquier medida de tiempo: <i>duela ordubete</i> (hace una hora), <i>duela hilabete</i> (hace un mes), <i>duela urtebete</i> (hace un año).\n\nY como con las horas, lo normal es que el «cuándo» abra la frase.",
+      "cuerpo": "Los que ya conoces: <b>atzo</b> (ayer) y <b>bart</b> (anoche).\n\nY los nuevos:\n\n<b>herenegun</b> — anteayer\n<b>lehen</b> — antes\n<b>orduan</b> — entonces\n<b>aspaldi</b> — hace mucho\n<b>iaz</b> — el año pasado\n<b>aurten</b> — este año\n<b>joan den astean</b> — la semana pasada\n<b>joan den hilean</b> — el mes pasado\n<b>duela bi urte</b> — hace dos años\n<b>txikitan</b> — de pequeño\n<b>garai hartan</b> — en aquella época\n\n<b>duela</b> se usa con cualquier medida de tiempo: <i>duela ordubete</i> (hace una hora), <i>duela hilabete</i> (hace un mes), <i>duela urtebete</i> (hace un año).\n\nY como con las horas, lo normal es que el «cuándo» abra la frase.",
       "ejemplos": [
         {
           "eu": "joan den astean Bilbon nengoen",
@@ -3173,6 +3270,79 @@
         }
       ],
       "subnivel": "10.4"
+    },
+    {
+      "id": "u10-g57",
+      "subnivel": "10.4",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Ayer tomé café. → Atzo kafea ____ nuen.",
+          "opciones": [
+            "edan",
+            "edaten",
+            "edatea",
+            "edana"
+          ],
+          "correcta": 0,
+          "explicacion": "Una vez, ya hecho: la forma de diccionario. Atzo kafea edan nuen."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Antes tomaba café. → Lehen kafea ____ nuen.",
+          "opciones": [
+            "edaten",
+            "edan",
+            "edatea",
+            "edana"
+          ],
+          "correcta": 0,
+          "explicacion": "Una costumbre de antes: la forma en -t(z)en con el pasado. Lehen kafea edaten nuen."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Hoy he tomado café. → Gaur kafea edan ____.",
+          "opciones": [
+            "dut",
+            "nuen",
+            "naiz",
+            "nintzen"
+          ],
+          "correcta": 0,
+          "explicacion": "«He tomado», de hoy: el auxiliar en presente. Edan va con dut.",
+          "teclea": true
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Ayer fui a Bilbao. → Atzo Bilbora joan ____.",
+          "opciones": [
+            "nintzen",
+            "naiz",
+            "nuen",
+            "dut"
+          ],
+          "correcta": 0,
+          "explicacion": "De ayer: el auxiliar en pasado. Joan va con naiz, así que nintzen.",
+          "teclea": true
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿Qué significa «Lehen Bilbora joaten nintzen»?",
+          "opciones": [
+            "Antes iba a Bilbao.",
+            "Ayer fui a Bilbao.",
+            "Hoy he ido a Bilbao.",
+            "Voy a Bilbao."
+          ],
+          "correcta": 0,
+          "explicacion": "Joaten (costumbre) + nintzen (pasado): antes iba."
+        }
+      ]
     },
     {
       "id": "u10-g55",

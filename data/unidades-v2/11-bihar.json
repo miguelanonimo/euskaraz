@@ -33,30 +33,66 @@
   ],
   "gramatica": [
     {
-      "titulo": "Más, menos, el que más",
-      "cuerpo": "El comparativo se pega detrás del adjetivo:\n\n<b>handi</b> (grande) → <b>handiago</b> — más grande\n<b>txiki</b> (pequeño) → <b>txikiago</b> — más pequeño\n<b>polit</b> (bonito) → <b>politago</b> — más bonito\n\nOjo: el adjetivo va aquí <b>sin el artículo -a</b>. <i>handia</i> es «grande», pero para comparar se parte de <i>handi</i>.\n\nY el «que» de la comparación es <b>baino</b>, que va <b>delante</b>:\n\n<b>Bilbo Gernika <u>baino</u> handiagoa da.</b> — Bilbao es más grande que Gernika.\n\nEl superlativo es <b>-ena</b>:\n<b>handiena</b> — el más grande\n<b>Bilbo Bizkaiko hiri handiena da</b> — Bilbao es la ciudad más grande de Bizkaia.\n\nPara «tan… como», <b>bezain</b>:\n<b>ni zu bezain altua naiz</b> — Soy tan alto como tú.\n\nY tres irregulares que salen a diario:\n<b>ona</b> (bueno) → <b>hobea</b> (mejor) → <b>onena</b> (el mejor)\n<b>asko</b> (mucho) → <b>gehiago</b> (más) → <b>gehien</b> (el que más)\n<b>ondo</b> (bien) → <b>hobeto</b> (mejor)\n\nSi dudas entre las dos: con <i>izan</i> va <b>hobea</b> (<i>hau hobea da</i>, esto es mejor) y con <i>egon</i> va <b>hobeto</b> (<i>hobeto nago</i>, estoy mejor).\n\nY los contrarios, que se forman igual:\n\n<b>gutxiago</b> — menos\n<b>txarragoa</b> — peor\n\nCuando no hay diferencia que marcar, <b>berdin</b> — igual:\n\n<b>niretzat berdin da</b> — Para mí es igual, me da lo mismo.",
+      "titulo": "«Más… que»: -ago y baino",
+      "cuerpo": "Para decir «más grande» o «más bonito», al adjetivo se le pega <b>-ago</b>:\n\n<b>handi</b> (grande) → <b>handiago</b> — más grande\n<b>txiki</b> (pequeño) → <b>txikiago</b> — más pequeño\n<b>polit</b> (bonito) → <b>politago</b> — más bonito\n\nSe parte de la palabra sin artículo —<i>handi</i>, no <i>handia</i>—, y el artículo vuelve al final, detrás del <i>-ago</i>, como en cualquier adjetivo:\n\n<b>handia da</b> — Es grande.\n<b>handiagoa da</b> — Es más grande.\n\nO sea: se quita la <i>-a</i>, se pone <i>-ago</i>, y la <i>-a</i> vuelve al final. Y si la palabra acaba en <i>-r</i>, la <i>r</i> se dobla, igual que con el artículo: <i>zahar</i> → <i>zaharra</i> → <b>zaharragoa</b>.\n\n<b>El «que» es baino</b>\n\nVa <b>detrás</b> de aquello con lo que comparas:\n\n<b>Bilbo Gernika <u>baino</u> handiagoa da.</b> — Bilbao es más grande que Gernika.\n<b>Gernika Bilbo <u>baino</u> txikiagoa da.</b> — Gernika es más pequeña que Bilbao.\n<b>Nire etxea zure etxea <u>baino</u> zaharragoa da.</b> — Mi casa es más vieja que la tuya.\n\nLéelo así: «Bilbao, que Gernika, más grande es». Primero lo que comparas, luego <i>baino</i>, luego el adjetivo con su <i>-ago</i>.",
       "ejemplos": [
         {
           "eu": "Bilbo Gernika baino handiagoa da",
           "es": "Bilbao es más grande que Gernika.",
           "audio": "unidades/u12/bilbo-gernika-baino-handiagoa-da.mp3"
-        },
+        }
+      ],
+      "subnivel": "11.3"
+    },
+    {
+      "titulo": "«El más»: -ena",
+      "cuerpo": "Para «el más», en vez de <i>-ago</i> se pega <b>-ena</b>, que ya lleva el artículo dentro:\n\n<b>handiena</b> — el más grande\n<b>txikiena</b> — el más pequeño\n<b>politena</b> — el más bonito\n<b>zaharrena</b> — el más viejo\n\nVa detrás del nombre, como cualquier adjetivo:\n\n<b>Bilbo Bizkaiko hiri handiena da.</b> — Bilbao es la ciudad más grande de Bizkaia.\n<b>Mikel da txikiena.</b> — Mikel es el más pequeño.\n\nY el «de» de «la más grande de Bizkaia» es el <i>-ko</i> de siempre: <i>Bizkaiko</i>.",
+      "ejemplos": [
         {
-          "eu": "gaur hobeto nago",
-          "es": "Hoy estoy mejor.",
-          "audio": "unidades/u12/gaur-hobeto-nago.mp3"
+          "eu": "Bilbo Bizkaiko hiri handiena da",
+          "es": "Bilbao es la ciudad más grande de Bizkaia.",
+          "audio": "unidades/u11/bilbo-bizkaiko-hiri-handiena-da.mp3"
+        }
+      ],
+      "subnivel": "11.3"
+    },
+    {
+      "titulo": "«Tan… como»: bezain",
+      "cuerpo": "Para decir que dos cosas están igualadas, <b>bezain</b> (tan… como). Se coloca como <i>baino</i>, detrás de aquello con lo que comparas, y el adjetivo va después, con su artículo de siempre:\n\n<b>Ni zu bezain altua naiz.</b> — Soy tan alto como tú.\n<b>Gernika Bilbo bezain polita da.</b> — Gernika es tan bonita como Bilbao.\n<b>Zu bezain azkar.</b> — Tan rápido como tú.\n\nFíjate en la diferencia con <i>baino</i>: allí el adjetivo lleva <i>-ago</i> (<i>altuagoa</i>, más alto); con <i>bezain</i> va tal cual (<i>altua</i>, alto).\n\nY cuando no hay diferencia que marcar, <b>berdin</b>, igual:\n\n<b>niretzat berdin da</b> — Para mí es igual, me da lo mismo.",
+      "ejemplos": [
+        {
+          "eu": "ni zu bezain altua naiz",
+          "es": "Soy tan alto como tú.",
+          "audio": "unidades/u11/ni-zu-bezain-altua-naiz.mp3"
         },
         {
           "eu": "zu bezain azkar",
           "es": "Tan rápido como tú.",
           "audio": "unidades/u12/zu-bezain-azkar.mp3"
+        },
+        {
+          "eu": "niretzat berdin da",
+          "es": "Para mí es igual.",
+          "audio": "unidades/u11/niretzat-berdin-da.mp3"
+        }
+      ],
+      "subnivel": "11.3"
+    },
+    {
+      "titulo": "Los irregulares: hobea, hobeto, gehiago",
+      "cuerpo": "Tres que no siguen la regla, y que salen a diario:\n\n<b>ona</b> (bueno) → <b>hobea</b> (mejor) → <b>onena</b> (el mejor)\n<b>asko</b> (mucho) → <b>gehiago</b> (más) → <b>gehien</b> (lo que más)\n<b>ondo</b> (bien) → <b>hobeto</b> (mejor)\n\n<b>Hobea</b> y <b>hobeto</b> son los dos «mejor». Si dudas: con <i>izan</i> va <b>hobea</b>, y con <i>egon</i>, <b>hobeto</b>.\n\n<b>Hau hobea da.</b> — Esto es mejor.\n<b>Gaur hobeto nago.</b> — Hoy estoy mejor.\n\n<b>Gehiago</b> va detrás del nombre, igual que <i>asko</i>, y el nombre sin artículo:\n\n<b>Kafe gehiago nahi duzu?</b> — ¿Quieres más café?\n\nY los contrarios, que se forman igual:\n\n<b>gutxiago</b> — menos\n<b>txarragoa</b> — peor (de <i>txar</i>, malo)",
+      "ejemplos": [
+        {
+          "eu": "gaur hobeto nago",
+          "es": "Hoy estoy mejor.",
+          "audio": "unidades/u12/gaur-hobeto-nago.mp3"
         }
       ],
       "subnivel": "11.3"
     },
     {
       "titulo": "Los adjetivos que más se comparan",
-      "cuerpo": "Para comparar hacen falta adjetivos, y estos son los que salen a todas horas:\n\n<b>zaila</b> — difícil\n<b>erraza</b> — fácil\n<b>garrantzitsua</b> — importante\n\nMétele el <b>-ago</b> del tema anterior, acordándote de quitar el artículo, y ya los tienes comparando:\n\n<i>zail</i> → <b>zailagoa</b> — más difícil\n<i>erraz</i> → <b>errazagoa</b> — más fácil\n\n<b>euskara zailagoa da?</b> — ¿Es más difícil el euskera?\n<b>ez, uste baino errazagoa da</b> — No, es más fácil de lo que parece.\n\nY dos adverbios que también se comparan, y que te van a hacer falta pidiendo que te repitan las cosas:\n\n<b>azkar</b> — rápido\n<b>poliki</b> — despacio\n\n<b>poliki, mesedez</b> — Despacio, por favor.\n\nEsa frase, dicha a tiempo, vale más que media unidad.\n\nY tienes una segunda palabra para lo mismo, que conviene conocer:\n\n<b>astiro</b> — despacio\n\nLas dos son correctas y aquí valen igual: <b>Astiro, mesedez.</b> es tan bueno como <i>Poliki, mesedez.</i>\n\nLa diferencia es que <b>poliki</b> significa también «bien, con gracia» —viene de <i>polit</i>, bonito—, así que arrastra ese otro sentido. <b>astiro</b> solo quiere decir despacio, y se explica solo si te fijas: lleva dentro <b>astia</b>, el tiempo del que dispones, que viste en la cuarta unidad. Ir <i>astiro</i> es ir tomándose el tiempo.",
+      "cuerpo": "Para comparar hacen falta adjetivos, y estos son los que salen a todas horas:\n\n<b>zaila</b> — difícil\n<b>erraza</b> — fácil\n<b>garrantzitsua</b> — importante\n\nMétele el <b>-ago</b>: quitas el artículo, pones <i>-ago</i>, y el artículo vuelve al final. Ya los tienes comparando:\n\n<i>zail</i> → <b>zailagoa</b> — más difícil\n<i>erraz</i> → <b>errazagoa</b> — más fácil\n\n<b>euskara zailagoa da?</b> — ¿Es más difícil el euskera?\n<b>ez, uste baino errazagoa da</b> — No, es más fácil de lo que parece.\n\nY dos adverbios que también se comparan, y que te van a hacer falta pidiendo que te repitan las cosas:\n\n<b>azkar</b> — rápido\n<b>poliki</b> — despacio\n\n<b>poliki, mesedez</b> — Despacio, por favor.\n\nEsa frase, dicha a tiempo, vale más que media unidad.\n\nY tienes una segunda palabra para lo mismo, que conviene conocer:\n\n<b>astiro</b> — despacio\n\nLas dos son correctas y aquí valen igual: <b>Astiro, mesedez.</b> es tan bueno como <i>Poliki, mesedez.</i>\n\nLa diferencia es que <b>poliki</b> significa también «bien, con gracia» —viene de <i>polit</i>, bonito—, así que arrastra ese otro sentido. <b>astiro</b> solo quiere decir despacio, y se explica solo si te fijas: lleva dentro <b>astia</b>, el tiempo del que dispones, que ya conoces. Ir <i>astiro</i> es ir tomándose el tiempo.",
       "ejemplos": [
         {
           "eu": "poliki, mesedez",
@@ -113,7 +149,7 @@
     {
       "subnivel": "11.2",
       "titulo": "Los tres tiempos, uno al lado del otro",
-      "cuerpo": "Ahora ya los tienes todos. Mira el mismo verbo en los tres:\n\n<b>atzo joan nintzen</b> — Ayer fui.\n<b>askotan joaten naiz</b> — Voy a menudo.\n<b>bihar joango naiz</b> — Mañana iré.\n\nFíjate en que el auxiliar es el que carga con casi todo el trabajo, y el verbo solo cambia de terminación: <i>joan</i>, <i>joaten</i>, <i>joango</i>.\n\nOjo con el del medio, que no es «hoy voy». <b>joaten naiz</b> es «suelo ir», la forma de la costumbre que ya viste en la octava unidad. Para decir que vas ahora, o que vas hoy a un sitio concreto, el euskera tira de la forma corta: <b>Bilbora noa.</b> — Voy a Bilbao.\n\nEse es, en una línea, el motor del euskera que llevas todo el curso montando.\n\nY dos palabras para hablar de lo que viene:\n\n<b>etorkizuna</b> — el futuro\n<b>asmoa</b> — la intención, el plan\n\n<i>Etorkizuna</i> tiene dentro <i>etorri</i>, venir: literalmente, «lo que ha de venir». Y <b>asmoa dut</b> es «tengo la intención de», que es como se dicen la mitad de los planes.\n\n<b>Y ahora sí, los tres auxiliares enteros</b>\nYa has visto los tres tiempos por separado. Aquí están juntos, que es cuando cobra sentido mirarlos de golpe:\n\n<i>izan</i> (ser, estar)\n<b>ni</b> — naiz · nintzen · izango naiz\n<b>hura</b> — da · zen · izango da\n<b>haiek</b> — dira · ziren · izango dira\n\n<i>ukan</i> (tener, haber)\n<b>nik</b> — dut · nuen · izango dut\n<b>hark</b> — du · zuen · izango du\n<b>haiek</b> — dute · zuten · izango dute\n\n<i>egon</i> (estar)\n<b>ni</b> — nago · nengoen · egongo naiz\n<b>hura</b> — dago · zegoen · egongo da\n<b>haiek</b> — daude · zeuden · egongo dira\n\nUna sorpresa de la última columna: el futuro de «tener» es <b>izango dut</b>, con el participio de <i>izan</i>. No hay ningún <i>ukango</i>. Los dos auxiliares comparten participio, y lo que distingue «seré» de «tendré» es el auxiliar de detrás: <b>izango naiz</b> frente a <b>izango dut</b>.",
+      "cuerpo": "Ahora ya los tienes todos. Mira el mismo verbo en los tres:\n\n<b>atzo joan nintzen</b> — Ayer fui.\n<b>askotan joaten naiz</b> — Voy a menudo.\n<b>bihar joango naiz</b> — Mañana iré.\n\nFíjate en que el auxiliar es el que carga con casi todo el trabajo, y el verbo solo cambia de terminación: <i>joan</i>, <i>joaten</i>, <i>joango</i>.\n\nOjo con el del medio, que no es «hoy voy». <b>joaten naiz</b> es «suelo ir», la forma de la costumbre que ya conoces. Para decir que vas ahora, o que vas hoy a un sitio concreto, el euskera tira de la forma corta: <b>Bilbora noa.</b> — Voy a Bilbao.\n\nEse es, en una línea, el motor del euskera que llevas todo el curso montando.\n\nY dos palabras para hablar de lo que viene:\n\n<b>etorkizuna</b> — el futuro\n<b>asmoa</b> — la intención, el plan\n\n<i>Etorkizuna</i> tiene dentro <i>etorri</i>, venir: literalmente, «lo que ha de venir». Y <b>asmoa dut</b> es «tengo la intención de», que es como se dicen la mitad de los planes.",
       "ejemplos": [
         {
           "eu": "atzo joan nintzen",
@@ -122,7 +158,7 @@
         },
         {
           "eu": "astelehenero azokara joaten naiz",
-          "es": "Todos los lunes voy a la feria.",
+          "es": "Todos los lunes voy a la feria. (astelehen + -ero = cada lunes)",
           "audio": "unidades/u9/astelehenero-azokara-joaten-naiz.mp3"
         },
         {
@@ -136,6 +172,12 @@
           "audio": "unidades/u11/zer-asmo-duzu-bihar.mp3"
         }
       ]
+    },
+    {
+      "titulo": "Los tres auxiliares, enteros",
+      "cuerpo": "Ya has visto los tres tiempos por separado. Aquí están juntos, que es cuando cobra sentido mirarlos de golpe:\n\n<i>izan</i> (ser, estar)\n<b>ni</b> — naiz · nintzen · izango naiz\n<b>hura</b> — da · zen · izango da\n<b>haiek</b> — dira · ziren · izango dira\n\n<i>ukan</i> (tener, haber)\n<b>nik</b> — dut · nuen · izango dut\n<b>hark</b> — du · zuen · izango du\n<b>haiek</b> — dute · zuten · izango dute\n\n<i>egon</i> (estar)\n<b>ni</b> — nago · nengoen · egongo naiz\n<b>hura</b> — dago · zegoen · egongo da\n<b>haiek</b> — daude · zeuden · egongo dira\n\nUna sorpresa de la última columna: el futuro de «tener» es <b>izango dut</b>, con el participio de <i>izan</i>. No hay ningún <i>ukango</i>. Los dos auxiliares comparten participio, y lo que distingue «seré» de «tendré» es el auxiliar de detrás: <b>izango naiz</b> frente a <b>izango dut</b>.\n\nDentro de una frase:\n\n<b>Irakaslea izango naiz.</b> — Seré profesor.\n<b>Etxe bat izango dut.</b> — Tendré una casa.\n<b>Bihar etxean egongo naiz.</b> — Mañana estaré en casa.",
+      "ejemplos": [],
+      "subnivel": "11.2"
     }
   ],
   "vocabulario": [
