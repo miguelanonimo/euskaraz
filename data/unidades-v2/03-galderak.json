@@ -10,7 +10,7 @@
       "id": "3.1",
       "titulo_eu": "Nor, zer, noiz",
       "titulo": "Las interrogativas",
-      "resumen": "Nor, zer, non, noiz… casi todas con n- o z-."
+      "resumen": "Nor, zer, non, noiz… las palabras para preguntar."
     },
     {
       "id": "3.2",
@@ -33,8 +33,8 @@
   ],
   "gramatica": [
     {
-      "titulo": "Casi todas empiezan por n- o por z-",
-      "cuerpo": "Antes de meterte en verbos, merece la pena tener a mano las palabras con las que se hacen preguntas. Son pocas y siguen un patrón muy claro.\n\nLas de <b>n-</b> preguntan por <b>personas y lugares</b>:\n\n<b>nor?</b> — quién\n<b>non?</b> — dónde\n<b>nora?</b> — adónde\n<b>nondik?</b> — de dónde, por dónde\n<b>noiz?</b> — cuándo\n<b>nola?</b> — cómo\n\nLas de <b>z-</b> preguntan por <b>cosas, causas y cantidades</b>:\n\n<b>zer?</b> — qué\n<b>zein?</b> — cuál\n<b>zergatik?</b> — por qué\n<b>zenbat?</b> — cuánto\n\nNo es una regla infalible (<i>nola</i> es de cómo, no de lugar), pero como gancho para memorizarlas funciona muy bien.\n\n<b>Dos más de la familia, con quién y de quién</b>\n\n<b>norekin?</b> — ¿con quién?\n<b>noren?</b> — ¿de quién?\n\nLas dos salen de <i>nor</i> con una cola detrás, igual que <i>nongoa</i> sale de <i>non</i>. El sistema es siempre el mismo: la pregunta lleva la misma terminación que va a llevar la respuesta.\n\n<b>Y las dos palabras para hablar de esto mismo</b>\n\n<b>galdera</b> — la pregunta\n<b>erantzuna</b> — la respuesta",
+      "titulo": "Las palabras para preguntar",
+      "cuerpo": "Antes de meterte en verbos, merece la pena tener a mano las palabras con las que se hacen preguntas. Son pocas, y conviene aprenderlas juntas:\n\n<b>nor?</b> — quién\n<b>zer?</b> — qué\n<b>non?</b> — dónde\n<b>nora?</b> — adónde\n<b>nondik?</b> — de dónde, por dónde\n<b>noiz?</b> — cuándo\n<b>nola?</b> — cómo\n<b>zein?</b> — cuál\n<b>zergatik?</b> — por qué\n<b>zenbat?</b> — cuánto\n\n<b>Dos más, con quién y de quién</b>\n\n<b>norekin?</b> — ¿con quién?\n<b>noren?</b> — ¿de quién?\n\nLas dos salen de <i>nor</i> con una cola detrás, igual que <i>nongoa</i> sale de <i>non</i>. El sistema es siempre el mismo: la pregunta lleva la misma terminación que va a llevar la respuesta.\n\n<b>Y las dos palabras para hablar de esto mismo</b>\n\n<b>galdera</b> — la pregunta\n<b>erantzuna</b> — la respuesta",
       "ejemplos": [
         {
           "eu": "nor?",
@@ -56,7 +56,7 @@
     },
     {
       "titulo": "La familia de «non»: un anticipo del sistema",
-      "cuerpo": "Fíjate en estas cuatro. Son la misma raíz con distintas colas, y cada una pide un tipo de respuesta:\n\n<b>Non?</b> (¿dónde?) → se responde con <b>-n</b>: <i>Bilbo<b>n</b></i>, en Bilbao\n<b>Nora?</b> (¿adónde?) → se responde con <b>-ra</b>: <i>Bilbo<b>ra</b></i>, a Bilbao\n<b>Nondik?</b> (¿de dónde?) → se responde con <b>-tik</b>: <i>Bilbo<b>tik</b></i>, desde Bilbao\n<b>Nongoa?</b> (¿de dónde eres?) → se responde con <b>-koa</b>: <i>Bilbo<b>koa</b></i>, de Bilbao\n\n¿Ves lo que pasa? <b>La pregunta y la respuesta llevan la misma terminación.</b> Si la pregunta acaba en <i>-ra</i>, la respuesta también.\n\nEsto no es una casualidad bonita: es el mecanismo central del euskera. Toda la gramática que viene después funciona así, encajando sufijos. Si te quedas con esta idea ahora, las próximas unidades te van a parecer mucho menos arbitrarias.",
+      "cuerpo": "Fíjate en estas cuatro. Son la misma raíz con distintas colas, y cada una pide un tipo de respuesta:\n\n<b>Non?</b> (¿dónde?) → se responde con <b>-n</b>: <i>Bilbo<b>n</b></i>, en Bilbao\n<b>Nora?</b> (¿adónde?) → se responde con <b>-ra</b>: <i>Bilbo<b>ra</b></i>, a Bilbao\n<b>Nondik?</b> (¿de dónde?) → se responde con <b>-tik</b>: <i>Bilbo<b>tik</b></i>, desde Bilbao\n<b>Nongoa?</b> (¿de dónde eres?) → se responde con <b>-koa</b>: <i>Bilbo<b>koa</b></i>, de Bilbao\n\n¿Ves lo que pasa? <b>La pregunta y la respuesta llevan la misma terminación.</b> Si la pregunta acaba en <i>-ra</i>, la respuesta también.\n\nSi el sitio acaba en consonante, se mete una <b>-e-</b>: <i>Madrilen</i>, <i>Madrilera</i>, <i>Madriletik</i>. Lo verás con más calma en la unidad 5.\n\nEsto no es una casualidad bonita: es el mecanismo central del euskera. Toda la gramática que viene después funciona así, encajando sufijos. Si te quedas con esta idea ahora, las próximas unidades te van a parecer mucho menos arbitrarias.",
       "ejemplos": [
         {
           "eu": "non? — Bilbon",
@@ -100,7 +100,7 @@
     },
     {
       "titulo": "Tres distancias, y lo que cuenta es de quién está cerca",
-      "cuerpo": "El castellano tiene tres (<i>este, ese, aquel</i>) y el euskera también. La suerte es que se corresponden casi uno a uno:\n\n<b>hau</b> — esto, este: está cerca de <b>mí</b>\n<b>hori</b> — eso, ese: está cerca de <b>ti</b>\n<b>hura</b> — aquello, aquel: está <b>lejos de los dos</b>\n\nFíjate en que el criterio no es la distancia en metros, sino <b>de quién</b> está cerca la cosa. Un libro que tienes tú en la mano es <i>hori</i> para mí, aunque estemos sentados juntos.\n\nEn plural solo cambia la cola:\n\n<b>hauek</b> — estos\n<b>horiek</b> — esos\n<b>haiek</b> — aquellos\n\nOjo con <i>hori</i>: su plural es <b>horiek</b>, no «horrek». Y el de <i>hura</i> es <b>haiek</b>, que no se parece nada al singular — esa hay que aprendérsela tal cual.",
+      "cuerpo": "El castellano tiene tres (<i>este, ese, aquel</i>) y el euskera también. La suerte es que se corresponden casi uno a uno:\n\n<b>hau</b> — esto, este: está cerca de <b>mí</b>\n<b>hori</b> — eso, ese: está cerca de <b>ti</b>\n<b>hura</b> — aquello, aquel: está <b>lejos de los dos</b>\n\nFíjate en que el criterio no es la distancia en metros, sino <b>de quién</b> está cerca la cosa. Un libro que tienes tú en la mano es <i>hori</i> para mí, aunque estemos sentados juntos.\n\nEn plural solo cambia la cola:\n\n<b>hauek</b> — estos\n<b>horiek</b> — esos\n<b>haiek</b> — aquellos\n\nOjo con <i>hori</i>: su plural es <b>horiek</b>. Y el de <i>hura</i> es <b>haiek</b>, que no se parece nada al singular — esa hay que aprendérsela tal cual.",
       "ejemplos": [
         {
           "eu": "lagun hau irakaslea da",
@@ -122,7 +122,7 @@
     },
     {
       "titulo": "Van detrás del nombre, y el nombre pierde el artículo",
-      "cuerpo": "Aquí el euskera hace lo contrario que el castellano. Nosotros decimos «<i>esta</i> casa»; en euskera es «casa <i>esta</i>»:\n\n<b>lagun hau</b> — este amigo\n<b>ikasle hori</b> — ese estudiante\n<b>galdera hura</b> — aquella pregunta\n\nY hay un detalle que se escapa siempre. Ya sabes que «el amigo» es <b>laguna</b>, con esa <i>-a</i> final que hace de artículo. Pues cuando detrás viene un demostrativo, <b>esa -a desaparece</b>: <i>lagun<b>a</b></i> pero <i>lagun hau</i>. Tiene sentido si lo piensas — no dices «el amigo este», porque el demostrativo ya hace ese trabajo.\n\nUna última cosa, y esta te va a sonar. <b>Hura</b> y <b>haiek</b> ya las viste en la unidad 2, traducidas como «él/ella» y «ellos/ellas». No es coincidencia ni son dos palabras distintas: <b>son las mismas</b>. El euskera usa el demostrativo lejano para referirse a la tercera persona. Por eso <i>haiek</i> vale para «aquellos» y para «ellos», y por el contexto se entiende cuál es.",
+      "cuerpo": "Aquí el euskera hace lo contrario que el castellano. Nosotros decimos «<i>esta</i> casa»; en euskera es «casa <i>esta</i>»:\n\n<b>lagun hau</b> — este amigo\n<b>ikasle hori</b> — ese estudiante\n<b>galdera hura</b> — aquella pregunta\n\nY hay un detalle que se escapa siempre. Ya sabes que «el amigo» es <b>laguna</b>, con esa <i>-a</i> final que hace de artículo. Pues cuando detrás viene un demostrativo, <b>esa -a desaparece</b>: <i>lagun<b>a</b></i> pero <i>lagun hau</i>. El demostrativo ya hace de artículo.\n\nUna última cosa, y esta te va a sonar. <b>Hura</b> y <b>haiek</b> ya las viste en la unidad 2, traducidas como «él/ella» y «ellos/ellas». No es coincidencia ni son dos palabras distintas: <b>son las mismas</b>. El euskera usa el demostrativo lejano para referirse a la tercera persona. Por eso <i>haiek</i> vale para «aquellos» y para «ellos», y por el contexto se entiende cuál es.",
       "ejemplos": [
         {
           "eu": "laguna irakaslea da",
@@ -162,7 +162,7 @@
     },
     {
       "titulo": "La palabra interrogativa va justo antes del verbo",
-      "cuerpo": "Esta regla es sencilla y muy útil, porque en euskera el orden de las palabras es bastante libre… salvo aquí.\n\nEn una pregunta, la palabra interrogativa se coloca <b>inmediatamente antes del verbo</b>. Pegada. Sin nada en medio.\n\n<i><b>Non</b> zaude?</i> — ¿Dónde estás?\n<i><b>Nor</b> zara zu?</i> — ¿Quién eres tú?\n<i>Zu <b>nongoa</b> zara?</i> — ¿De dónde eres tú?\n\nFíjate en la última: el sujeto <i>zu</i> puede irse al principio, pero <i>nongoa</i> sigue pegado a <i>zara</i>.\n\nSi alguna vez dudas de dónde colocar algo en una pregunta, empieza por esto: interrogativa + verbo, juntos.",
+      "cuerpo": "El orden de las palabras en euskera es flexible, pero tiene una regla fija: lo que más importa de la frase va justo delante del verbo. Y en una pregunta, lo que más importa es la palabra que pregunta.\n\nAsí que la palabra interrogativa se coloca <b>inmediatamente antes del verbo</b>. Pegada. Sin nada en medio.\n\n<i><b>Non</b> zaude?</i> — ¿Dónde estás?\n<i><b>Nor</b> zara zu?</i> — ¿Quién eres tú?\n<i>Zu <b>nongoa</b> zara?</i> — ¿De dónde eres tú?\n\nFíjate en la última: el sujeto <i>zu</i> puede irse al principio, pero <i>nongoa</i> sigue pegado a <i>zara</i>.\n\nSi alguna vez dudas de dónde colocar algo en una pregunta, empieza por esto: interrogativa + verbo, juntos.",
       "ejemplos": [
         {
           "eu": "zer da hau?",
@@ -201,7 +201,7 @@
     },
     {
       "titulo": "Frases hechas: apréndetelas enteras por ahora",
-      "cuerpo": "En los ejemplos de esta unidad aparecen formas verbales que todavía no hemos explicado: <i>zara, zaude, da, dituzu</i>.\n\nNo pasa nada. Trátalas como bloques cerrados, igual que aprendiste <i>zer moduz?</i> sin desmontarlo.\n\n<b>nor zara zu?</b> — ¿Quién eres tú?\n<b>non zaude?</b> — ¿Dónde estás?\n<b>nongoa zara?</b> — ¿De dónde eres?\n<b>zer da hau?</b> — ¿Qué es esto?\n<b>zenbat urte dituzu?</b> — ¿Cuántos años tienes?\n<b>nola duzu izena?</b> — ¿Cómo te llamas?\n\nCon estas seis preguntas ya puedes sostener el principio de una conversación. En las próximas unidades desmontaremos los verbos pieza a pieza y entenderás por qué son así.",
+      "cuerpo": "En los ejemplos de esta unidad aparecen dos formas verbales nuevas: <i>zaude</i> (estás) y <i>dituzu</i> (tienes). Las otras, <i>zara</i> y <i>da</i>, ya las conoces de la unidad 2.\n\nNo pasa nada. Trátalas como bloques cerrados, igual que aprendiste <i>zer moduz?</i> sin desmontarlo.\n\n<b>nor zara zu?</b> — ¿Quién eres tú?\n<b>non zaude?</b> — ¿Dónde estás?\n<b>nongoa zara?</b> — ¿De dónde eres?\n<b>zer da hau?</b> — ¿Qué es esto?\n<b>zenbat urte dituzu?</b> — ¿Cuántos años tienes?\n<b>nola duzu izena?</b> — ¿Cómo te llamas?\n\nCon estas seis preguntas ya puedes sostener el principio de una conversación. En las próximas unidades desmontaremos los verbos pieza a pieza y entenderás por qué son así.",
       "ejemplos": [
         {
           "eu": "nor zara zu?",
@@ -240,19 +240,24 @@
     },
     {
       "titulo": "«Edo-»: de la pregunta a «cualquiera»",
-      "cuerpo": "Ya tienes las preguntas. Pues de ellas sale otra familia entera: pégales <b>edo-</b> delante y se convierten en indefinidos.\n\n<i>nor</i> (quién) → <b>edonor</b> — cualquiera\n<i>non</i> (dónde) → <b>edonon</b> — en cualquier sitio\n<i>nora</i> (adónde) → <b>edonora</b> — a cualquier sitio\n\nEl sistema sigue más allá: <i>edonoiz</i> (cuando sea), <i>edozer</i> (cualquier cosa), <i>edozein</i> (cualquiera, delante de un nombre). No hace falta que te los aprendas hoy — lo que vale la pena es <b>reconocer el edo-</b>: si una palabra empieza así, alguien está diciendo «me da igual cuál».\n\nY esto es batua corriente, no cosa de Bizkaia.\n\nMás adelante verás las otras dos maneras de decir esto a medias —«alguien» y «nadie»—, que salen de estas mismas preguntas con otras piezas. Con <i>edo-</i> ya tienes la primera de las tres.",
+      "cuerpo": "Ya tienes las preguntas. Pues de ellas sale otra familia entera: pégales <b>edo-</b> delante y se convierten en indefinidos.\n\n<i>nor</i> (quién) → <b>edonor</b> — cualquiera\n<i>non</i> (dónde) → <b>edonon</b> — en cualquier sitio\n<i>nora</i> (adónde) → <b>edonora</b> — a cualquier sitio\n\nEl sistema sigue más allá: <i>edonoiz</i> (cuando sea), <i>edozer</i> (cualquier cosa), <i>edozein</i> (cualquiera, delante de un nombre). No hace falta que te los aprendas hoy — lo que vale la pena es <b>reconocer el edo-</b>: si una palabra empieza así, alguien está diciendo «me da igual cuál».\n\nMás adelante verás las otras dos maneras de decir esto a medias —«alguien» y «nadie»—, que salen de estas mismas preguntas con otras piezas. Con <i>edo-</i> ya tienes la primera de las tres.",
       "ejemplos": [
         {
-          "eu": "edonor etor daiteke",
-          "es": "Puede venir cualquiera. (el «daiteke» de «poder» llega mucho más adelante; aquí fíjate solo en «edonor»)",
-          "audio": "unidades/u3/edonor-etor-daiteke.mp3"
+          "eu": "edonor",
+          "es": "cualquiera",
+          "audio": "unidades/u3/edonor.mp3"
+        },
+        {
+          "eu": "edonon",
+          "es": "en cualquier sitio",
+          "audio": "unidades/u3/edonon.mp3"
         }
       ],
       "subnivel": "3.1"
     },
     {
       "titulo": "Cuándo: cuatro palabras que colocan cualquier frase",
-      "cuerpo": "Preguntar <i>noiz?</i> (cuándo) sirve de poco sin palabras para contestar. Estas cuatro son las que más salen:\n\n<b>gaur</b> — hoy\n<b>bihar</b> — mañana\n<b>atzo</b> — ayer\n<b>orain</b> — ahora\n\nY dos que marcan la frecuencia, en los dos extremos:\n\n<b>beti</b> — siempre\n<b>inoiz ez</b> — nunca\n\n<i>Inoiz ez</i> tiene truco: <i>inoiz</i> solo significa «alguna vez». Es el <b>ez</b> el que lo vuelve del revés, igual que en castellano «jamás» necesita el «no» en «no lo hice jamás». Nunca va suelto.\n\nLo normal es que el «cuándo» <b>abra la frase</b>:\n\n<b>gaur ondo nago</b> — Hoy estoy bien.\n<b>bihar arte!</b> — ¡Hasta mañana!\n\nEse <i>bihar arte</i> ya lo traías de la primera unidad sin saber que llevaba «mañana» dentro.",
+      "cuerpo": "Preguntar <i>noiz?</i> (cuándo) sirve de poco sin palabras para contestar. Estas cuatro son las que más salen:\n\n<b>gaur</b> — hoy\n<b>bihar</b> — mañana\n<b>atzo</b> — ayer\n<b>orain</b> — ahora\n\nY dos que marcan la frecuencia, en los dos extremos:\n\n<b>beti</b> — siempre\n<b>inoiz ez</b> — nunca\n\n<i>Inoiz ez</i> tiene truco: <i>inoiz</i> solo es «alguna vez». Para decir «nunca» necesita el <b>ez</b>: <i>inoiz ez</i>.\n\nLo normal es que el «cuándo» <b>abra la frase</b>:\n\n<b>gaur ondo nago</b> — Hoy estoy bien.\n<b>bihar arte!</b> — ¡Hasta mañana!\n\nEse <i>bihar arte</i> ya lo traías de la primera unidad sin saber que llevaba «mañana» dentro.",
       "ejemplos": [
         {
           "eu": "noiz? Gaur",

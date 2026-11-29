@@ -26,15 +26,15 @@
     },
     {
       "id": "1.4",
-      "titulo_eu": "Euskalkiak",
-      "titulo": "Pronunciación y dialectos",
+      "titulo_eu": "Ahoskera",
+      "titulo": "Cómo suenan las letras",
       "resumen": "Los sonidos que hay que tener claros desde el primer día."
     }
   ],
   "gramatica": [
     {
       "titulo": "El euskera no se parece al castellano, y eso ayuda",
-      "cuerpo": "El euskera es una lengua aislada: no tiene parientes conocidos. No viene del latín ni del indoeuropeo. Casi ningún truco del castellano, del francés o del inglés te va a servir aquí.\n\nLa contrapartida buena es que la pronunciación es muy regular. Se lee prácticamente como se escribe y, una vez aprendes las reglas, no hay excepciones caprichosas.\n\nEste primer módulo va despacio a propósito. En esta unidad solo saludos; en la siguiente, los pronombres; en la tercera, las preguntas. Los verbos no llegan hasta la cuarta. Merece la pena tener el suelo firme antes de construir encima.",
+      "cuerpo": "El euskera es una lengua aislada: no tiene parientes conocidos. No viene del latín ni del indoeuropeo, y casi ningún truco de gramática del castellano, del francés o del inglés te va a servir aquí.\n\nCon las palabras es otra cosa. El euskera lleva siglos tomando prestado del latín y del castellano, y muchas las vas a reconocer al vuelo: <i>erlojua</i>, el reloj; <i>arrazoia</i>, la razón.\n\nY la pronunciación ayuda: cada letra suena siempre igual, así que leer es fácil. Lo que cuesta al principio es que, al hablar rápido, algunas palabras se juntan y no suenan exactamente como se escriben. Lo irás viendo.\n\nEste primer módulo va despacio a propósito. En esta unidad, saludos; en la siguiente, los pronombres y el primer verbo, «ser», con el que ya te presentas; en la tercera, las preguntas. Merece la pena tener el suelo firme antes de construir encima.",
       "ejemplos": [],
       "subnivel": "1.1"
     },
@@ -92,13 +92,35 @@
     },
     {
       "titulo": "«Zer moduz?» y toda la escala de respuestas",
-      "cuerpo": "La pregunta que más veces vas a oír y a decir:\n\n<b>zer moduz?</b> — ¿qué tal?\n\nY para contestar tienes una escala completa, de mejor a peor:\n\n<b>oso ondo</b> — muy bien\n<b>ondo</b> — bien\n<b>hala-hola</b> — así así, regular\n<b>gaizki</b> — mal\n\nLa pieza que la abre es <b>oso</b>, que es <b>«muy»</b> y sirve con cualquier cosa, no solo aquí: más adelante lo verás en <i>oso handia</i>, muy grande. Con aprender <i>oso</i> tienes media escala.\n\nY la coletilla que devuelve la pregunta:\n\n<b>eta zu?</b> — ¿y tú?\n\n<b>Lo mínimo para ser educado</b>\n\n<b>mesedez</b> — por favor\n<b>barkatu</b> — perdón, disculpa\n<b>eskerrik asko</b> — muchas gracias\n<b>ez horregatik</b> — de nada\n\nEsas dos últimas van en pareja: una es la respuesta de la otra. <i>Eskerrik asko</i> es literalmente «gracias muchas», con el adjetivo detrás, igual que en <i>egun on</i>.\n\nY las dos que resuelven la mitad de las conversaciones:\n\n<b>bai</b> — sí\n<b>ez</b> — no\n\n<i>Ez</i> guárdala bien, porque no es solo «no» como respuesta: es la pieza con la que se niega cualquier frase en euskera, y eso llega en la séptima unidad.",
+      "cuerpo": "La pregunta que más veces vas a oír y a decir:\n\n<b>zer moduz?</b> — ¿qué tal?\n\nY para contestar tienes una escala completa, de mejor a peor:\n\n<b>oso ondo</b> — muy bien\n<b>ondo</b> — bien\n<b>hala-hola</b> — así así, regular\n<b>gaizki</b> — mal\n\nLa pieza que la abre es <b>oso</b>, que es <b>«muy»</b> y sirve con cualquier cosa, no solo aquí: más adelante lo verás en <i>oso handia</i>, muy grande. Con aprender <i>oso</i> tienes media escala.\n\nY la coletilla que devuelve la pregunta:\n\n<b>eta zu?</b> — ¿y tú?",
       "ejemplos": [
         {
           "eu": "zer moduz? — oso ondo, eta zu?",
           "es": "¿Qué tal? — Muy bien, ¿y tú?",
           "audio": "unidades/u1/zer-moduz-oso-ondo-eta-zu.mp3"
         },
+        {
+          "eu": "Egun on. Zer moduz?",
+          "es": "Buenos días. ¿Qué tal?",
+          "audio": "unidades/u1/egun-on-zer-moduz.mp3"
+        },
+        {
+          "eu": "Ondo, eskerrik asko. Eta zu?",
+          "es": "Bien, gracias. ¿Y tú?",
+          "audio": "unidades/u1/ondo-eskerrik-asko-eta-zu.mp3"
+        },
+        {
+          "eu": "Hala-hola, eskerrik asko.",
+          "es": "Regular, gracias.",
+          "audio": "unidades/u1/hala-hola-eskerrik-asko.mp3"
+        }
+      ],
+      "subnivel": "1.2"
+    },
+    {
+      "titulo": "Lo mínimo para ser educado",
+      "cuerpo": "Cuatro fórmulas que vas a usar desde el primer día:\n\n<b>mesedez</b> — por favor\n<b>barkatu</b> — perdón, disculpa\n<b>eskerrik asko</b> — muchas gracias\n<b>ez horregatik</b> — de nada\n\nLas dos últimas van en pareja: una es la respuesta de la otra. <i>Eskerrik asko</i> es literalmente «gracias muchas», con el adjetivo detrás, igual que en <i>egun on</i>.\n\n<i>Barkatu</i> no es solo para pedir perdón. Es también lo que se dice para llamar la atención de alguien o para pedir paso, como nuestro «perdone».",
+      "ejemplos": [
         {
           "eu": "eskerrik asko! — ez horregatik",
           "es": "¡Muchas gracias! — De nada.",
@@ -108,13 +130,40 @@
           "eu": "barkatu, mesedez",
           "es": "Perdone, por favor.",
           "audio": "unidades/u1/barkatu-mesedez.mp3"
+        },
+        {
+          "eu": "Eskerrik asko. Agur!",
+          "es": "Muchas gracias. ¡Adiós!",
+          "audio": "unidades/u1/eskerrik-asko-agur.mp3"
+        }
+      ],
+      "subnivel": "1.2"
+    },
+    {
+      "titulo": "«Bai» y «ez»: sí y no",
+      "cuerpo": "Las dos palabras que resuelven la mitad de las conversaciones:\n\n<b>bai</b> — sí\n<b>ez</b> — no\n\n<i>Ez</i> guárdala bien, porque no es solo «no» como respuesta: es la pieza con la que se niega cualquier frase en euskera, y eso llega en la séptima unidad.\n\nDe momento ya puedes rechazar algo con educación:\n\n<b>ez, eskerrik asko</b> — no, gracias",
+      "ejemplos": [
+        {
+          "eu": "bai",
+          "es": "sí",
+          "audio": "unidades/u1/bai.mp3"
+        },
+        {
+          "eu": "ez",
+          "es": "no",
+          "audio": "unidades/u1/ez.mp3"
+        },
+        {
+          "eu": "ez, eskerrik asko",
+          "es": "No, gracias.",
+          "audio": "unidades/u12/ez-eskerrik-asko.mp3"
         }
       ],
       "subnivel": "1.2"
     },
     {
       "titulo": "Pronunciación: lo que necesitas hoy",
-      "cuerpo": "Las cinco vocales suenan como en castellano: <b>a, e, i, o, u</b>. Sin diptongos raros, sin vocales mudas.\n\nLas consonantes que cambian:\n\n<b>z</b> — s silbante, como la «s» del inglés <i>see</i>. Nunca como la «z» castellana.\n<b>s</b> — una s más apagada, con la punta de la lengua algo retraída. Al principio pronúnciala como una s normal.\n<b>x</b> — «sh», como en <i>show</i>.\n<b>tx</b> — «ch», como en <i>chico</i>.\n<b>ts</b> y <b>tz</b> — «ts»: la t y la s juntas, en un solo golpe, como el final del inglés <i>cats</i>.\n<b>j</b> — normalmente «y», como en <i>yo</i>. En Gipuzkoa suena como la jota castellana.\n<b>h</b> — muda en casi todo el País Vasco.\n<b>g</b> — antes de e/i suena siempre como la g de «gato» o «guerra» (un sonido duro), nunca como la jota. No hace falta escribir «gu» con u muda para conseguirlo: «ge»/«gi» ya suenan así solos.\n<b>ñ</b> y <b>ll</b> — como en castellano.\n\n<b>c</b> y <b>qu</b> no existen en euskera: ese sonido se escribe siempre con <b>k</b> — «kaixo», no «caixo»; «k» también donde el castellano usaría «qu».\n<b>v</b> y <b>w</b> tampoco existen: no hay distinción entre b/v, todo se escribe con <b>b</b>.\n<b>y</b> no es propia del euskera salvo en préstamos.\n\nOtra cosa que notarás enseguida: el euskera no lleva tildes.",
+      "cuerpo": "Las cinco vocales suenan como en castellano: <b>a, e, i, o, u</b>. Sin diptongos raros, sin vocales mudas.\n\nLas consonantes que cambian:\n\n<b>z</b> — s silbante, como la «s» del inglés <i>see</i>. Nunca como la «z» castellana.\n<b>s</b> — una s más apagada, con la punta de la lengua algo retraída. Al principio pronúnciala como una s normal.\n<b>x</b> — «sh», como en <i>show</i>.\n<b>tx</b> — «ch», como en <i>chico</i>.\n<b>ts</b> y <b>tz</b> — «ts»: la t y la s juntas, en un solo golpe, como el final del inglés <i>cats</i>.\n<b>j</b> — se oye de dos maneras: como «y», en <i>yo</i>, o como la jota castellana. Las dos valen; la «y» es la original y la que se recomienda.\n<b>h</b> — muda en casi todo el País Vasco.\n<b>g</b> — antes de e/i suena siempre como la g de «gato» o «guerra» (un sonido duro), nunca como la jota. No hace falta escribir «gu» con u muda para conseguirlo: «ge»/«gi» ya suenan así solos.\n<b>ñ</b> y <b>ll</b> — como en castellano.\n\n<b>c</b> y <b>qu</b> no existen en euskera: ese sonido se escribe siempre con <b>k</b> — «kaixo», no «caixo»; «k» también donde el castellano usaría «qu».\n<b>v</b> y <b>w</b> tampoco existen: no hay distinción entre b/v, todo se escribe con <b>b</b>.\n<b>y</b> no es propia del euskera salvo en préstamos.\n\nOtra cosa que notarás enseguida: el euskera no lleva tildes.",
       "ejemplos": [
         {
           "eu": "zu",
@@ -153,7 +202,8 @@
       "titulo": "Un aviso sobre los dialectos",
       "cuerpo": "El habla varía de un pueblo a otro dentro de Bizkaia, y hasta de un barrio bilbaíno a otro. Lo que aprendes aquí es bizkaiera de uso general, con Bilbao como referencia — no hay un único bizkaiera «correcto», y quien se ha escolarizado en batua mezcla las dos formas constantemente, también en Bilbao.\n\nTómalo como oído entrenado, no como norma. Para escribir, para exámenes y para entenderte con cualquiera, usa batua. Para reconocer lo que oyes por la calle en Bilbao, ten estas notas a mano.\n\nY contrástalo con alguien de allí en cuanto puedas. Ninguna app sustituye eso.",
       "ejemplos": [],
-      "subnivel": "1.4"
+      "subnivel": "1.4",
+      "registro": "bizkaiera"
     },
     {
       "titulo": "Cómo suena esto en Bizkaia",
@@ -198,7 +248,7 @@
     {
       "subnivel": "1.3",
       "titulo": "Cada zona tiene su forma de hablar",
-      "cuerpo": "Con el territorio así de repartido, y montañas por medio, cada zona fue haciéndose su manera de hablar. A cada una se le llama <b>euskalki</b>: dialecto.\n\nY se nombran a partir de su zona:\n\nBizkaia → <b>bizkaiera</b>\nGipuzkoa → <b>gipuzkera</b>\nLapurdi → <b>lapurtera</b>\nZuberoa → <b>zuberera</b>\n\nNo son lenguas distintas: es la misma lengua con sus acentos y sus palabras propias, como el castellano de Valladolid y el de Cádiz. Alguien de Bilbao y alguien de Zuberoa se entienden, aunque al principio les cueste.",
+      "cuerpo": "Con el territorio así de repartido, y montañas por medio, cada zona fue haciéndose su manera de hablar. A cada una se le llama <b>euskalki</b>: dialecto.\n\nY se nombran a partir de su zona:\n\nBizkaia → <b>bizkaiera</b>\nGipuzkoa → <b>gipuzkera</b>\nLapurdi → <b>lapurtera</b>\nZuberoa → <b>zuberera</b>\n\nFaltan en la lista los de Navarra, que también tiene los suyos. Y las fronteras de los dialectos no coinciden exactamente con las de las provincias: el bizkaiera, por ejemplo, se habla también en parte de Gipuzkoa y de Álava.\n\nNo son lenguas distintas: es la misma lengua con sus acentos y sus palabras propias, como el castellano de Valladolid y el de Cádiz. Alguien de Bilbao y alguien de Zuberoa se entienden, aunque al principio les cueste.",
       "ejemplos": [
         {
           "eu": "euskalkia",
@@ -563,6 +613,20 @@
       "audio": "unidades/u1/jaso.mp3",
       "categoria": "verbo",
       "subnivel": "1.4"
+    },
+    {
+      "eu": "erlojua",
+      "es": "el reloj",
+      "nota": "Préstamo: se reconoce al vuelo.",
+      "categoria": "sustantivo",
+      "subnivel": "1.1"
+    },
+    {
+      "eu": "arrazoia",
+      "es": "la razón",
+      "nota": "Préstamo: se reconoce al vuelo.",
+      "categoria": "sustantivo",
+      "subnivel": "1.1"
     }
   ],
   "ejercicios": [
@@ -1743,7 +1807,8 @@
             "bihar arte"
           ],
           "correcta": 0,
-          "explicacion": "así así, regular = hala-hola."
+          "explicacion": "así así, regular = hala-hola.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
@@ -1757,6 +1822,77 @@
           ],
           "correcta": 0,
           "explicacion": "oso = muy."
+        }
+      ]
+    },
+    {
+      "id": "u1-g26",
+      "subnivel": "1.2",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Te dicen «Eskerrik asko!». ¿Qué contestas?",
+          "opciones": [
+            "Mesedez",
+            "Ez horregatik",
+            "Barkatu",
+            "Bai"
+          ],
+          "correcta": 1,
+          "explicacion": "«Ez horregatik» es «de nada»: la respuesta de siempre a «eskerrik asko»."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Pides un café en la barra. ¿Qué palabra añades al final?",
+          "opciones": [
+            "ez horregatik",
+            "barkatu",
+            "mesedez",
+            "eta zu?"
+          ],
+          "correcta": 2,
+          "explicacion": "«Mesedez» es «por favor»."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Alguien te tapa el paso en la calle. ¿Qué le dices?",
+          "opciones": [
+            "Barkatu",
+            "Mesedez",
+            "Ez horregatik",
+            "Agur"
+          ],
+          "correcta": 0,
+          "explicacion": "«Barkatu» sirve para pedir perdón y también para pedir paso, como «perdone»."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "En la escala de respuestas a «Zer moduz?», ¿qué va justo después de «ondo»?",
+          "opciones": [
+            "oso ondo",
+            "gaizki",
+            "eta zu?",
+            "hala-hola"
+          ],
+          "correcta": 3,
+          "explicacion": "De mejor a peor: oso ondo, ondo, hala-hola, gaizki."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Si «oso ondo» es «muy bien», «muy mal» será…",
+          "opciones": [
+            "gaizki oso",
+            "oso gaizki",
+            "oso hala-hola",
+            "ez ondo"
+          ],
+          "correcta": 1,
+          "explicacion": "«Oso» va delante y sirve con cualquier cosa: oso ondo, oso gaizki."
         }
       ]
     },
@@ -2099,7 +2235,8 @@
             "euskara"
           ],
           "correcta": 0,
-          "explicacion": "Desde el mediodía hasta el anochecer."
+          "explicacion": "Desde el mediodía hasta el anochecer.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
@@ -2278,7 +2415,8 @@
             "bai"
           ],
           "correcta": 0,
-          "explicacion": "Respuesta estándar."
+          "explicacion": "Respuesta estándar.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
