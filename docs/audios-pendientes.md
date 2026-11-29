@@ -1,6 +1,81 @@
 # Audios pendientes — para Miguel
 
-## Lo último · Repaso con Zubiri, lote 1 (28/11/2026): 3 frases y 3 palabras
+## Lo último · Repaso con Zubiri, lote 2 (29/11/2026): 55 frases y 3 palabras
+
+Segunda tanda del repaso de Ric contra la gramática de Zubiri: fichas reescritas o partidas
+(sobre todo las unidades 10 y 11, que eran muy densas) y ejemplos nuevos. Las frases de los
+bloques «Frases para verlo funcionar» del pasado ya van en una sola línea, `<b>frase</b> — traducción`,
+así que ahora también las encuentra el guion.
+
+Frases de ficha (las encuentra `node generar-cuerpos.mjs`, como siempre):
+
+| Tema | Frase | Traducción |
+|---|---|---|
+| 5.2 | mahaiaren gainean | encima de la mesa |
+| 5.2 | ohearen azpian | debajo de la cama |
+| 5.2 | mahai honen gainean | encima de esta mesa |
+| 5.2 | ohe horren azpian | debajo de esa cama |
+| 5.2 | etxe baten aurrean | delante de una casa |
+| 5.3 | ile urdina | el pelo canoso |
+| 6.1 | Zer ordutan? | ¿A qué hora? |
+| 6.1 | Zer ordutan? — Hiruretan. | ¿A qué hora? — A las tres. |
+| 6.4 | hotz egiten du | Hace frío. |
+| 6.4 | bero egiten du | Hace calor. |
+| 6.4 | euria egiten du | Llueve. |
+| 6.4 | elurra egiten du | Nieva. |
+| 7.2 | ez dago libururik | No hay libros. |
+| 7.2 | ez daukat katurik | No tengo gatos. |
+| 7.2 | Kaferik nahi duzu? | ¿Quieres café? |
+| 7.2 | Galderarik? | ¿Alguna pregunta? |
+| 7.4 | ni ogia jaten ari naiz | Estoy comiendo pan. |
+| 8.5 | Zenbatean daude sagarrak? | ¿A cuánto están las manzanas? |
+| 9.2 | ikusten dut | Veo. (es lo que hago) |
+| 9.2 | ikusi dut | He visto. (ya está hecho) |
+| 9.3 | begi bat | un ojo |
+| 9.3 | esku bat | una mano |
+| 9.3 | hankak | las piernas |
+| 9.3 | hanka bat | una pierna |
+| 10.1 | Ni ikaslea nintzen, eta orain irakaslea naiz. | Yo era estudiante, y ahora soy profesor. |
+| 10.1 | Nire aitona sukaldaria zen. | Mi abuelo era cocinero. |
+| 10.1 | Atzo jaieguna zen. | Ayer era festivo. |
+| 10.1 | Gu Bilbokoak ginen. | Nosotros éramos de Bilbao. |
+| 10.1 | Haiek euskaldunak ziren. | Ellos hablaban euskera. |
+| 10.2 | Nik kotxe bat nuen, orain ez dut. | Yo tenía un coche; ahora no. |
+| 10.2 | Zer egin zenuen atzo? | ¿Qué hiciste ayer? |
+| 10.2 | Guk ez genuen dirurik. | No teníamos dinero. |
+| 10.2 | Haiek bi seme zituzten. | Ellos tenían dos hijos. |
+| 10.3 | Atzo etxean nengoen, eta gaur lanean nago. | Ayer estaba en casa, y hoy estoy en el trabajo. |
+| 10.3 | Zu non zeunden atzo? | ¿Dónde estabas tú ayer? |
+| 10.3 | Gu ez geunden hor. | Nosotros no estábamos ahí. |
+| 10.4 | etortzen naiz | vengo |
+| 10.4 | Gaur kafea edan dut. | Hoy he tomado café. |
+| 10.4 | Atzo kafea edan nuen. | Ayer tomé café. |
+| 10.4 | Lehen kafea edaten nuen. | Antes tomaba café. |
+| 10.4 | Gaur Bilbora joan naiz. | Hoy he ido a Bilbao. |
+| 10.4 | Lehen Bilbora joaten nintzen. | Antes iba a Bilbao. |
+| 11.2 | Irakaslea izango naiz. | Seré profesor. |
+| 11.2 | Etxe bat izango dut. | Tendré una casa. |
+| 11.2 | Bihar etxean egongo naiz. | Mañana estaré en casa. |
+| 11.3 | handiagoa da | Es más grande. |
+| 11.3 | Gernika Bilbo baino txikiagoa da. | Gernika es más pequeña que Bilbao. |
+| 11.3 | Nire etxea zure etxea baino zaharragoa da. | Mi casa es más vieja que la tuya. |
+| 11.3 | txikiena | el más pequeño |
+| 11.3 | politena | el más bonito |
+| 11.3 | zaharrena | el más viejo |
+| 11.3 | Mikel da txikiena. | Mikel es el más pequeño. |
+| 11.3 | Gernika Bilbo bezain polita da. | Gernika es tan bonita como Bilbao. |
+| 11.3 | Hau hobea da. | Esto es mejor. |
+| 11.3 | Kafe gehiago nahi duzu? | ¿Quieres más café? |
+
+Palabras nuevas del Diccionario (las encuentra `node generar-faltantes.mjs`):
+
+| Unidad | Palabra | Traducción |
+|---|---|---|
+| 5 | ile urdina | el pelo canoso |
+| 6 | zer ordutan? | ¿a qué hora? |
+| 8 | zenbatean? | ¿a cuánto? (el precio) |
+
+## Antes · Repaso con Zubiri, lote 1 (28/11/2026): 3 frases y 3 palabras
 
 Ric ha repasado las fichas contra la gramática de Zubiri. La corrección más
 importante es del 8.4: con «ahal» y «ezin» el auxiliar es el del verbo, así que

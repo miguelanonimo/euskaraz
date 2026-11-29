@@ -40,7 +40,7 @@
   "gramatica": [
     {
       "titulo": "La hora va en plural",
-      "cuerpo": "En euskera las horas son <b>plurales</b>, porque se cuentan campanadas. Por eso llevan la <b>-ak</b> del plural que ya conoces y el verbo va en <b>dira</b> (son):\n\n<b>ordu bata da</b> — Es la una.\n<b>ordu biak dira</b> — Son las dos.\n<b>hirurak dira</b> — Son las tres.\n<b>laurak dira</b> — Son las cuatro.\n<b>bostak dira</b> — Son las cinco.\n<b>seiak dira</b> — Son las seis.\n<b>zazpiak dira</b> — Son las siete.\n<b>zortziak dira</b> — Son las ocho.\n<b>bederatziak dira</b> — Son las nueve.\n<b>hamarrak dira</b> — Son las diez.\n<b>hamaikak dira</b> — Son las once.\n<b>hamabiak dira</b> — Son las doce.\n\nLa una y las dos son la excepción: llevan <b>ordu</b> delante, y la una va en singular (<i>ordu bata <b>da</b></i>).\n\nSon los números de la cuarta unidad con el artículo pegado. <i>hiru</i> → <i>hirurak</i>, <i>lau</i> → <i>laurak</i>, <i>bost</i> → <i>bostak</i>.\n\nY las palabras para decir en qué parte del día:\n\n<b>ordua</b> — la hora\n<b>eguna</b> — el día\n<b>goiza</b> — la mañana\n<b>arratsaldea</b> — la tarde\n<b>iluntzea</b> — el anochecer\n<b>gaua</b> — la noche\n\nDos ya las traías de los saludos: <i>egun on</i> lleva <i>egun</i> («día») y <i>arratsalde on</i> lleva <i>arratsalde</i> («tarde»), las dos sin la <b>-a</b> final, que es el artículo. Ojo con <i>egun on</i>: se dice por la mañana, pero «mañana» es <b>goiza</b>; <i>egun on</i> es literalmente «buen día». <b>Iluntzea</b> es la que no tiene equivalente cómodo en castellano: ese rato entre que se va la luz y es de noche.",
+      "cuerpo": "Las horas van en <b>plural</b>, como en castellano: son las tres, <b>hirurak dira</b>. Por eso llevan la <b>-ak</b> del plural que ya conoces y el verbo va en <b>dira</b> (son):\n\n<b>ordu bata da</b> — Es la una.\n<b>ordu biak dira</b> — Son las dos.\n<b>hirurak dira</b> — Son las tres.\n<b>laurak dira</b> — Son las cuatro.\n<b>bostak dira</b> — Son las cinco.\n<b>seiak dira</b> — Son las seis.\n<b>zazpiak dira</b> — Son las siete.\n<b>zortziak dira</b> — Son las ocho.\n<b>bederatziak dira</b> — Son las nueve.\n<b>hamarrak dira</b> — Son las diez.\n<b>hamaikak dira</b> — Son las once.\n<b>hamabiak dira</b> — Son las doce.\n\nLa una y las dos son la excepción: llevan <b>ordu</b> delante, y la una va en singular (<i>ordu bata <b>da</b></i>).\n\nSon los números que ya sabes con el artículo de plural pegado: <i>bost</i> → <i>bostak</i>, <i>sei</i> → <i>seiak</i>. Y fíjate en dos: <i>hiru</i> y <i>lau</i> recuperan una <b>-r-</b> antigua (<i>hirur</i>, <i>laur</i>) en cuanto llevan terminación, y por eso son <b>hirurak</b> y <b>laurak</b>. Esa misma <b>-r-</b> volverá a salir en <i>hiruretan</i>, «a las tres».\n\nY las palabras para decir en qué parte del día:\n\n<b>ordua</b> — la hora\n<b>eguna</b> — el día\n<b>goiza</b> — la mañana\n<b>arratsaldea</b> — la tarde\n<b>iluntzea</b> — el anochecer\n<b>gaua</b> — la noche\n\nDos ya las traías de los saludos: <i>egun on</i> lleva <i>egun</i> («día») y <i>arratsalde on</i> lleva <i>arratsalde</i> («tarde»), las dos sin la <b>-a</b> final, que es el artículo. Ojo con <i>egun on</i>: se dice por la mañana, pero «mañana» es <b>goiza</b>; <i>egun on</i> es literalmente «buen día». <b>Iluntzea</b> es la que no tiene equivalente cómodo en castellano: ese rato entre que se va la luz y es de noche.",
       "ejemplos": [
         {
           "eu": "zer ordu da?",
@@ -84,7 +84,7 @@
     },
     {
       "titulo": "«A las…» se dice con -etan",
-      "cuerpo": "Para decir <b>a qué hora</b> pasa algo se usa el locativo <b>-n</b> de la unidad anterior, pero sobre un plural. La forma que sale es <b>-etan</b>:\n\n<b>hirurak</b> (las tres) → <b>hiruretan</b> (a las tres)\n<b>bostak</b> → <b>bostetan</b>\n<b>zazpiak</b> → <b>zazpietan</b>\n<b>hamarrak</b> → <b>hamarretan</b>\n\nY las dos excepciones de siempre:\n<b>ordu batean</b> — a la una\n<b>ordu bietan</b> — a las dos\n\nY con «y media» el <b>-etan</b> se pega a <b>erdiak</b>, dejando la hora desnuda igual que antes:\n<b>hiru eta erdietan</b> — a las tres y media\n<b>zortzi eta erdietan</b> — a las ocho y media\n\nEse <b>-etan</b> no es solo para las horas: es el locativo de <b>plural</b> en general. <i>etxe<b>etan</b></i> = en las casas, <i>herri<b>etan</b></i> = en los pueblos. Compáralo con el singular: <i>etxe<b>an</b></i>, en la casa.",
+      "cuerpo": "La pregunta es esta:\n\n<b>Zer ordutan?</b> — ¿A qué hora?\n\nLa pregunta ya lleva el «en» dentro (<i>ordu-tan</i>), y la respuesta también (<i>hirur-etan</i>):\n\n<b>Zer ordutan? — Hiruretan.</b> — ¿A qué hora? — A las tres.\n\nEse «a las…» es el «en» que ya conoces (<i>etxean</i>), pero en plural, porque las horas son plurales. El «en» de plural es <b>-etan</b>:\n\n<b>hirurak</b> (las tres) → <b>hiruretan</b> (a las tres)\n<b>bostak</b> → <b>bostetan</b>\n<b>zazpiak</b> → <b>zazpietan</b>\n<b>hamarrak</b> → <b>hamarretan</b>\n\nY las dos excepciones de siempre:\n<b>ordu batean</b> — a la una\n<b>ordu bietan</b> — a las dos\n\nY con «y media» el <b>-etan</b> se pega a <b>erdiak</b>, dejando la hora desnuda igual que antes:\n<b>hiru eta erdietan</b> — a las tres y media\n<b>zortzi eta erdietan</b> — a las ocho y media\n\nEse <b>-etan</b> no es solo para las horas: es el locativo de <b>plural</b> en general. <i>etxe<b>etan</b></i> = en las casas, <i>herri<b>etan</b></i> = en los pueblos. Compáralo con el singular: <i>etxe<b>an</b></i>, en la casa.",
       "ejemplos": [
         {
           "eu": "zortzietan nago etxean",
@@ -281,24 +281,6 @@
       "subnivel": "6.3"
     },
     {
-      "titulo": "Cómo suena esto en Bizkaia",
-      "cuerpo": "Los meses son de las cosas más estables del idioma y en Bizkaia se dicen igual que en batua. Lo que sí cambia es lo de alrededor.\n\nPara preguntar por una fecha, en vez de <b>noiz?</b> (cuándo) oirás muchas veces <b>zenbatean?</b>, literalmente «¿en cuánto?».",
-      "ejemplos": [
-        {
-          "eu": "zorionak!",
-          "es": "¡Felicidades! / ¡Feliz cumpleaños!",
-          "audio": "unidades/u12/zorionak.mp3"
-        },
-        {
-          "eu": "zorionak zuri!",
-          "es": "¡Feliz cumpleaños!",
-          "audio": "unidades/u6/zorionak-zuri.mp3"
-        }
-      ],
-      "subnivel": "6.3",
-      "registro": "bizkaiera"
-    },
-    {
       "titulo": "El año tenía dos estaciones, no cuatro",
       "cuerpo": "Mira los nombres con calma, porque cuentan algo:\n\n<b>uda</b> — el verano\n<b>negua</b> — el invierno\n<b>udaberria</b> — la primavera\n<b>udazkena</b> — el otoño\n\nLos dos primeros son palabras propias, sin parecido entre sí. Los dos últimos <b>están hechos con el primero</b>:\n\n<i>uda</i> (verano) + <i>berri</i> (nuevo) → <b>udaberri</b>, «el verano nuevo» — el que está por venir\n<i>uda</i> (verano) + <i>azken</i> (último) → <b>udazken</b>, «el final del verano»\n\nNo es una casualidad, tradicionalmente el año vasco se partía en <b>dos</b>: verano e invierno, la temporada de trabajo fuera y la de estar dentro. Cuando hicieron falta las otras dos, no se inventaron palabras nuevas: se colocaron como el principio y el final del verano.\n\nCompáralo con el castellano, donde «primavera» viene del latín <i>prima vera</i>, «el primer verdor», y no tiene nada que ver con «verano». Cada lengua cortó el año por donde le importaba.",
       "ejemplos": [
@@ -332,7 +314,7 @@
     },
     {
       "titulo": "El tiempo se «hace», como en castellano",
-      "cuerpo": "Para hablar del tiempo, el euskera usa <b>egin</b> (hacer). Todavía no lo hemos visto por dentro —eso es la unidad siguiente—, así que de momento apréndete estas dos enteras, como fórmulas:\n\n<b>udaberrian euria egiten du</b> — En primavera llueve.\n<b>neguan hotz egiten du</b> — En invierno hace frío.\n\nFíjate en que <i>euria</i> (la lluvia) y <i>hotza</i> (el frío) son sustantivos, no verbos: literalmente es «hace lluvia», «hace frío». Igual que en castellano.\n\nY para preguntar u opinar sobre el tiempo en general se usa <b>eguraldia</b>:\n\n<b>gaur eguraldi ona dago</b> — Hoy hace buen tiempo.\n\nLo que se ve al mirar por la ventana:\n\n<b>eguzkia</b> — el sol\n<b>euria</b> — la lluvia\n<b>elurra</b> — la nieve\n<b>haizea</b> — el viento\n<b>hodeia</b> — la nube\n<b>beroa</b> — el calor\n<b>hotza</b> — el frío\n\n<i>Eguzkia</i> lleva dentro <b>egun</b>, el día — que a su vez está en <i>egun on</i> y en <i>egutegia</i>. Es de las piezas más repetidas del idioma.",
+      "cuerpo": "Para hablar del tiempo, el euskera usa <b>egin</b> (hacer). Todavía no lo hemos visto por dentro —eso es la unidad siguiente—, así que de momento apréndete estas dos enteras, como fórmulas:\n\n<b>udaberrian euria egiten du</b> — En primavera llueve.\n<b>neguan hotz egiten du</b> — En invierno hace frío.\n\nFíjate en que <i>euria</i> (la lluvia) y <i>hotz</i> (frío) son sustantivos, no verbos: literalmente es «hace lluvia», «hace frío», igual que en castellano.\n\nPero mira las dos frases otra vez: una lleva artículo y la otra no. Y es así siempre.\n\nCon el frío y el calor, la palabra va <b>sin artículo</b>:\n\n<b>hotz egiten du</b> — Hace frío.\n<b>bero egiten du</b> — Hace calor.\n\nCon lo que cae del cielo, <b>con artículo</b>:\n\n<b>euria egiten du</b> — Llueve.\n<b>elurra egiten du</b> — Nieva.\n\nAsí que nada de «hotza egiten du».\n\nY para preguntar u opinar sobre el tiempo en general se usa <b>eguraldia</b>:\n\n<b>gaur eguraldi ona dago</b> — Hoy hace buen tiempo.\n\nLo que se ve al mirar por la ventana:\n\n<b>eguzkia</b> — el sol\n<b>euria</b> — la lluvia\n<b>elurra</b> — la nieve\n<b>haizea</b> — el viento\n<b>hodeia</b> — la nube\n<b>beroa</b> — el calor\n<b>hotza</b> — el frío\n\n<i>Eguzkia</i> lleva dentro <b>egun</b>, el día — que a su vez está en <i>egun on</i> y en <i>egutegia</i>. Es de las piezas más repetidas del idioma.",
       "ejemplos": [
         {
           "eu": "udaberrian euria egiten du",
@@ -366,7 +348,7 @@
     },
     {
       "titulo": "«Gabon» y «Gabonak»: cuidado con la -k",
-      "cuerpo": "Aquí hay una coincidencia que confunde si no se avisa.\n\n<b>gabon</b> — buenas noches. Lo tienes desde la unidad 1.\n<b>gabonak</b> — la Navidad.\n\nLa segunda es literalmente el plural de la primera: <i>las buenas noches</i>, las noches buenas del año. Va casi siempre en plural y con mayúscula.\n\nAsí que si alguien te dice <i>Gabon</i> por la noche te está dando las buenas noches, y si te habla de <i>Gabonak</i> te está hablando de las fiestas. El contexto lo deja claro enseguida, pero la primera vez despista.\n\nEl resto del calendario festivo:\n\n<b>jaiak</b> — las fiestas\n<b>jaieguna</b> — el día festivo, literalmente «día de fiesta»\n<b>urte Berri</b> — el Año Nuevo\n<b>aste Santua</b> — la Semana Santa\n<b>oporrak</b> — las vacaciones\n\nTres se descifran con lo que ya tienes: <i>jaieguna</i> es <b>jai</b> + <b>egun</b>; <i>Urte Berri</i> es «año nuevo» con el adjetivo detrás, como siempre; y <i>Aste Santua</i> lleva la <b>astea</b> del tema anterior. <i>Oporrak</i> va en plural, como las vacaciones en castellano.",
+      "cuerpo": "Aquí hay una coincidencia que confunde si no se avisa.\n\n<b>gabon</b> — buenas noches. Lo tienes desde los saludos.\n<b>gabonak</b> — la Navidad.\n\nLa segunda es literalmente el plural de la primera: <i>las buenas noches</i>, las noches buenas del año. Va casi siempre en plural y con mayúscula.\n\nAsí que si alguien te dice <i>Gabon</i> por la noche te está dando las buenas noches, y si te habla de <i>Gabonak</i> te está hablando de las fiestas. El contexto lo deja claro enseguida, pero la primera vez despista.\n\nEl resto del calendario festivo:\n\n<b>jaiak</b> — las fiestas\n<b>jaieguna</b> — el día festivo, literalmente «día de fiesta»\n<b>Urte Berri</b> — el Año Nuevo\n<b>Aste Santua</b> — la Semana Santa\n<b>oporrak</b> — las vacaciones\n\nTres se descifran con lo que ya tienes: <i>jaieguna</i> es <b>jai</b> + <b>egun</b>; <i>Urte Berri</i> es «año nuevo» con el adjetivo detrás, como siempre; y <i>Aste Santua</i> lleva la <b>astea</b> del tema anterior. <i>Oporrak</i> va en plural, como las vacaciones en castellano.",
       "ejemplos": [
         {
           "eu": "gabon",
@@ -413,12 +395,12 @@
           "audio": "unidades/u6/aratusteak.mp3"
         },
         {
-          "eu": "aste Nagusia",
+          "eu": "Aste Nagusia",
           "es": "la Semana Grande de Bilbao",
           "audio": "unidades/u6/aste-nagusia.mp3"
         },
         {
-          "eu": "urriko Azken Astelehena",
+          "eu": "Urriko Azken Astelehena",
           "es": "el último lunes de octubre — la feria de Gernika",
           "audio": "unidades/u6/urriko-azken-astelehena.mp3"
         }
@@ -1022,6 +1004,13 @@
       "audio": "unidades/u6/nagusi.mp3",
       "categoria": "adjetivo",
       "subnivel": "6.5"
+    },
+    {
+      "nota": null,
+      "eu": "zer ordutan?",
+      "es": "¿a qué hora?",
+      "categoria": "otros",
+      "subnivel": "6.1"
     }
   ],
   "ejercicios": [
@@ -3671,6 +3660,74 @@
         }
       ],
       "subnivel": "6.1"
+    },
+    {
+      "id": "u6-g59",
+      "subnivel": "6.1",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "¿Cómo preguntas «¿a qué hora?»?",
+          "opciones": [
+            "Zer ordutan?",
+            "Zer ordu da?",
+            "Noiz da?",
+            "Zenbat da?"
+          ],
+          "correcta": 0,
+          "explicacion": "«Zer ordu da?» es «¿qué hora es?». Para «¿a qué hora?», la pregunta lleva el «en»: zer ordutan?"
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "Te preguntan «Zer ordutan?». ¿Qué quieren saber?",
+          "opciones": [
+            "A qué hora",
+            "Qué hora es",
+            "Cuántas horas",
+            "Qué día"
+          ],
+          "correcta": 0,
+          "explicacion": "Zer ordutan? — ¿A qué hora?"
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Zer ordutan? — ____ (a las tres)",
+          "opciones": [
+            "Hiruretan",
+            "Hirurak",
+            "Hiru",
+            "Hirurak dira"
+          ],
+          "correcta": 0,
+          "explicacion": "Se contesta con el «en» de plural: hiruretan."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "Zer ordutan? — ____ (a las ocho y media)",
+          "opciones": [
+            "Zortzi eta erdietan",
+            "Zortziak eta erdietan",
+            "Zortzi eta erdiak",
+            "Zortzietan eta erdi"
+          ],
+          "correcta": 0,
+          "explicacion": "Con «y media», la hora va desnuda y el -etan se pega a erdiak."
+        },
+        {
+          "tipo": "traducir",
+          "instruccion": "Escríbelo en euskera",
+          "es": "¿A qué hora?",
+          "respuestas": [
+            "zer ordutan",
+            "zein ordutan"
+          ],
+          "pista": "La pregunta ya lleva el «en» dentro."
+        }
+      ]
     },
     {
       "id": "u6-g51",

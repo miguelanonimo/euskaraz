@@ -67,18 +67,13 @@
       "subnivel": "5.1"
     },
     {
-      "titulo": "«En» se dice con -n al final",
-      "cuerpo": "Lo anticipamos en la unidad de preguntas: <b>Non?</b> se responde con <b>-n</b>. Aquí van los detalles.\n\nEl euskera no tiene preposiciones delante: pone sufijos detrás. El <b>-n</b> va después del artículo:\n\n<b>etxea</b> (la casa) → <b>etxean</b> (en la casa)\n<b>eskola</b> (la escuela) → <b>eskolan</b>\n<b>kalea</b> (la calle) → <b>kalean</b>\n\nCon nombres de lugar, se añade <b>-n</b> directamente si acaba en vocal:\n\n<b>Bilbo</b> → <b>Bilbon</b>\n<b>Gernika</b> → <b>Gernikan</b>\n\nSi acaba en consonante, se intercala una -e-: <b>Gasteiz</b> → <b>Gasteizen</b>.",
+      "titulo": "«En» se dice con -an",
+      "cuerpo": "Ya lo viste con las preguntas: <b>Non?</b> se responde con <b>-n</b>. Aquí van los detalles.\n\nEl euskera no tiene preposiciones delante: pone terminaciones detrás. La del «en» es <b>-an</b>, y se pega a la palabra tal como viene en el diccionario, sin artículo:\n\n<b>etxe</b> (casa) → <b>etxean</b> (en casa, en la casa)\n<b>kale</b> (calle) → <b>kalean</b> (en la calle)\n<b>sukalde</b> (cocina) → <b>sukaldean</b> (en la cocina)\n\nSi la palabra ya acaba en <b>-a</b>, las dos aes se quedan en una:\n\n<b>eskola</b> (escuela) → <b>eskolan</b> (en la escuela)\n\nNo lo pienses como «el artículo más una -n». Con <i>etxea</i> sale lo mismo por casualidad, pero con otras palabras falla, como verás en la ficha siguiente. La pieza es <b>-an</b>, y va sobre la palabra pelada.\n\nCon nombres de lugar, que no llevan artículo, basta con <b>-n</b> si acaban en vocal:\n\n<b>Bilbo</b> → <b>Bilbon</b>\n<b>Gernika</b> → <b>Gernikan</b>",
       "ejemplos": [
         {
           "eu": "Bilbon bizi naiz",
           "es": "Vivo en Bilbao.",
           "audio": "unidades/u6/bilbon-bizi-naiz.mp3"
-        },
-        {
-          "eu": "lanean nago",
-          "es": "Estoy en el trabajo.",
-          "audio": "unidades/u6/lanean-nago.mp3"
         },
         {
           "eu": "sukaldean dago",
@@ -89,8 +84,8 @@
       "subnivel": "5.1"
     },
     {
-      "titulo": "Tras consonante no es -n: es -ean",
-      "cuerpo": "Con <b>etxea</b> → <b>etxean</b> parece que basta con pegarle una -n al artículo. Funciona mientras la palabra acabe en vocal.\n\nSi acaba en <b>consonante</b>, el «en» es <b>-ean</b>:\n\n<b>lan</b> (trabajo) → <b>lan<u>ean</u></b> (en el trabajo)\n<b>komun</b> (baño) → <b>komun<u>ean</u></b> (en el baño)\n\nDecir «lanan» o «komunan» es un tropiezo muy corriente de quien viene del castellano: se pega la -n sin mirar cómo acaba la palabra.\n\nCon los nombres de lugar pasa lo mismo, solo que sin la -a-, porque no llevan artículo: <b>Gasteiz</b> → <b>Gasteiz<u>en</u></b>.",
+      "titulo": "Tras consonante no es -an: es -ean",
+      "cuerpo": "Con <b>etxe</b> → <b>etxean</b> o <b>sukalde</b> → <b>sukaldean</b>, la palabra acaba en vocal y el <i>-an</i> se pega sin más.\n\nSi acaba en <b>consonante</b>, entra una <b>-e-</b> de enlace para poder pronunciarlo, y el «en» queda en <b>-ean</b>:\n\n<b>lan</b> (trabajo) → <b>lan<u>ean</u></b> (en el trabajo)\n<b>komun</b> (baño) → <b>komun<u>ean</u></b> (en el baño)\n\nDecir «lanan» o «komunan» es un tropiezo muy corriente de quien viene del castellano: como la palabra se aprendió con su artículo puesto —<i>lana</i>, <i>komuna</i>—, se le pega la -n a eso. Pero esa -a no era de la palabra.\n\nCon los nombres de lugar pasa lo mismo: si acaban en consonante, entra la -e- delante de la -n. <b>Gasteiz</b> → <b>Gasteiz<u>en</u></b>.",
       "ejemplos": [
         {
           "eu": "lanean nago",
@@ -102,7 +97,7 @@
     },
     {
       "titulo": "«Bere» o «haren»: dos maneras de decir «su»",
-      "cuerpo": "En la segunda unidad te avisé de que <i>haren</i> tenía compañera, <b>bere</b>, y de que la diferencia no se podía ver todavía. Aquí sí, porque ya sabes montar una frase con alguien dentro.\n\n<b>Jon bere etxean dago</b> — Jon está en su casa. En la suya.\n<b>Jon haren etxean dago</b> — Jon está en su casa. En la de otro.\n\nLa misma frase en castellano, dos situaciones distintas en euskera. El castellano dice «su» para las dos y lo deja al contexto; el euskera lo resuelve con la palabra.\n\n<b>La regla, en una línea</b>\nSi el dueño es quien hace o recibe la acción de esa misma frase, <b>bere</b>. Si el dueño está fuera de la frase, <b>haren</b>.\n\nEso explica por qué en la unidad 2 solo salía <i>haren</i>: con «ser» el dueño nunca está dentro (<i>haren laguna ikaslea da</i> — su amigo es estudiante).\n\n<b>En plural, igual</b>\n<b>beren</b> — lo suyo, de ellos mismos\n<b>haien</b> — lo de aquellos otros\n\n<b>Y ahora, la realidad</b>\nEso es la norma escrita. Hablando —y en Bizkaia especialmente— <b>bere</b> se ha comido a <i>haren</i> y se usa para todo. Euskaltzaindia no ha dictado una norma cerrada sobre esto, pero su gramática y su manual recogen la regla de arriba y avisan de que en los dialectos occidentales se está perdiendo la distinción, con la ambigüedad que eso trae.\n\nTraducido a lo práctico: si oyes <i>bere</i> donde esperabas <i>haren</i>, no es que hablen mal, es el uso real. Y si escribes, mantener la diferencia es fácil y se entiende mejor.",
+      "cuerpo": "Cuando apareció <i>haren</i> te avisé de que tenía compañera, <b>bere</b>, y de que la diferencia no se podía ver todavía. Aquí sí, porque ya sabes montar una frase con alguien dentro.\n\n<b>Jon bere etxean dago</b> — Jon está en su casa. En la suya.\n<b>Jon haren etxean dago</b> — Jon está en su casa. En la de otro.\n\nLa misma frase en castellano, dos situaciones distintas en euskera. El castellano dice «su» para las dos y lo deja al contexto; el euskera lo resuelve con la palabra.\n\n<b>La regla, en una línea</b>\nSi el dueño es quien hace o recibe la acción de esa misma frase, <b>bere</b>. Si el dueño está fuera de la frase, <b>haren</b>.\n\nAntes solo salía <i>haren</i> porque todavía no había frases con el dueño dentro.\n\n<b>En plural, igual</b>\n<b>beren</b> — lo suyo, de ellos mismos\n<b>haien</b> — lo de aquellos otros\n\n<b>Y ahora, la realidad</b>\nEso es la norma escrita. Hablando —y en Bizkaia especialmente— <b>bere</b> se ha comido a <i>haren</i> y se usa para todo. Euskaltzaindia no ha dictado una norma cerrada sobre esto, pero su gramática y su manual recogen la regla de arriba y avisan de que en los dialectos occidentales se está perdiendo la distinción, con la ambigüedad que eso trae.\n\nTraducido a lo práctico: si oyes <i>bere</i> donde esperabas <i>haren</i>, no es que hablen mal, es el uso real. Y si escribes, mantener la diferencia es fácil y se entiende mejor.",
       "ejemplos": [
         {
           "eu": "Jon bere etxean dago",
@@ -197,7 +192,7 @@
     },
     {
       "titulo": "Los colores van donde van los adjetivos",
-      "cuerpo": "Nada nuevo, en realidad: los colores son adjetivos y se colocan igual que <i>handi</i> o <i>txiki</i>, que ya viste en esta unidad. Detrás del sustantivo, y con el artículo al final del grupo:\n\n<b>etxe</b> + <b>gorri</b> + <b>-a</b> → <b>etxe gorria</b> (la casa roja)\n<b>mahai</b> + <b>zuri</b> + <b>-a</b> → <b>mahai zuria</b> (la mesa blanca)\n\nFíjate en que el color pierde su <i>-a</i> de diccionario cuando va acompañando: no es «etxe gorriaa», el artículo se pone una vez y punto.\n\nY con posesivo delante, como siempre:\n\n<b>nire logela urdina da</b> — Mi habitación es azul.\n\nLa paleta entera del tema:\n\n<b>gorria</b> — rojo\n<b>urdina</b> — azul\n<b>horia</b> — amarillo\n<b>berdea</b> — verde\n<b>zuria</b> — blanco\n<b>beltza</b> — negro\n<b>grisa</b> — gris\n<b>marroia</b> — marrón\n<b>arrosa</b> — rosa\n<b>morea</b> — morado\n<b>laranja</b> — naranja\n\nVarios se reconocen a la primera —<i>grisa</i>, <i>marroia</i>, <i>arrosa</i>—, así que la lista es más corta de lo que parece.",
+      "cuerpo": "Nada nuevo, en realidad: los colores son adjetivos y se colocan igual que <i>handi</i> o <i>txiki</i>, que ya viste en esta unidad. Detrás del sustantivo, y con el artículo al final del grupo:\n\n<b>etxe</b> + <b>gorri</b> + <b>-a</b> → <b>etxe gorria</b> (la casa roja)\n<b>mahai</b> + <b>zuri</b> + <b>-a</b> → <b>mahai zuria</b> (la mesa blanca)\n\nLa <i>-a</i> que ves en la lista de abajo (<i>gorria</i>, <i>urdina</i>) es el artículo, no parte del color: la palabra es <i>gorri</i>, <i>urdin</i>. Por eso va una sola vez, al final del grupo: <b>etxe gorria</b>, nunca «etxea gorria».\n\nY con posesivo delante, como siempre:\n\n<b>nire logela urdina da</b> — Mi habitación es azul.\n\nLa paleta entera del tema:\n\n<b>gorria</b> — rojo\n<b>urdina</b> — azul\n<b>horia</b> — amarillo\n<b>berdea</b> — verde\n<b>zuria</b> — blanco\n<b>beltza</b> — negro\n<b>grisa</b> — gris\n<b>marroia</b> — marrón\n<b>arrosa</b> — rosa\n<b>morea</b> — morado\n<b>laranja</b> — naranja\n\nVarios se reconocen a la primera —<i>grisa</i>, <i>marroia</i>, <i>arrosa</i>—, así que la lista es más corta de lo que parece.\n\nY un dato curioso de <i>urdina</i>: cubre algo más que nuestro azul. Hablando del pelo, es el gris de las canas:\n\n<b>ile urdina</b> — el pelo canoso\n\n(<i>Ile</i> es el pelo; lo verás con el cuerpo.)",
       "ejemplos": [
         {
           "eu": "etxe gorria",
@@ -262,26 +257,26 @@
       "cuerpo": "Este tema es sobre todo vocabulario, y hay bastante. Ordenado se aprende mucho mejor que en una lista suelta, así que aquí va por zonas.\n\n<b>Lo que ves antes de entrar</b>\n\n<b>etxea</b> — la casa\n<b>atea</b> — la puerta\n<b>sarrera</b> — la entrada\n<b>eskailerak</b> — las escaleras\n<b>igogailua</b> — el ascensor\n<b>balkoia</b> — el balcón\n<b>lorategia</b> — el jardín\n<b>garajea</b> — el garaje\n<b>teilatua</b> — el tejado\n<b>horma</b> — la pared\n\n<b>Lo que hay dentro</b>\n\n<b>sukaldea</b> — la cocina\n<b>mahaia</b> — la mesa\n<b>aulkia</b> — la silla\n<b>ohea</b> — la cama\n<b>armairua</b> — el armario\n<b>sofa</b> — el sofá\n<b>telebista</b> — la televisión\n<b>hozkailua</b> — la nevera\n<b>leihoa</b> — la ventana\n<b>argia</b> — la luz\n<b>dutxa</b> — la ducha\n<b>ispilua</b> — el espejo\n\nLas habitaciones van aparte, en la ficha de al lado, porque tienen su propia lógica.\n\n<b>Dos que se descifran solas</b>\n\nFíjate en <i>igogailua</i> y <i>hozkailua</i>. Las dos acaban en <b>-gailu</b>, que es la pieza de «aparato»:\n\n<i>igo</i> (subir) + <b>-gailu</b> → <b>igogailua</b>, el aparato de subir\n<i>hotz</i> (frío) + <b>-gailu</b> → <b>hozkailua</b>, el aparato del frío\n\nLa consonante se ajusta al juntarse —<i>hotz</i> + <i>gailu</i> sale <i>hozkailu</i>—, la misma comodidad al hablar que hacía que <i>-ko</i> se volviera <i>-go</i> en la segunda unidad.\n\nEs un sufijo muy rentable: cuando más adelante te encuentres <i>garbigailua</i> (la lavadora) o <i>lehorgailua</i> (el secador), ya no serán palabras nuevas.\n\n<b>Y unas cuantas que ya sabes sin saberlo</b>\n\n<i>sofa</i>, <i>telebista</i>, <i>garajea</i>, <i>balkoia</i>, <i>dutxa</i>: son préstamos, y se entienden a la primera. De las veintitantas de este tema, esas cinco vienen regaladas.\n\n<b>Un apunte de «sukaldea»</b>\n\nPor dentro es <i>su</i> (fuego) + <i>alde</i> (lado, zona) + <b>-a</b>, el artículo: literalmente, «la zona del fuego», que es donde estaba el fogón de la casa. Y ojo, ese <i>alde</i> no tiene nada que ver con la «aldea» del castellano.\n\nSirve para las dos cosas: <b>la cocina como habitación</b> y <b>la cocina como aparato</b>, el fogón donde se guisa. Igual que en castellano.",
       "ejemplos": [
         {
-          "eu": "non dago komuna?",
-          "es": "¿Dónde está el baño?",
-          "audio": "unidades/u5/non-dago-komuna.mp3"
-        },
-        {
-          "eu": "telebista egongelan dago",
-          "es": "La televisión está en el salón.",
-          "audio": "unidades/u5/telebista-egongelan-dago.mp3"
-        },
-        {
           "eu": "mahai bat eta lau aulki",
           "es": "Una mesa y cuatro sillas.",
           "audio": "unidades/u5/mahai-bat-eta-lau-aulki.mp3"
+        },
+        {
+          "eu": "sukaldean dago",
+          "es": "Está en la cocina.",
+          "audio": "unidades/u6/sukaldean-dago.mp3"
+        },
+        {
+          "eu": "atea",
+          "es": "la puerta",
+          "audio": "unidades/u6/atea.mp3"
         }
       ],
       "subnivel": "5.2"
     },
     {
       "titulo": "Las habitaciones acaban casi todas en -gela",
-      "cuerpo": "Ya conoces <b>gela</b> (la habitación, el aula) y <b>logela</b> (el dormitorio). Pues el patrón sigue, y una vez lo ves te ahorras memorizar:\n\n<b>lo</b> (dormir) + gela → <b>logela</b>, el dormitorio\n<b>jan</b> (comer) + gela → <b>jangela</b>, el comedor\n<b>egon</b> (estar) + gela → <b>egongela</b>, el salón — literalmente «la habitación de estar»\n<b>bainu</b> (baño) + gela → <b>bainugela</b>, el cuarto de baño\n\nDe esas cuatro piezas ya tienes dos: <b>gela</b>, de hace un momento, y <b>egon</b>, del tema anterior de esta misma unidad. <i>Jan</i> (comer) llega en la unidad 7; apúntatela de paso, que aquí ya la ves trabajando.\n\n<b>Y ahora la que más te va a hacer falta fuera de casa.</b>\n\nEn casa, el cuarto de baño es <b>bainugela</b>. Pero en un bar, en un restaurante o en un museo, lo que se pregunta y lo que verás escrito en la puerta es otra palabra:\n\n<b>komuna</b> — el baño, el servicio\n\nY casi siempre en plural, porque son varios: <b>Komunak</b>. Es lo que pone en los carteles.\n\nAsí que si te pierdes buscándolo, la frase es <b>Non dago komuna?</b> — ¿dónde está el baño? Con <i>non</i> y <i>dago</i>, que ya son tuyos. <i>Bainugela</i> ahí no sonaría mal, pero sonaría a que preguntas por el cuarto de baño de una casa.",
+      "cuerpo": "Habitación es <b>gela</b> (también el aula, en la escuela). Y casi todas las habitaciones de la casa se forman con ella, así que en cuanto ves el patrón te ahorras memorizar:\n\n<b>lo</b> (dormir) + gela → <b>logela</b>, el dormitorio\n<b>jan</b> (comer) + gela → <b>jangela</b>, el comedor\n<b>egon</b> (estar) + gela → <b>egongela</b>, el salón — literalmente «la habitación de estar»\n<b>bainu</b> (baño) + gela → <b>bainugela</b>, el cuarto de baño\n\nDe las piezas de delante, <b>egon</b> ya es tuya: es el «estar» del principio de esta unidad. <i>Jan</i> (comer) llegará más adelante; apúntatela de paso, que aquí ya la ves trabajando.\n\n<b>Y ahora la que más te va a hacer falta fuera de casa.</b>\n\nEn casa, el cuarto de baño es <b>bainugela</b>. Pero en un bar, en un restaurante o en un museo, lo que se pregunta y lo que verás escrito en la puerta es otra palabra:\n\n<b>komuna</b> — el baño, el servicio\n\nY casi siempre en plural, porque son varios: <b>Komunak</b>. Es lo que pone en los carteles.\n\nAsí que si te pierdes buscándolo, la frase es <b>Non dago komuna?</b> — ¿dónde está el baño? Con <i>non</i> y <i>dago</i>, que ya son tuyos. <i>Bainugela</i> ahí no sonaría mal, pero sonaría a que preguntas por el cuarto de baño de una casa.",
       "ejemplos": [
         {
           "eu": "non dago komuna?",
@@ -303,8 +298,24 @@
     },
     {
       "titulo": "Encima, debajo, al lado: «mahai gainean»",
-      "cuerpo": "Ya sabes decir dónde está algo: <i>sukaldean dago</i>, está en la cocina. Para afinar —encima de la mesa, debajo de la cama— el euskera pone una palabra de sitio <b>detrás</b> del nombre:\n\n<b>gainean</b> — encima\n<b>azpian</b> — debajo\n<b>ondoan</b> — al lado\n<b>aurrean</b> — delante\n<b>atzean</b> — detrás\n<b>barruan</b> — dentro\n\nLas seis acaban en <b>-an</b>: llevan puesto el «en» que ya conoces. Y el nombre que va delante se queda <b>desnudo</b>, sin artículo:\n\n<b>mahai gainean</b> — encima de la mesa\n<b>ohe azpian</b> — debajo de la cama\n<b>ate ondoan</b> — al lado de la puerta\n<b>etxe aurrean</b> — delante de casa\n<b>armairu barruan</b> — dentro del armario\n\nEl orden es otra vez el contrario del castellano: primero la mesa, después el «encima». Y el tropiezo corriente es dejarle el artículo al nombre —«mahaia gainean»—, porque así se aprendió la palabra.\n\nDentro de una frase:\n\n<b>katua ohe azpian dago</b> — El gato está debajo de la cama.\n<b>telebista mahai gainean dago</b> — La televisión está encima de la mesa.\n\nCon personas no vale dejarlo desnudo. Quien hace de referencia lleva el «de» de <i>nire</i>:\n\n<b>nire ondoan</b> — a mi lado\n<b>zure atzean</b> — detrás de ti",
-      "ejemplos": [],
+      "cuerpo": "Ya sabes decir dónde está algo: <i>sukaldean dago</i>, está en la cocina. Para afinar —encima de la mesa, debajo de la cama— el euskera pone una palabra de sitio <b>detrás</b> del nombre:\n\n<b>gainean</b> — encima\n<b>azpian</b> — debajo\n<b>ondoan</b> — al lado\n<b>aurrean</b> — delante\n<b>atzean</b> — detrás\n<b>barruan</b> — dentro\n\nLas seis acaban en <b>-an</b>: llevan puesto el «en» que ya conoces. Y el nombre que va delante se queda <b>desnudo</b>, sin artículo:\n\n<b>mahai gainean</b> — encima de la mesa\n<b>ohe azpian</b> — debajo de la cama\n<b>ate ondoan</b> — al lado de la puerta\n<b>etxe aurrean</b> — delante de casa\n<b>armairu barruan</b> — dentro del armario\n\nEl orden es otra vez el contrario del castellano: primero la mesa, después el «encima». Y el tropiezo corriente es dejarle el artículo al nombre —«mahaia gainean»—, porque así se aprendió la palabra.\n\nDentro de una frase:\n\n<b>katua ohe azpian dago</b> — El gato está debajo de la cama.\n<b>telebista mahai gainean dago</b> — La televisión está encima de la mesa.\n\nCon personas no vale dejarlo desnudo. Quien hace de referencia lleva el «de» de <i>nire</i>:\n\n<b>nire ondoan</b> — a mi lado\n<b>zure atzean</b> — detrás de ti\n\n<b>También con «de»: mahaiaren gainean</b>\n\nVas a oír también la versión larga, con el «de» completo. Las dos valen y dicen lo mismo:\n\n<b>mahai gainean</b> — encima de la mesa\n<b>mahaiaren gainean</b> — encima de la mesa\n\n<b>ohe azpian</b> — debajo de la cama\n<b>ohearen azpian</b> — debajo de la cama\n\nLa larga es <i>mahaia</i> (la mesa) con el <b>-ren</b> de <i>aitaren anaia</i>, el «de» que ya conoces: palabra por palabra, «de la mesa encima». La corta es la más corriente, pero si oyes la larga, no está mal.\n\n<b>Con «este», «ese» o «un», siempre con «de»</b>\n\nAquí no hay elección. Si el nombre lleva un demostrativo o <i>bat</i>, ya no puede ir desnudo, y el «de» se lo lleva esa última palabra:\n\n<b>mahai honen gainean</b> — encima de esta mesa\n<b>ohe horren azpian</b> — debajo de esa cama\n<b>etxe baten aurrean</b> — delante de una casa\n\nLas formas son <i>hau</i> → <b>honen</b>, <i>hori</i> → <b>horren</b>, <i>hura</i> → <b>haren</b> (el «su» que ya conoces) y <i>bat</i> → <b>baten</b>. No se dice «mahai hau gainean» ni «etxe bat aurrean».\n\nEs lo mismo que pasa con las personas: <i>nire ondoan</i>, a mi lado. En cuanto hay alguien o algo señalado, va el «de».",
+      "ejemplos": [
+        {
+          "eu": "katua ohe azpian dago",
+          "es": "El gato está debajo de la cama.",
+          "audio": "unidades/u5/katua-ohe-azpian-dago.mp3"
+        },
+        {
+          "eu": "telebista mahai gainean dago",
+          "es": "La televisión está encima de la mesa.",
+          "audio": "unidades/u5/telebista-mahai-gainean-dago.mp3"
+        },
+        {
+          "eu": "nire ondoan",
+          "es": "a mi lado",
+          "audio": "unidades/u5/nire-ondoan.mp3"
+        }
+      ],
       "subnivel": "5.2"
     },
     {
@@ -312,24 +323,12 @@
       "cuerpo": "Para el salón oirás también <b>sala</b>, tomado del castellano y muy usado en el habla de todos los días, aunque <i>egongela</i> es lo normativo.",
       "ejemplos": [
         {
-          "eu": "etxe gorria",
-          "es": "la casa roja",
-          "audio": "unidades/u5/etxe-gorria.mp3"
-        },
-        {
           "eu": "egongela",
           "es": "el salón",
           "audio": "unidades/u5/egongela.mp3"
         }
       ],
       "subnivel": "5.2",
-      "registro": "bizkaiera"
-    },
-    {
-      "titulo": "Cómo suena esto en Bizkaia",
-      "cuerpo": "El color rojo, <b>gorria</b>, no cambia. Pero <b>urdina</b> (azul) cubre en euskera un rango más amplio que el «azul» castellano: tradicionalmente sirve también para lo que llamaríamos gris o verde grisáceo, sobre todo hablando del mar o del cielo.",
-      "ejemplos": [],
-      "subnivel": "5.3",
       "registro": "bizkaiera"
     },
     {
@@ -1053,6 +1052,13 @@
       "audio": "unidades/u5/gaixorik.mp3",
       "categoria": "otros",
       "subnivel": "5.6"
+    },
+    {
+      "nota": null,
+      "eu": "ile urdina",
+      "es": "el pelo canoso",
+      "categoria": "otros",
+      "subnivel": "5.3"
     }
   ],
   "ejercicios": [
@@ -4182,7 +4188,8 @@
             "azpian ohe"
           ],
           "correcta": 0,
-          "explicacion": "El nombre va desnudo delante de la palabra de sitio: ohe azpian."
+          "explicacion": "El nombre va desnudo delante de la palabra de sitio: ohe azpian.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
@@ -4223,6 +4230,77 @@
         }
       ],
       "subnivel": "5.2"
+    },
+    {
+      "id": "u5-g61",
+      "subnivel": "5.2",
+      "variantes": [
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "«encima de esta mesa» se dice…",
+          "opciones": [
+            "mahai honen gainean",
+            "mahai hau gainean",
+            "mahaia gainean",
+            "mahai honek gainean"
+          ],
+          "correcta": 0,
+          "explicacion": "Con «este», el «de» se lo lleva el demostrativo: hau → honen."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "«delante de una casa» se dice…",
+          "opciones": [
+            "etxe baten aurrean",
+            "etxe bat aurrean",
+            "etxea bat aurrean",
+            "etxe batek aurrean"
+          ],
+          "correcta": 0,
+          "explicacion": "Con «un», el «de» se lo lleva bat: baten."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "«Encima de la mesa» se puede decir de dos maneras: «mahai gainean» y…",
+          "opciones": [
+            "mahaiaren gainean",
+            "mahaia gainean",
+            "mahaian gainean",
+            "mahai gaineko"
+          ],
+          "correcta": 0,
+          "explicacion": "La versión larga lleva el «de» completo: mahaia + -ren. Las dos valen."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Elige la opción correcta",
+          "pregunta": "«debajo de esa cama» se dice…",
+          "opciones": [
+            "ohe horren azpian",
+            "ohe hori azpian",
+            "ohea horren azpian",
+            "ohe horrek azpian"
+          ],
+          "correcta": 0,
+          "explicacion": "Con «ese», el «de» se lo lleva el demostrativo: hori → horren."
+        },
+        {
+          "tipo": "opcion",
+          "instruccion": "Completa la frase",
+          "pregunta": "La silla está delante de la ventana. → Aulkia ____ dago.",
+          "opciones": [
+            "leiho aurrean",
+            "leihoa aurrean",
+            "leihoan aurrean",
+            "aurrean leiho"
+          ],
+          "correcta": 0,
+          "explicacion": "El nombre va desnudo, sin artículo, y la palabra de sitio detrás."
+        }
+      ]
     },
     {
       "id": "u5-g52",

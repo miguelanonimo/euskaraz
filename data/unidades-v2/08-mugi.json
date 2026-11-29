@@ -54,7 +54,7 @@
         },
         {
           "eu": "astelehenero azokara joaten naiz",
-          "es": "Todos los lunes voy a la feria.",
+          "es": "Todos los lunes voy a la feria. (astelehen + -ero = cada lunes)",
           "audio": "unidades/u9/astelehenero-azokara-joaten-naiz.mp3"
         }
       ],
@@ -106,7 +106,7 @@
     },
     {
       "titulo": "«-ra» y «-tik» se pegan a la palabra pelada: lanera, lanetik",
-      "cuerpo": "Con <b>etxe</b> no se nota, porque acaba en vocal: <i>etxera</i>, <i>etxetik</i>. Pero estas dos terminaciones tienen la misma letra pequeña que el «en» de la quinta unidad.\n\n<b>Van sin el artículo.</b> No se pegan a <i>etxea</i> sino a <i>etxe</i>: se dice <i>etxera</i>, no «etxeara».\n\n<b>Y con nombres corrientes acabados en consonante entra una -e-</b>, para poder pronunciarlo:\n\n<b>lan</b> → <b>lan<u>e</u>ra</b> (al trabajo) · <b>lan<u>e</u>tik</b> (del trabajo)\n<b>komun</b> → <b>komun<u>e</u>ra</b> (al baño) · <b>komun<u>e</u>tik</b> (del baño)\n\nEl tropiezo de quien viene del castellano es colar el artículo en medio —«lanara», «komunatik»—, porque la palabra se aprendió con su <b>-a</b> puesta: <i>lana</i>, <i>komuna</i>. Esa <b>-a</b> no era de la palabra, y aquí se cae.\n\nLas tres juntas, para verlas de una vez:\n\n<b>lanean nago</b> — Estoy en el trabajo.\n<b>lanera noa</b> — Voy al trabajo.\n<b>lanetik nator</b> — Vengo del trabajo.",
+      "cuerpo": "Estas dos terminaciones funcionan igual que el «en», <i>-an</i>: se pegan a la palabra tal como viene en el diccionario, y con una <b>-e-</b> de enlace si acaba en consonante. Con <b>etxe</b>, que acaba en vocal, no se nota: <i>etxean</i>, <i>etxera</i>, <i>etxetik</i>.\n\n<b>Van sin el artículo.</b> No se pegan a <i>etxea</i> sino a <i>etxe</i>: se dice <i>etxera</i>, no «etxeara».\n\n<b>Y con nombres corrientes acabados en consonante entra una -e-</b>, para poder pronunciarlo:\n\n<b>lan</b> → <b>lan<u>e</u>ra</b> (al trabajo) · <b>lan<u>e</u>tik</b> (del trabajo)\n<b>komun</b> → <b>komun<u>e</u>ra</b> (al baño) · <b>komun<u>e</u>tik</b> (del baño)\n\nEl tropiezo de quien viene del castellano es colar el artículo en medio —«lanara», «komunatik»—, porque la palabra se aprendió con su <b>-a</b> puesta: <i>lana</i>, <i>komuna</i>. Esa <b>-a</b> no era de la palabra, y aquí se cae.\n\nLas tres juntas, para verlas de una vez:\n\n<b>lanean nago</b> — Estoy en el trabajo.\n<b>lanera noa</b> — Voy al trabajo.\n<b>lanetik nator</b> — Vengo del trabajo.",
       "ejemplos": [
         {
           "eu": "lanean nago",
@@ -241,7 +241,7 @@
     },
     {
       "titulo": "Cómo suena esto en Bizkaia",
-      "cuerpo": "<b>Salir se dice «urten»</b>\nEl <i>irten</i> del batua por allí es <b>urten</b>. Y hay algo más que el nombre: en bizkaiera se conjuga <b>con «dut»</b>, no con «naiz».\n\n<b>urten dot</b> — salgo\nfrente al batua <b>irteten naiz</b>\n\nAsí que no cambia solo la palabra: cambia el auxiliar que la acompaña. Si oyes «urten dot» y esperabas un «naiz», es por esto.",
+      "cuerpo": "<b>Salir se dice «urten»</b>\nEl <i>irten</i> del batua por allí es <b>urten</b>. Y hay algo más que el nombre: en bizkaiera se conjuga <b>con «dut»</b>, no con «naiz».\n\n<b>urten dot</b> — he salido\nfrente al batua <b>irten naiz</b>\n\nAsí que no cambia solo la palabra: cambia el auxiliar que la acompaña. Si oyes «urten dot» y esperabas un «naiz», es por esto.",
       "ejemplos": [
         {
           "eu": "etxetik urten dot",
@@ -344,7 +344,7 @@
     },
     {
       "titulo": "«Azoka», «merkatua» y «denda»: tres maneras de comprar",
-      "cuerpo": "Las tres se traducen en castellano con palabras que se pisan, así que conviene separarlas de una vez:\n\n<b>denda</b> — la tienda. Un local, abierto todos los días.\n<b>merkatua</b> — el mercado como <b>edificio</b>, el cubierto de toda la vida.\n<b>azoka</b> — el mercado de la <b>calle</b>, el de los días señalados: el semanal del pueblo, o el de una fecha concreta.\n\nEl <i>merkatu</i> más conocido de Bilbao es el de la Ribera, uno de los mercados cubiertos más grandes de Europa.\n\nY una <i>azoka</i> ya la conoces: el <b>Urriko Azken Astelehena</b> de Gernika, el último lunes de octubre, que salió con el calendario. Ahí se ve bien la diferencia — no es un edificio que abre a diario, es un día en que el pueblo entero se llena de puestos.\n\nY el resto de sitios del tema:\n\n<b>kalea</b> — la calle\n<b>eskola</b> — la escuela\n<b>lana</b> — el trabajo (también el sitio donde se trabaja)\n<b>taberna</b> — el bar\n<b>ospitalea</b> — el hospital\n<b>liburutegia</b> — la biblioteca\n\n<i>Taberna</i> merece un apunte: aquí no es solo donde se bebe. Es donde se queda, donde se ve el partido y donde pasa media vida social de un pueblo.",
+      "cuerpo": "Las tres se traducen en castellano con palabras que se pisan, así que conviene separarlas de una vez:\n\n<b>denda</b> — la tienda. Un local, abierto todos los días.\n<b>merkatua</b> — el mercado como <b>edificio</b>, el cubierto de toda la vida.\n<b>azoka</b> — el mercado de la <b>calle</b>, el de los días señalados: el semanal del pueblo, o el de una fecha concreta.\n\nEl <i>merkatu</i> más conocido de Bilbao es el de la Ribera, uno de los mercados cubiertos más grandes de Europa.\n\nUna <i>azoka</i> famosa es la de Gernika el <b>Urriko Azken Astelehena</b>, el último lunes de octubre: <i>urria</i> (octubre) + <i>-ko</i> (de) + <i>azken</i> (último) + <i>astelehena</i> (el lunes). Ahí se ve bien la diferencia: no es un edificio que abre a diario, es un día en que el pueblo entero se llena de puestos.\n\nY en cualquier mercado, la pregunta que más se oye es la del precio:\n\n<b>Zenbatean daude sagarrak?</b> — ¿A cuánto están las manzanas?\n\n<b>Zenbatean</b> es «¿a cuánto?»: el <i>zenbat</i> de siempre con el «en» pegado, como en castellano.\n\nY el resto de sitios del tema:\n\n<b>kalea</b> — la calle\n<b>eskola</b> — la escuela\n<b>lana</b> — el trabajo (también el sitio donde se trabaja)\n<b>taberna</b> — el bar\n<b>ospitalea</b> — el hospital\n<b>liburutegia</b> — la biblioteca\n\n<i>Taberna</i> merece un apunte: aquí no es solo donde se bebe. Es donde se queda, donde se ve el partido y donde pasa media vida social de un pueblo.",
       "ejemplos": [
         {
           "eu": "azokara noa",
@@ -808,6 +808,13 @@
       "audio": "unidades/u8/nahi-dut.mp3",
       "categoria": "verbo",
       "subnivel": "8.4"
+    },
+    {
+      "nota": null,
+      "eu": "zenbatean?",
+      "es": "¿a cuánto? (el precio)",
+      "categoria": "otros",
+      "subnivel": "8.5"
     }
   ],
   "ejercicios": [
