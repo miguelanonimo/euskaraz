@@ -1608,7 +1608,7 @@
             "axola"
           ],
           "correcta": 0,
-          "explicacion": "«ahaztu zait».",
+          "explicacion": "«gustatzen zait» es «me gusta».",
           "es": "Me gusta el euskera.",
           "teclea": true
         },
@@ -1748,12 +1748,14 @@
         {
           "tipo": "traducir",
           "instruccion": "Escríbelo en euskera",
-          "es": "Me parece bien.",
+          "es": "Me gusta todo.",
           "respuestas": [
-            "ondo iruditzen zait",
-            "niri ondo iruditzen zait"
+            "dena gustatzen zait",
+            "guztia gustatzen zait",
+            "niri dena gustatzen zait",
+            "niri guztia gustatzen zait"
           ],
-          "pista": "El mismo molde que «gustatzen zait», y acaba en -t porque es a mí."
+          "pista": "«Todo» se puede decir de dos maneras, y aquí sirven ambas."
         }
       ],
       "subnivel": "9.1"
@@ -1796,34 +1798,34 @@
         {
           "tipo": "orden",
           "instruccion": "Ordena las palabras",
-          "es": "Se lo ha dicho a Ane.",
-          "eu": "Hark Aneri esan dio.",
+          "es": "A él no le gustan las verduras.",
+          "eu": "Barazkiak ez zaizkio gustatzen.",
           "palabras": [
-            "hark",
-            "Aneri",
-            "esan",
-            "dio"
+            "barazkiak",
+            "ez",
+            "zaizkio",
+            "gustatzen"
           ],
           "distractores": [
-            "asko"
+            "zaio"
           ],
           "euAlt": [
-            "Aneri esan dio."
+            "Ez zaizkio barazkiak gustatzen."
           ]
         },
         {
           "tipo": "orden",
           "instruccion": "Ordena las palabras",
-          "es": "Me interesa mucho el euskera.",
-          "eu": "Euskara asko interesatzen zait.",
+          "es": "Me gusta mucho el sol.",
+          "eu": "Eguzkia asko gustatzen zait.",
           "palabras": [
-            "euskara",
+            "eguzkia",
             "asko",
-            "interesatzen",
+            "gustatzen",
             "zait"
           ],
           "distractores": [
-            "pilota"
+            "gutxi"
           ]
         },
         {
@@ -2089,8 +2091,8 @@
           "instruccion": "Empareja me gusta",
           "pares": [
             {
-              "eu": "axola zait",
-              "es": "me importa"
+              "eu": "gustatzen zait",
+              "es": "me gusta"
             },
             {
               "eu": "asko",
@@ -2115,8 +2117,8 @@
               "es": "mucho"
             },
             {
-              "eu": "iruditzen zait",
-              "es": "me parece"
+              "eu": "zaizkit",
+              "es": "me gustan"
             },
             {
               "eu": "pixka bat",
