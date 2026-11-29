@@ -818,12 +818,12 @@
         {
           "tipo": "opcion",
           "instruccion": "Elige la opción correcta",
-          "pregunta": "¿Y «Nora zoaz?»",
+          "pregunta": "¿Y «nora»?",
           "opciones": [
-            "¿De dónde eres?",
-            "¿Dónde estás?",
-            "¿Adónde vas?",
-            "¿Con quién vas?"
+            "¿De dónde?",
+            "¿Dónde?",
+            "¿Adónde?",
+            "¿Con quién?"
           ],
           "correcta": 2,
           "explicacion": "«Nora» es destino, y se responde con «-ra»: Bilbora."
@@ -1295,12 +1295,12 @@
         {
           "tipo": "orden",
           "instruccion": "Ordena las palabras",
-          "es": "¿Adónde vas tú?",
-          "eu": "Nora zoaz zu?",
+          "es": "¿Dónde es la fiesta?",
+          "eu": "Non da festa?",
           "palabras": [
-            "nora",
-            "zoaz",
-            "zu",
+            "non",
+            "da",
+            "festa",
             "?"
           ],
           "distractores": [
@@ -1402,15 +1402,15 @@
         {
           "tipo": "opcion",
           "instruccion": "Elige la opción correcta",
-          "pregunta": "¿Qué te preguntan con «Zenbat urte dituzu?»",
+          "pregunta": "¿Qué te preguntan con «Non zaude?»",
           "opciones": [
-            "Cuánto cuesta",
-            "Cuántos años tienes",
-            "Cuántos hermanos tienes",
-            "Cuándo naciste"
+            "Dónde estás",
+            "Quién eres",
+            "Cuánto es",
+            "Cómo te llamas"
           ],
-          "correcta": 1,
-          "explicacion": "«urte» es año. Literalmente: «¿cuántos años tienes?»."
+          "correcta": 0,
+          "explicacion": "«Non» es dónde, y va justo antes del verbo."
         },
         {
           "tipo": "opcion",

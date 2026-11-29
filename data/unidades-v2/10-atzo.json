@@ -2569,7 +2569,7 @@
         {
           "tipo": "opcion",
           "instruccion": "Completa la frase",
-          "pregunta": "Hura sukaldaria ____ garai hartan.",
+          "pregunta": "Hura sukaldaria ____ orduan.",
           "opciones": [
             "zegoen",
             "zuen",
