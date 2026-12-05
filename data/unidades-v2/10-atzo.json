@@ -1858,7 +1858,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "joan den astean",
@@ -1880,7 +1880,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "aurten",
@@ -1948,7 +1948,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "orduan",
@@ -1970,7 +1970,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "herenegun",
@@ -2038,7 +2038,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "oporrak",
@@ -2060,7 +2060,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "garai hartan",
@@ -2128,7 +2128,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "lehen",
@@ -2150,7 +2150,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja cuándo pasó",
+          "instruccion": "Empareja las palabras de tiempo",
           "pares": [
             {
               "eu": "iaz",

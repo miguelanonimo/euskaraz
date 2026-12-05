@@ -3623,21 +3623,55 @@
       });
       return fuera;
     }
+    /* Para CORREGIR no vale la misma vara que para elegir distractores.
+       Quitar el paréntesis está bien para que «la comida (del mediodía)»
+       y «la comida (en general)» no salgan juntas como opciones; pero al
+       teclear, el paréntesis es a menudo justo lo que se pregunta:
+       «hermano (de un chico)» es anaia y no neba, «(yo) los tenía» es
+       nituen y no zituen, «él, ella (con -k…)» es hark y no hura. Con la
+       clave laxa la app daba por buenas esas respuestas equivocadas, y
+       solo se veía en el repaso, donde la pregunta llega sin la ficha
+       que la explica (lo vio Ric con hark / hura). Así que para aceptar
+       una respuesta y para decidir si la pregunta es ambigua se usa esta
+       otra clave, que conserva el paréntesis; solo deja fuera la nota
+       tras el guion. Los sinónimos de verdad cuya traducción solo difiere
+       en una nota se declaran en `esAlt` (merkatua, frontoia…). */
+    function claveExacta(es) {
+      return normalizar(String(es || '').split(NOTA_TRAS_GUION)[0])
+        .replace(/[\/·]/g, ' ')
+        .replace(/(^| )o( |$)/g, ' ')
+        .split(/\s+/).filter(Boolean).sort().join(' ');
+    }
+    function sentidosExactos(v) {
+      var fuera = [];
+      [v.es].concat(v.esAlt || []).forEach(function (es) {
+        var k = claveExacta(es);
+        if (k && fuera.indexOf(k) < 0) fuera.push(k);
+      });
+      return fuera;
+    }
+    var deQuienExacto = {};
     fondo.forEach(function (v) {
       sentidos(v).forEach(function (k) { (deQuien[k] || (deQuien[k] = [])).push(v); });
+      sentidosExactos(v).forEach(function (k) { (deQuienExacto[k] || (deQuienExacto[k] = [])).push(v); });
     });
     fondo.forEach(function (v) {
-      var mia = normalizar(v.eu), rivales = {};
+      var mia = normalizar(v.eu), rivales = {}, iguales = {};
       sentidos(v).forEach(function (k) {
         deQuien[k].forEach(function (o) {
           if (normalizar(o.eu) !== mia) rivales[normalizar(o.eu)] = o.eu;
         });
       });
-      var k0 = normalizar(v.es), nombres = Object.keys(rivales);
+      sentidosExactos(v).forEach(function (k) {
+        deQuienExacto[k].forEach(function (o) {
+          if (normalizar(o.eu) !== mia) iguales[normalizar(o.eu)] = o.eu;
+        });
+      });
+      var k0 = normalizar(v.es), nombres = Object.keys(iguales);
       if (nombres.length) ambiguas[k0] = true;
       choca[mia] = rivales;
-      // al teclear ese significado valen la suya y todas las que lo comparten
-      porEs[k0] = [v.eu].concat(nombres.map(function (r) { return rivales[r]; }));
+      // al teclear ese significado valen la suya y las que dicen exactamente lo mismo
+      porEs[k0] = [v.eu].concat(nombres.map(function (r) { return iguales[r]; }));
     });
 
     estado.unidad = null;

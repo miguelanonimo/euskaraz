@@ -1741,7 +1741,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja cortesía y cómo estás",
+          "instruccion": "Empareja la cortesía y el «¿qué tal?»",
           "pares": [
             {
               "eu": "bai",
@@ -1763,7 +1763,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja cortesía y cómo estás",
+          "instruccion": "Empareja la cortesía y el «¿qué tal?»",
           "pares": [
             {
               "eu": "ondo",
@@ -1902,7 +1902,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "Gipuzkoa",
@@ -1924,7 +1924,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "euskalkia",
@@ -1991,7 +1991,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "Bizkaia",
@@ -2013,7 +2013,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "Nafarroa",
@@ -2080,7 +2080,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "Bizkaia",
@@ -2102,7 +2102,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dónde se habla",
+          "instruccion": "Empareja lo de dónde se habla",
           "pares": [
             {
               "eu": "euskalkia",

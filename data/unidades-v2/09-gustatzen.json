@@ -869,6 +869,9 @@
     {
       "eu": "frontoia",
       "es": "el frontón (la palabra prestada)",
+      "esAlt": [
+        "el frontón"
+      ],
       "nota": "Vale igual que «pilotalekua».",
       "audio": "unidades/u10/frontoia.mp3",
       "categoria": "sustantivo",
@@ -2110,7 +2113,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja me gusta",
+          "instruccion": "Empareja lo de «me gusta»",
           "pares": [
             {
               "eu": "gustatzen zait",
@@ -2132,7 +2135,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja me gusta",
+          "instruccion": "Empareja lo de «me gusta»",
           "pares": [
             {
               "eu": "asko",
@@ -3370,7 +3373,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja a quién le gusta",
+          "instruccion": "Empareja «a mí», «a ti»… y los verbos",
           "pares": [
             {
               "eu": "hari",
@@ -3392,7 +3395,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja a quién le gusta",
+          "instruccion": "Empareja «a mí», «a ti»… y los verbos",
           "pares": [
             {
               "eu": "haiei",
@@ -3460,7 +3463,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja a quién le gusta",
+          "instruccion": "Empareja «a mí», «a ti»… y los verbos",
           "pares": [
             {
               "eu": "hari",
@@ -3482,7 +3485,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja a quién le gusta",
+          "instruccion": "Empareja «a mí», «a ti»… y los verbos",
           "pares": [
             {
               "eu": "erantzun",

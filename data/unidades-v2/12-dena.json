@@ -307,7 +307,7 @@
     },
     {
       "eu": "denek",
-      "es": "todos (cuando hacen algo)",
+      "es": "todos (con -k: caso NORK)",
       "nota": "«Denak» con la -k de quien hace: «denek euskara ikasten dute».",
       "audio": "unidades/u12/denek.mp3",
       "categoria": "otros",
@@ -1420,7 +1420,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "hitza",
@@ -1442,7 +1442,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "zorionak",
@@ -1510,7 +1510,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "aditza",
@@ -1532,7 +1532,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "zorionak",
@@ -1600,7 +1600,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "esaldia",
@@ -1622,7 +1622,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja dena batera",
+          "instruccion": "Empareja un poco de todo",
           "pares": [
             {
               "eu": "hurrengoa",
@@ -2501,9 +2501,12 @@
           "instruccion": "Escríbelo en euskera",
           "es": "¿Tienes tiempo?",
           "respuestas": [
-            "astia al duzu"
+            "astia al duzu",
+            "astirik al duzu",
+            "astia al daukazu",
+            "astirik al daukazu"
           ],
-          "pista": "El tiempo del que dispones es «astia», de la cuarta unidad. Y va la partícula de preguntar."
+          "pista": "El tiempo del que dispones es «astia», que ya conoces. Y va la partícula de preguntar."
         },
         {
           "tipo": "traducir",

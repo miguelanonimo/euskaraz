@@ -635,6 +635,9 @@
     {
       "eu": "beraiek",
       "es": "ellos, ellas (en la conversación)",
+      "esAlt": [
+        "ellos / ellas"
+      ],
       "nota": "El plural de «bera».",
       "audio": "unidades/u2/beraiek.mp3",
       "categoria": "otros",
@@ -2999,7 +3002,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja presentarse",
+          "instruccion": "Empareja lo de presentarse",
           "pares": [
             {
               "eu": "idazlea",
@@ -3021,7 +3024,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja presentarse",
+          "instruccion": "Empareja lo de presentarse",
           "pares": [
             {
               "eu": "erdalduna",
@@ -3089,7 +3092,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja presentarse",
+          "instruccion": "Empareja lo de presentarse",
           "pares": [
             {
               "eu": "sukaldaria",
@@ -3111,7 +3114,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja presentarse",
+          "instruccion": "Empareja lo de presentarse",
           "pares": [
             {
               "eu": "langilea",

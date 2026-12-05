@@ -667,7 +667,7 @@
     },
     {
       "eu": "honek",
-      "es": "este (cuando hace algo)",
+      "es": "este (con -k: caso NORK)",
       "nota": "«Hau» con la -k de quien hace: «lagun honek kafea edaten du».",
       "audio": "unidades/u8/honek.mp3",
       "categoria": "otros",
@@ -675,7 +675,7 @@
     },
     {
       "eu": "horrek",
-      "es": "ese (cuando hace algo)",
+      "es": "ese (con -k: caso NORK)",
       "nota": "«Hori» con la -k de quien hace.",
       "audio": "unidades/u8/horrek.mp3",
       "categoria": "otros",

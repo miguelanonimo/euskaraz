@@ -706,6 +706,9 @@
     {
       "eu": "ukan",
       "es": "tener (el verbo de «dut»)",
+      "esAlt": [
+        "tener"
+      ],
       "nota": "Además de «tener», es el auxiliar de «jan dut», he comido.",
       "audio": "unidades/u12/ukan.mp3",
       "categoria": "verbo",
@@ -713,7 +716,7 @@
     },
     {
       "eu": "hark",
-      "es": "él, ella (cuando hace algo)",
+      "es": "él, ella (con -k: caso NORK)",
       "nota": "«Hura» con la -k de quien hace: «hark du», él tiene.",
       "audio": "unidades/u4/hark-2.mp3",
       "categoria": "otros",
@@ -1328,31 +1331,31 @@
     },
     {
       "eu": "daukagu",
-      "es": "(nosotros) tenemos, con «eduki»",
-      "nota": null,
+      "es": "(nosotros) tenemos",
+      "nota": "Del verbo «eduki». Con «ukan», «dugu».",
       "audio": "unidades/u4/daukagu.mp3",
       "categoria": "verbo",
       "subnivel": "4.5"
     },
     {
       "eu": "daukazue",
-      "es": "(vosotros) tenéis, con «eduki»",
-      "nota": null,
+      "es": "(vosotros) tenéis",
+      "nota": "Del verbo «eduki». Con «ukan», «duzue».",
       "audio": "unidades/u4/daukazue.mp3",
       "categoria": "verbo",
       "subnivel": "4.5"
     },
     {
       "eu": "daukate",
-      "es": "(ellos) tienen, con «eduki»",
-      "nota": null,
+      "es": "(ellos) tienen",
+      "nota": "Del verbo «eduki». Con «ukan», «dute».",
       "audio": "unidades/u4/daukate.mp3",
       "categoria": "verbo",
       "subnivel": "4.5"
     },
     {
       "eu": "nork?",
-      "es": "¿quién? (cuando hace algo)",
+      "es": "¿quién? (con -k: caso NORK)",
       "nota": "La pregunta de la -k: «Nork du txakurra? — Anek». Da nombre al caso NORK.",
       "audio": "unidades/u4/nork.mp3",
       "categoria": "otros",
@@ -1360,8 +1363,8 @@
     },
     {
       "eu": "dauzkat",
-      "es": "tengo (varias cosas), con «eduki»",
-      "nota": "Con una sola cosa, «daukat».",
+      "es": "(yo) tengo (varias cosas)",
+      "nota": "Del verbo «eduki». Con una sola cosa, «daukat».",
       "categoria": "verbo",
       "subnivel": "4.5"
     }
@@ -3790,7 +3793,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "azkena",
@@ -3812,7 +3815,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "lehena",
@@ -3880,7 +3883,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "bosgarrena",
@@ -3902,7 +3905,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "lehena",
@@ -3970,7 +3973,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "azkena",
@@ -3992,7 +3995,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja ordinales",
+          "instruccion": "Empareja los ordinales",
           "pares": [
             {
               "eu": "laugarrena",
@@ -4060,7 +4063,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "daukat",
@@ -4082,7 +4085,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "dauka",
@@ -4150,7 +4153,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "dauka",
@@ -4172,7 +4175,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "daukazu",
@@ -4240,7 +4243,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "dauka",
@@ -4262,7 +4265,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja el otro tener: «eduki»",
+          "instruccion": "Empareja el verbo «eduki»",
           "pares": [
             {
               "eu": "eduki",
@@ -4330,7 +4333,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "hamasei",
@@ -4352,7 +4355,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "hamabi",
@@ -4420,7 +4423,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "zortzi",
@@ -4442,7 +4445,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "lau",
@@ -4510,7 +4513,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "hamaika",
@@ -4532,7 +4535,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "hamabi",
@@ -4600,7 +4603,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "hemeretzi",
@@ -4622,7 +4625,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja números del 1 al 20",
+          "instruccion": "Empareja los números del 1 al 20",
           "pares": [
             {
               "eu": "bat",
@@ -4690,7 +4693,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "berrogei",
@@ -4712,7 +4715,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "ehun",
@@ -4780,7 +4783,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "berrogei",
@@ -4802,7 +4805,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "hirurogei",
@@ -4870,7 +4873,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "laurogeita hamar",
@@ -4892,7 +4895,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja seguir contando",
+          "instruccion": "Empareja los números grandes",
           "pares": [
             {
               "eu": "ehun",
@@ -5856,8 +5859,7 @@
             "Non"
           ],
           "correcta": 1,
-          "explicacion": "Alguien tiene algo: la pregunta lleva la -k, igual que la respuesta.",
-          "teclea": true
+          "explicacion": "Alguien tiene algo: la pregunta lleva la -k, igual que la respuesta."
         },
         {
           "tipo": "opcion",
@@ -5870,8 +5872,7 @@
             "Nora"
           ],
           "correcta": 2,
-          "explicacion": "Con «ser» no hay -k: nor.",
-          "teclea": true
+          "explicacion": "Con «ser» no hay -k: nor."
         },
         {
           "tipo": "opcion",
@@ -5907,7 +5908,9 @@
           "es": "¿Quién tiene el perro?",
           "respuestas": [
             "nork du txakurra",
-            "txakurra nork du"
+            "txakurra nork du",
+            "nork dauka txakurra",
+            "txakurra nork dauka"
           ],
           "pista": "Alguien tiene algo: la pregunta lleva -k."
         }
@@ -6449,8 +6452,7 @@
             "Norena"
           ],
           "correcta": 3,
-          "explicacion": "También la pregunta lleva su artículo cuando no hay nombre detrás: norena.",
-          "teclea": true
+          "explicacion": "También la pregunta lleva su artículo cuando no hay nombre detrás: norena."
         },
         {
           "tipo": "opcion",

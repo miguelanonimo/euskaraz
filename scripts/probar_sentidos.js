@@ -62,6 +62,37 @@ for (const [a, b] of DISTINTOS) {
   }
 }
 
+// ── 2b · al CORREGIR, el paréntesis cuenta ─────────────────────────────
+// La clave laxa sirve para no poner dos opciones que dicen casi lo mismo,
+// pero no para aceptar una respuesta tecleada: con ella, en el repaso
+// valían «hura» por «hark», «neba» por «anaia» o «zituen» por «nituen»,
+// porque lo que las distingue va entre paréntesis (lo vio Ric).
+eval(sacar('claveExacta'));
+const MISMA_RESPUESTA = [
+  ['él / ella', 'él, ella'],
+  ['él / ella', 'él / ella — el euskera no distingue género'],
+  ['(yo) tengo', '(yo) tengo'],
+];
+for (const [a, b] of MISMA_RESPUESTA) {
+  if (claveExacta(a) !== claveExacta(b)) {
+    fallos++;
+    console.error('  ✗ al corregir, «' + a + '» y «' + b + '» deberían aceptar lo mismo');
+  }
+}
+const OTRA_RESPUESTA = [
+  ['él / ella', 'él, ella (con -k: caso NORK)'],
+  ['hermano (de un chico)', 'hermano (de una chica)'],
+  ['(yo) los tenía', '(él/ella) los tenía'],
+  ['(yo) tengo', '(yo) tengo (varias cosas)'],
+  ['la comida (del mediodía)', 'la comida (en general)'],
+];
+for (const [a, b] of OTRA_RESPUESTA) {
+  if (claveExacta(a) === claveExacta(b)) {
+    fallos++;
+    console.error('  ✗ al corregir, «' + a + '» y «' + b + '» NO aceptan lo mismo, y la clave los une');
+  }
+}
+
 // ── 3 · el curso entero: qué entradas comparten significado ────────────
 // No es un fallo que lo compartan —«hura» y «bera» significan lo mismo de
 // verdad—; lo que importa es que la app lo sepa. Se listan para poder

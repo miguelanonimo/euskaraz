@@ -652,6 +652,9 @@
     {
       "eu": "merkatua",
       "es": "el mercado (el edificio)",
+      "esAlt": [
+        "el mercado"
+      ],
       "nota": null,
       "audio": "unidades/u9/merkatua.mp3",
       "categoria": "sustantivo",
