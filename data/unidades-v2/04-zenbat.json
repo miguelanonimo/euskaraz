@@ -706,9 +706,6 @@
     {
       "eu": "ukan",
       "es": "tener (el verbo de «dut»)",
-      "esAlt": [
-        "tener"
-      ],
       "nota": "Además de «tener», es el auxiliar de «jan dut», he comido.",
       "audio": "unidades/u12/ukan.mp3",
       "categoria": "verbo",
@@ -716,7 +713,7 @@
     },
     {
       "eu": "hark",
-      "es": "él, ella (con -k: caso NORK)",
+      "es": "él, ella (con -k: ergativo)",
       "nota": "«Hura» con la -k de quien hace: «hark du», él tiene.",
       "audio": "unidades/u4/hark-2.mp3",
       "categoria": "otros",
@@ -1355,7 +1352,7 @@
     },
     {
       "eu": "nork?",
-      "es": "¿quién? (con -k: caso NORK)",
+      "es": "¿quién? (con -k: ergativo)",
       "nota": "La pregunta de la -k: «Nork du txakurra? — Anek». Da nombre al caso NORK.",
       "audio": "unidades/u4/nork.mp3",
       "categoria": "otros",
@@ -5859,7 +5856,8 @@
             "Non"
           ],
           "correcta": 1,
-          "explicacion": "Alguien tiene algo: la pregunta lleva la -k, igual que la respuesta."
+          "explicacion": "Alguien tiene algo: la pregunta lleva la -k, igual que la respuesta.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
@@ -5872,7 +5870,8 @@
             "Nora"
           ],
           "correcta": 2,
-          "explicacion": "Con «ser» no hay -k: nor."
+          "explicacion": "Con «ser» no hay -k: nor.",
+          "teclea": true
         },
         {
           "tipo": "opcion",
@@ -6452,7 +6451,8 @@
             "Norena"
           ],
           "correcta": 3,
-          "explicacion": "También la pregunta lleva su artículo cuando no hay nombre detrás: norena."
+          "explicacion": "También la pregunta lleva su artículo cuando no hay nombre detrás: norena.",
+          "teclea": true
         },
         {
           "tipo": "opcion",

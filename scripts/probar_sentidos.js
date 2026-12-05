@@ -62,34 +62,42 @@ for (const [a, b] of DISTINTOS) {
   }
 }
 
-// ── 2b · al CORREGIR, el paréntesis cuenta ─────────────────────────────
+// ── 2b · al CORREGIR, el paréntesis de la pregunta cuenta ────────────
 // La clave laxa sirve para no poner dos opciones que dicen casi lo mismo,
 // pero no para aceptar una respuesta tecleada: con ella, en el repaso
 // valían «hura» por «hark», «neba» por «anaia» o «zituen» por «nituen»,
-// porque lo que las distingue va entre paréntesis (lo vio Ric).
-eval(sacar('claveExacta'));
-const MISMA_RESPUESTA = [
+// porque lo que las distingue va entre paréntesis (lo vio Ric). Ahora una
+// palabra vale si dice lo mismo y tiene las aclaraciones que PIDE la
+// pregunta; las que la pregunta no pide dan igual (Ric la quiere laxa).
+eval(sacar('aclaraciones'));
+eval(sacar('sirveComo'));
+const VALE = [        // [pregunta, traducción de la palabra tecleada]
   ['él / ella', 'él, ella'],
-  ['él / ella', 'él / ella — el euskera no distingue género'],
+  ['él / ella', 'él, ella (con -k: ergativo)'],          // hark vale por «él»
+  ['aquí', 'aquí (con movimiento)'],                     // hona vale por «aquí»
+  ['comer', 'comer (al mediodía)'],
   ['(yo) tengo', '(yo) tengo'],
+  ['(yo) tengo', '(yo) tengo (varias cosas)'],           // ditut vale por «tengo»
+  ['tener', 'tener (el verbo de «dut»)'],
 ];
-for (const [a, b] of MISMA_RESPUESTA) {
-  if (claveExacta(a) !== claveExacta(b)) {
+for (const [a, b] of VALE) {
+  if (!sirveComo(a, b)) {
     fallos++;
-    console.error('  ✗ al corregir, «' + a + '» y «' + b + '» deberían aceptar lo mismo');
+    console.error('  ✗ a «' + a + '» debería valerle la palabra que se traduce «' + b + '»');
   }
 }
-const OTRA_RESPUESTA = [
-  ['él / ella', 'él, ella (con -k: caso NORK)'],
+const NO_VALE = [
+  ['él, ella (con -k: ergativo)', 'él / ella'],          // hura no vale por hark
   ['hermano (de un chico)', 'hermano (de una chica)'],
   ['(yo) los tenía', '(él/ella) los tenía'],
-  ['(yo) tengo', '(yo) tengo (varias cosas)'],
+  ['(yo) tengo (varias cosas)', '(yo) tengo'],
+  ['aquí (con movimiento)', 'aquí'],
   ['la comida (del mediodía)', 'la comida (en general)'],
 ];
-for (const [a, b] of OTRA_RESPUESTA) {
-  if (claveExacta(a) === claveExacta(b)) {
+for (const [a, b] of NO_VALE) {
+  if (sirveComo(a, b)) {
     fallos++;
-    console.error('  ✗ al corregir, «' + a + '» y «' + b + '» NO aceptan lo mismo, y la clave los une');
+    console.error('  ✗ a «' + a + '» NO debería valerle la palabra que se traduce «' + b + '»');
   }
 }
 
