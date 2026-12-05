@@ -1058,7 +1058,7 @@
     {
       "eu": "nirea",
       "es": "el mío, la mía",
-      "nota": "«Nire» con el artículo: «hau nirea da», esto es mío. Sin -n: «nirena» no existe.",
+      "nota": "«Nire» con el artículo: «hau nirea da», esto es mío.",
       "audio": "unidades/u4/nirea.mp3",
       "categoria": "otros",
       "subnivel": "4.6"
@@ -6423,7 +6423,7 @@
             "ni"
           ],
           "correcta": 1,
-          "explicacion": "Sin nombre detrás, el dueño lleva el artículo: nirea. Y sin -n: «nirena» no existe."
+          "explicacion": "Sin nombre detrás, el dueño lleva el artículo: nirea. «Nirena» no existe."
         },
         {
           "tipo": "opcion",

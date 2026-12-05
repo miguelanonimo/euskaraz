@@ -557,7 +557,7 @@
     {
       "eu": "niretzat",
       "es": "para mí",
-      "nota": "Sin -n: no «nirentzat».",
+      "nota": "Nire + -tzat: «niretzat da», es para mí.",
       "audio": "unidades/u9/niretzat.mp3",
       "categoria": "otros",
       "subnivel": "9.5"
@@ -4058,7 +4058,7 @@
             "Niretzat"
           ],
           "correcta": 3,
-          "explicacion": "Nire + tzat, sin -n. «Nirentzat» es el tropiezo, por parecerse a «amarentzat»."
+          "explicacion": "Nire + -tzat: niretzat. «Nirentzat» es el tropiezo, por parecerse a «amarentzat»."
         },
         {
           "tipo": "opcion",
@@ -4084,7 +4084,7 @@
             "Zure"
           ],
           "correcta": 0,
-          "explicacion": "Zure + tzat. Como «niretzat», sin -n."
+          "explicacion": "Zure + -tzat: zuretzat, igual que niretzat. «Zurentzat» no existe."
         },
         {
           "tipo": "opcion",
