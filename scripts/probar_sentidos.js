@@ -62,6 +62,45 @@ for (const [a, b] of DISTINTOS) {
   }
 }
 
+// ── 2b · al CORREGIR, el paréntesis de la pregunta cuenta ────────────
+// La clave laxa sirve para no poner dos opciones que dicen casi lo mismo,
+// pero no para aceptar una respuesta tecleada: con ella, en el repaso
+// valían «hura» por «hark», «neba» por «anaia» o «zituen» por «nituen»,
+// porque lo que las distingue va entre paréntesis (lo vio Ric). Ahora una
+// palabra vale si dice lo mismo y tiene las aclaraciones que PIDE la
+// pregunta; las que la pregunta no pide dan igual (Ric la quiere laxa).
+eval(sacar('aclaraciones'));
+eval(sacar('sirveComo'));
+const VALE = [        // [pregunta, traducción de la palabra tecleada]
+  ['él / ella', 'él, ella'],
+  ['él / ella', 'él, ella (con -k: ergativo)'],          // hark vale por «él»
+  ['aquí', 'aquí (con movimiento)'],                     // hona vale por «aquí»
+  ['comer', 'comer (al mediodía)'],
+  ['(yo) tengo', '(yo) tengo'],
+  ['(yo) tengo', '(yo) tengo (varias cosas)'],           // ditut vale por «tengo»
+  ['tener', 'tener (el verbo de «dut»)'],
+];
+for (const [a, b] of VALE) {
+  if (!sirveComo(a, b)) {
+    fallos++;
+    console.error('  ✗ a «' + a + '» debería valerle la palabra que se traduce «' + b + '»');
+  }
+}
+const NO_VALE = [
+  ['él, ella (con -k: ergativo)', 'él / ella'],          // hura no vale por hark
+  ['hermano (de un chico)', 'hermano (de una chica)'],
+  ['(yo) los tenía', '(él/ella) los tenía'],
+  ['(yo) tengo (varias cosas)', '(yo) tengo'],
+  ['aquí (con movimiento)', 'aquí'],
+  ['la comida (del mediodía)', 'la comida (en general)'],
+];
+for (const [a, b] of NO_VALE) {
+  if (sirveComo(a, b)) {
+    fallos++;
+    console.error('  ✗ a «' + a + '» NO debería valerle la palabra que se traduce «' + b + '»');
+  }
+}
+
 // ── 3 · el curso entero: qué entradas comparten significado ────────────
 // No es un fallo que lo compartan —«hura» y «bera» significan lo mismo de
 // verdad—; lo que importa es que la app lo sepa. Se listan para poder

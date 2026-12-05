@@ -50,6 +50,11 @@ const casos = [
   ['por qué',  ['¿por qué?'], true,  'la forma correcta'],
   ['porque',   ['¿por qué?'], false, 'RECHAZA «porque»: es de -lako'],
   ['porqué',   ['¿por qué?'], false, 'y por tanto «porqué» tampoco'],
+  // ongi = ondo: las dos son batua (pedido por Ric)
+  ['ongi iruditzen zait', ['ondo iruditzen zait'], true, 'EL CASO DE RIC: ongi por ondo'],
+  ['oso ongi',            ['oso ondo'],            true, 'también suelta tras «oso»'],
+  ['ongi',                ['ondo'],                true, 'la palabra sola'],
+  ['ongia',               ['ondo'],                false, 'RECHAZA lo que no es la palabra entera'],
   // Números: la cifra vale tanto como la palabra (pedido por Ric)
   ['8',         ['ocho'],       true,  'EL CASO DE RIC: la cifra por la palabra'],
   ['ocho',      ['ocho'],       true,  'y la palabra sigue valiendo'],

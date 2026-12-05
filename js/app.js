@@ -508,11 +508,17 @@
                  'í':'i','ì':'i','ï':'i','î':'i',
                  'ó':'o','ò':'o','ö':'o','ô':'o',
                  'ú':'u','ù':'u','ü':'u','û':'u' };
+  /* «Ongi» y «ondo» son la misma palabra en batua, las dos normativas.
+     El curso enseña «ondo», pero quien escribe «ongi iruditzen zait» no
+     ha fallado nada; antes salía «casi correcto» (lo vio Ric). Se iguala
+     solo la palabra suelta, y en las dos direcciones, porque la clave se
+     aplica a lo tecleado y a la respuesta por igual. */
   function claveRespuesta(texto) {
     return normalizar(texto)
       .replace(/[áàäâéèëêíìïîóòöôúùüû]/g,
                function (c) { return TILDES[c]; })
-      .replace(/\s*\/\s*/g, '/');
+      .replace(/\s*\/\s*/g, '/')
+      .replace(/(^|[\s\/])ongi(?=$|[\s\/])/g, '$1ondo');
   }
 
   /* ¿Acierta lo tecleado contra alguna de las respuestas buenas? */
@@ -3623,21 +3629,60 @@
       });
       return fuera;
     }
+    /* Para CORREGIR no vale la misma vara que para elegir distractores.
+       Quitar el paréntesis está bien para que «la comida (del mediodía)»
+       y «la comida (en general)» no salgan juntas como opciones. Pero al
+       teclear, si la PREGUNTA lleva paréntesis, a menudo es justo lo que
+       se pregunta: «hermano (de un chico)» es anaia y no neba, «(yo) los
+       tenía» es nituen y no zituen, «él, ella (con -k…)» es hark y no
+       hura. Ignorándolo, el repaso daba por buenas esas respuestas, y
+       solo se veía allí, donde la pregunta llega sin su ficha (lo vio Ric
+       con hark / hura).
+
+       La regla es laxa a propósito (pedido de Ric): una palabra vale si
+       dice lo mismo sin paréntesis y además tiene TODAS las aclaraciones
+       que trae la pregunta; las que no pide la pregunta dan igual. Así
+       «aquí» acepta hemen y hona, pero «aquí (con movimiento)» solo hona;
+       «(yo) tengo» acepta dut, daukat y ditut. Lo que se teclea nunca
+       tiene que llevar el paréntesis: solo se mira qué palabra es. */
+    function aclaraciones(es) {
+      var fuera = [];
+      String(es || '').split(NOTA_TRAS_GUION)[0].replace(/\(([^)]*)\)/g, function (m, dentro) {
+        var k = normalizar(dentro).replace(/[\/·]/g, ' ')
+          .replace(/(^| )o( |$)/g, ' ')
+          .split(/\s+/).filter(Boolean).sort().join(' ');
+        if (k) fuera.push(k);
+        return ' ';
+      });
+      return fuera;
+    }
+    // ¿Responde la traducción `otra` a la pregunta `es`?
+    function sirveComo(es, otra) {
+      if (claveSentido(es) !== claveSentido(otra)) return false;
+      var tiene = aclaraciones(otra);
+      return aclaraciones(es).every(function (a) { return tiene.indexOf(a) >= 0; });
+    }
     fondo.forEach(function (v) {
       sentidos(v).forEach(function (k) { (deQuien[k] || (deQuien[k] = [])).push(v); });
     });
     fondo.forEach(function (v) {
-      var mia = normalizar(v.eu), rivales = {};
+      var mia = normalizar(v.eu), rivales = {}, iguales = {};
+      var pide = [v.es].concat(v.esAlt || []);
       sentidos(v).forEach(function (k) {
         deQuien[k].forEach(function (o) {
-          if (normalizar(o.eu) !== mia) rivales[normalizar(o.eu)] = o.eu;
+          if (normalizar(o.eu) === mia) return;
+          rivales[normalizar(o.eu)] = o.eu;
+          var vale = pide.some(function (es) {
+            return [o.es].concat(o.esAlt || []).some(function (otra) { return sirveComo(es, otra); });
+          });
+          if (vale) iguales[normalizar(o.eu)] = o.eu;
         });
       });
-      var k0 = normalizar(v.es), nombres = Object.keys(rivales);
+      var k0 = normalizar(v.es), nombres = Object.keys(iguales);
       if (nombres.length) ambiguas[k0] = true;
       choca[mia] = rivales;
-      // al teclear ese significado valen la suya y todas las que lo comparten
-      porEs[k0] = [v.eu].concat(nombres.map(function (r) { return rivales[r]; }));
+      // al teclear ese significado valen la suya y las que dicen exactamente lo mismo
+      porEs[k0] = [v.eu].concat(nombres.map(function (r) { return iguales[r]; }));
     });
 
     estado.unidad = null;

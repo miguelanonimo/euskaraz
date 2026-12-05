@@ -718,7 +718,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "hobea",
@@ -740,7 +740,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "txarragoa",
@@ -808,7 +808,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "berdin",
@@ -830,7 +830,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "hobeto",
@@ -898,7 +898,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "gutxiago",
@@ -920,7 +920,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "bezain",
@@ -988,7 +988,7 @@
       "variantes": [
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "txarragoa",
@@ -1010,7 +1010,7 @@
         },
         {
           "tipo": "pares",
-          "instruccion": "Empareja comparar",
+          "instruccion": "Empareja las palabras de comparar",
           "pares": [
             {
               "eu": "hobeto",
