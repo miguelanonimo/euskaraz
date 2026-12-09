@@ -1871,7 +1871,7 @@
         {
           "tipo": "opcion",
           "instruccion": "Elige la opción correcta",
-          "pregunta": "En la escala de respuestas a «Zer moduz?», ¿qué va justo después de «ondo»?",
+          "pregunta": "Te preguntan «Zer moduz?» y no estás ni bien ni mal. ¿Qué contestas?",
           "opciones": [
             "oso ondo",
             "gaizki",
@@ -1879,7 +1879,7 @@
             "hala-hola"
           ],
           "correcta": 3,
-          "explicacion": "De mejor a peor: oso ondo, ondo, hala-hola, gaizki."
+          "explicacion": "«Hala-hola» es «así así, regular»: ni «ondo» (bien) ni «gaizki» (mal)."
         },
         {
           "tipo": "opcion",
