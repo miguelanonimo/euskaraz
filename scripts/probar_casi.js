@@ -64,5 +64,19 @@ for (const [texto, debe, nota] of casos) {
     ('ok=' + r.ok + ' leve=' + r.leve).padEnd(21),
     (enseña ? 'enseña la buena' : 'no la enseña').padEnd(17), nota);
 }
+// Con dos respuestas válidas que quedan igual de lejos contando palabras,
+// se enseña la que se parece más letra a letra (caso de Ric: «etxe polita
+// bat da» es «etxe polit bat da» con una -a de más, no «etxe polita da»
+// con un «bat» de más).
+const casa = { respuestas: ['etxe polita da', 'etxe polit bat da'], solucion: 'etxe polita da', explicacion: '' };
+for (const [texto, debe] of [['etxe polita bat da', 'etxe polit bat da'],
+                             ['etxe polit da',      'etxe polita da']]) {
+  f.typebox.value = texto;
+  const r = f.corregirTeclear(casa);
+  const plano = r.cuerpo.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+  const bien = plano.includes(debe.split(' ').join(' ')) || plano.replace(/ /g, '').includes(debe.replace(/ /g, ''));
+  if (!bien) mal++;
+  console.log(bien ? '✓' : '✗ ✗ ✗', JSON.stringify(texto).padEnd(22), 'enseña «' + debe + '»:', bien);
+}
 console.log(mal ? `\n${mal} FALLOS` : '\nTodo correcto: el «casi» y el fallo enseñan la forma buena.');
 process.exit(mal ? 1 : 0);

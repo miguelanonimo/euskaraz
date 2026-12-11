@@ -3415,7 +3415,8 @@
             "etxe polita da",
             "etxe polit bat da"
           ],
-          "pista": "Dices cómo es: con el artículo basta."
+          "pista": "Para decir cómo es algo, basta la -a del final: no hace falta «bat».",
+          "explicacion": "«Etxe polita da» o «etxe polit bat da». Si pones «bat», el adjetivo va sin -a: «polit bat», no «polita bat»."
         }
       ],
       "subnivel": "5.4"

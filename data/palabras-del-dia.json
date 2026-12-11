@@ -24,9 +24,9 @@
       "contexto": "Vale también más corto, «Urte on!», sin el «berri».  «Urte berri on!» — ¡Feliz año nuevo!",
       "pistas": [
         "Se dice una vez al año, y solo una.",
-        "Son tres palabras: año, nuevo y bueno."
+        "Justo después de las uvas."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-02",
@@ -40,7 +40,7 @@
         "Se ve de noche, y hay muchas.",
         "También se le dice a quien destaca."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-03",
@@ -54,7 +54,7 @@
         "Sube a un escenario sin papeles.",
         "Y canta lo que se le acaba de ocurrir."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-04",
@@ -68,7 +68,7 @@
         "Son dos.",
         "Pueden ser novios, o solo ir juntos."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-05",
@@ -82,7 +82,7 @@
         "Se dice al saludar.",
         "Pero solo a quien hace mucho que no ves."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-06",
@@ -96,7 +96,7 @@
         "Sale de la garganta.",
         "La tiene un cantante, y también un pueblo entero."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-07",
@@ -105,26 +105,26 @@
       "nota": "El de la boca y el de una herramienta: la sierra, el rastrillo, un engranaje.",
       "audio": "palabras-del-dia/hortza.mp3",
       "partes": [],
-      "contexto": "«Hortzez eta haginez» es «con uñas y dientes» — aquí, con dientes y muelas.",
+      "contexto": "«Hortzez eta haginez» es «con uñas y dientes», y «esneko hortza», el diente de leche.  «Alabari lehen hortza atera zaio.» — A la hija le ha salido el primer diente.",
       "pistas": [
         "Lo tienes en la boca.",
         "Y también lo tiene una sierra."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-08",
       "eu": "jantzia",
       "es": "la prenda",
-      "nota": "La prenda, el vestido, el traje.",
+      "nota": "La prenda, el vestido, el traje. En plural, todo lo que se lleva puesto.",
       "audio": "palabras-del-dia/jantzia.mp3",
       "partes": [],
-      "contexto": "«Azpiko jantziak» es la ropa interior, y «etxeko jantziz», ir de trapillo.",
+      "contexto": "«Azpiko jantziak» es la ropa interior, y «etxeko jantziz», ir en ropa de casa.",
       "pistas": [
         "Se pone encima.",
-        "En plural, es toda la ropa."
+        "Y se guarda en el armario."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-09",
@@ -138,7 +138,7 @@
         "Dura uno o varios días.",
         "Hay música, o baile."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-10",
@@ -161,7 +161,7 @@
         "Se abre para buscar algo.",
         "Dentro se ve «hitz», palabra."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-11",
@@ -175,7 +175,7 @@
         "Da vueltas.",
         "Y muele."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-12",
@@ -189,7 +189,7 @@
         "Aparece antes de decidir.",
         "Y a veces no se va."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-13",
@@ -203,7 +203,7 @@
         "Se lleva en el brazo.",
         "Y en el baloncesto se cuelga de un aro."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-14",
@@ -240,7 +240,7 @@
         "Es un grito, no una cosa.",
         "Lo oyes en una sidrería."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-16",
@@ -254,7 +254,7 @@
         "Se repite sin que nadie la escribiera.",
         "Y casi siempre deja una enseñanza."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-17",
@@ -296,7 +296,7 @@
         "Es verde y llano.",
         "Y en deporte, es donde se juega."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-20",
@@ -343,28 +343,28 @@
         "Se comen con cuchara.",
         "Las hay rojas, blancas y pintas."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-23",
-      "eu": "txokolate beroa",
-      "es": "el chocolate caliente",
-      "nota": "Son dos palabras: «txokolate» y «bero», caliente.",
-      "audio": "palabras-del-dia/txokolate-beroa.mp3",
+      "eu": "sutondoa",
+      "es": "el rincón junto al fuego",
+      "nota": "El sitio junto al fuego bajo: el de las casas y, sobre todo, el de los caseríos.",
+      "audio": "",
       "partes": [
         {
-          "eu": "txokolate",
-          "es": "chocolate"
+          "eu": "su",
+          "es": "fuego"
         },
         {
-          "eu": "bero",
-          "es": "caliente"
+          "eu": "ondo",
+          "es": "al lado"
         }
       ],
-      "contexto": "Se toma en tazón, que es más grande que una taza.",
+      "contexto": "Dentro se ven «su» (fuego) y «ondo» (al lado). «Supazter» es lo mismo, y «sutondoan» quiere decir «junto al fuego».  «Neguko gau luzeetan sutondoan bildurik» — reunidos junto al fuego en las largas noches de invierno",
       "pistas": [
-        "Se bebe en invierno.",
-        "Y se moja algo dentro."
+        "Es un rincón de la casa.",
+        "Y en invierno es el mejor sitio."
       ],
       "revisar": true
     },
@@ -380,7 +380,7 @@
         "Es poquísimo.",
         "Lo que cae del pan al cortarlo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-25",
@@ -399,21 +399,21 @@
         "Vive cerca.",
         "Dentro se ve «auzo», el barrio."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-26",
       "eu": "igeltseroa",
       "es": "el albañil, la albañila",
-      "nota": "El albañil, la albañila.",
+      "nota": "Quien hace y arregla paredes en una obra.",
       "audio": "palabras-del-dia/igeltseroa.mp3",
       "partes": [],
-      "contexto": "«Igeltsero-mailua» es la maceta, el martillo con el que trabaja.",
+      "contexto": "«Igeltsero-mailua» es la maceta, el martillo con el que trabaja. Y «igeltseroa eta hargina» son el albañil y el cantero, dos oficios que iban juntos.  «Igeltseroak paretak zuritzen» — los albañiles blanqueando paredes",
       "pistas": [
         "Trabaja en una obra.",
         "Levanta paredes."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-27",
@@ -427,7 +427,7 @@
         "Se dice de algo muy pequeño.",
         "Y del dinero que llevas suelto."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-28",
@@ -495,6 +495,89 @@
       "revisar": true
     },
     {
+      "fecha": "05-07",
+      "eu": "ogi beroa",
+      "es": "pan caliente",
+      "nota": "«Ogi» es pan y «bero», caliente: el pan recién salido del horno.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "ogi",
+          "es": "pan"
+        },
+        {
+          "eu": "bero",
+          "es": "caliente"
+        }
+      ],
+      "contexto": "«Ogi zaharra» es el pan duro; «ogi-mamia», la miga; «ogi-azala», la corteza. Y «ogi-puska baino hobea» es más bueno que un pedazo de pan, igual que en castellano.",
+      "pistas": [
+        "Se huele desde la calle.",
+        "Y «bero» significa caliente."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-20",
+      "eu": "herri-kirola",
+      "es": "el deporte rural",
+      "nota": "«Herri» es pueblo y «kirol», deporte: el deporte del pueblo. En castellano se le llama deporte rural.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "herri",
+          "es": "pueblo"
+        },
+        {
+          "eu": "kirol",
+          "es": "deporte"
+        }
+      ],
+      "contexto": "Agrupa las pruebas de fuerza y destreza que salieron del trabajo del caserío y acabaron en la plaza. Se escribe con guion.",
+      "pistas": [
+        "Se hace con piedra, hacha y soga.",
+        "Dentro se ven «herri» (pueblo) y «kirol» (deporte)."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "07-09",
+      "eu": "eguzki-lorea",
+      "es": "la carlina",
+      "nota": "La carlina, la flor del cardo. Dentro se ven «eguzki» (sol) y «lore» (flor): la flor del sol, a la que se parece.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "eguzki",
+          "es": "sol"
+        },
+        {
+          "eu": "lore",
+          "es": "flor"
+        }
+      ],
+      "contexto": "Seca y clavada en la puerta de un caserío, es un símbolo de protección de la casa.",
+      "pistas": [
+        "Es una flor, y está seca.",
+        "Y se clava en la puerta de los caseríos."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "07-12",
+      "eu": "ibarra",
+      "es": "el valle",
+      "nota": "El valle, la vega: la cuenca ancha por donde baja el río.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Niloko ibarra» es el valle del Nilo.  «Udaberrian mendietako elurra urtu eta ibar zabalera jaisten da.» — En primavera la nieve de los montes se derrite y baja al ancho valle.",
+      "pistas": [
+        "Está entre montes, y es ancho.",
+        "Y por el fondo baja el agua."
+      ],
+      "revisar": false
+    },
+    {
       "fecha": "08-21",
       "eu": "Aste Nagusia",
       "es": "la Semana Grande",
@@ -515,7 +598,62 @@
         "Es una fiesta, y dura nueve días.",
         "La segunda palabra significa «principal, mayor»."
       ],
-      "revisar": true
+      "revisar": false
+    },
+    {
+      "fecha": "09-30",
+      "eu": "etxeko ardoa",
+      "es": "el vino de la casa",
+      "nota": "«Etxe» es casa, «-ko» es «de» y «ardo» es vino: el vino de la casa.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "etxe",
+          "es": "casa"
+        },
+        {
+          "eu": "-ko",
+          "es": "de"
+        },
+        {
+          "eu": "ardo",
+          "es": "vino"
+        }
+      ],
+      "contexto": "Ese «-ko» ata una palabra a otra: «etxeko» significa «de casa», y vale igual para el pan, la comida o la gente.",
+      "pistas": [
+        "Se pide en la barra.",
+        "Y suele ser el más barato de la carta."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "10-20",
+      "eu": "txilarra",
+      "es": "el brezo",
+      "nota": "El brezo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Txilar arrunta» es la brecina, el brezo común, y «txilar gorria», el brezo español.",
+      "pistas": [
+        "Es una mata de monte, y florece en rosa.",
+        "Y de su flor sale una miel oscura."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "10-21",
+      "eu": "lainoa",
+      "es": "la niebla",
+      "nota": "La niebla. Y sobre todo en Gipuzkoa, la nube.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Laino itsua» es niebla cerrada, y «behe-lainoa», la niebla baja.  «Ibai aldera lainoa dago.» — Hay niebla hacia el río.",
+      "pistas": [
+        "Tapa el monte.",
+        "Y en Gipuzkoa significa además otra cosa del cielo."
+      ],
+      "revisar": false
     },
     {
       "fecha": "10-22",
@@ -529,7 +667,7 @@
         "Tiene que ver con la basura.",
         "Es separarla para que vuelva a servir."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-23",
@@ -543,7 +681,7 @@
         "Se dice de una comida.",
         "Y también de una respuesta que escuece."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-24",
@@ -557,7 +695,7 @@
         "Dentro está «barre», la risa.",
         "Pero esta no hace ruido."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-25",
@@ -571,7 +709,7 @@
         "Se pone encima de todo lo demás.",
         "También es un sitio donde no hace frío."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-26",
@@ -595,10 +733,10 @@
       ],
       "contexto": "Ese lunes Gernika se llena. Llegan los productos de todo Euskal Herria —queso, verdura, txakoli, pastel vasco y mucho más— y es a la vez mercado y fiesta de la cultura vasca. Una de las citas más grandes del año.",
       "pistas": [
-        "Son tres palabras pegadas: un mes, algo que es el último, y un día de la semana.",
+        "Hay un mes, algo que es el último y un día de la semana.",
         "Ese día hay feria grande en Gernika."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-27",
@@ -612,7 +750,7 @@
         "Casi todo el año es verde.",
         "En otoño hay muchas por el suelo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-28",
@@ -626,21 +764,21 @@
         "Es verde y no es hierba.",
         "Lo verás en las piedras y en los troncos."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-29",
       "eu": "ostatua",
       "es": "el hostal",
-      "nota": "Posada, pensión, hostal, albergue.",
+      "nota": "La casa donde se come y se duerme a cambio de dinero: posada, pensión, hostal.",
       "audio": "palabras-del-dia/ostatua.mp3",
       "partes": [],
-      "contexto": "«Ostatu hartu» es hospedarse.",
+      "contexto": "«Ostatu hartu» es hospedarse, y «ostatu bila hasi», ponerse a buscar alojamiento.  «Ostatu batean gela bat hartu» — coger una habitación en un hostal",
       "pistas": [
         "Es un sitio al que llegas de fuera y donde duermes.",
         "En Navarra y en Iparralde, además, es el bar del pueblo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-30",
@@ -654,7 +792,7 @@
         "Puede decirse de una maleta.",
         "También de alguien que corre."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "10-31",
@@ -668,7 +806,7 @@
         "Son personas.",
         "La mitad del mundo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-01",
@@ -682,7 +820,7 @@
         "Viene envuelta en un erizo de pinchos.",
         "Se come caliente y en cucurucho."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-02",
@@ -696,7 +834,7 @@
         "Aparece cuando llueve, y los críos lo pisan a propósito.",
         "La misma palabra sirve para un agujero mucho más hondo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-03",
@@ -710,7 +848,7 @@
         "No es lluvia ni es nieve, pero cae del cielo.",
         "Hace ruido al dar en los cristales."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-04",
@@ -724,7 +862,7 @@
         "Lo tiene un árbol, y también lo tienes tú.",
         "Y hasta lo tiene una palabra."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-05",
@@ -738,7 +876,7 @@
         "Cambia de forma cada noche.",
         "También las tienen Júpiter y Saturno."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-06",
@@ -752,7 +890,7 @@
         "Por la mañana, y más grande que una taza.",
         "Se coge con las dos manos."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-07",
@@ -775,7 +913,7 @@
         "Es la parte más alta de un edificio, y suena.",
         "Dentro se ven dos palabras pegadas."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-08",
@@ -789,7 +927,7 @@
         "Aparece cuando la tierra se moja.",
         "Se pega a las botas."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-09",
@@ -803,7 +941,7 @@
         "Es un árbol, y en otoño cambia de color.",
         "Un pueblo de Gipuzkoa lleva su nombre."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-10",
@@ -826,7 +964,7 @@
         "Lo verás escrito en una carretera.",
         "Dentro hay una palabra de pregunta y, detrás, un camino."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-11",
@@ -840,7 +978,7 @@
         "Es un sitio al que se va a aprender.",
         "Y lo que se aprende es esto que estás leyendo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-12",
@@ -854,7 +992,7 @@
         "Trabaja en un hospital, pero no es quien receta.",
         "Es quien cuida."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-13",
@@ -868,7 +1006,7 @@
         "Vuela, pero no es un pájaro.",
         "Dentro se ve un animal mucho más pequeño."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-14",
@@ -882,7 +1020,7 @@
         "Viene del cielo pero no moja.",
         "Tira cosas al suelo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-15",
@@ -896,7 +1034,7 @@
         "Es un metal, y vale menos que el oro.",
         "Brilla, y de ahí lo de estar limpísimo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-16",
@@ -910,7 +1048,7 @@
         "Es joven, fresco y de poca graduación.",
         "Hay uno por cada territorio."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-17",
@@ -924,7 +1062,7 @@
         "La tienes tú, y la tiene el árbol.",
         "Y también la tiene un libro."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-18",
@@ -938,7 +1076,7 @@
         "Salen después de la lluvia.",
         "Y salen de golpe, muchas a la vez."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-19",
@@ -952,7 +1090,7 @@
         "Se hace con fuego.",
         "También se hace con un cigarro."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-20",
@@ -975,7 +1113,7 @@
         "Son dos palabras pegadas, y las dos van de otoño.",
         "Huele desde lejos, y se hace en la plaza."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-21",
@@ -989,7 +1127,7 @@
         "Es una mata, no un árbol, y pincha.",
         "Da el arán, el endrino."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-22",
@@ -1012,7 +1150,7 @@
         "Dentro se ve «etxe», casa.",
         "Y delante, algo que haces tres veces al día."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-23",
@@ -1026,7 +1164,7 @@
         "La hace el sol.",
         "También la hace una persona que impone."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-24",
@@ -1040,7 +1178,7 @@
         "Lo usa quien cose.",
         "También lo tiene una conversación, y se puede perder."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-25",
@@ -1054,7 +1192,7 @@
         "Lo verás escrito en una obra.",
         "Y lo oirás justo antes de tropezar."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-26",
@@ -1068,7 +1206,7 @@
         "Es un trozo de tierra, trabajado y no salvaje.",
         "De ahí sale lo que comes."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-27",
@@ -1082,7 +1220,7 @@
         "Es un momento, y el primero de todos.",
         "En ajedrez tiene nombre propio."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-28",
@@ -1096,7 +1234,7 @@
         "Separa dos cosas, y puede ser de plantas o de palos.",
         "También es lo que no te deja avanzar."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-29",
@@ -1119,7 +1257,7 @@
         "Se dice cuando llega alguien.",
         "La segunda palabra significa «venir»."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "11-30",
@@ -1133,7 +1271,7 @@
         "Lo hace un bebé a todas horas.",
         "Es lo contrario de reír."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-01",
@@ -1151,24 +1289,15 @@
     },
     {
       "fecha": "12-02",
-      "eu": "intxaur-saltsa",
-      "es": "la crema de nueces",
-      "nota": "«Intxaur» (nuez) + «saltsa» (salsa), y se escribe con guion.",
-      "audio": "palabras-del-dia/intxaur-saltsa.mp3",
-      "partes": [
-        {
-          "eu": "intxaur",
-          "es": "nuez"
-        },
-        {
-          "eu": "saltsa",
-          "es": "salsa"
-        }
-      ],
-      "contexto": "Postre de Navidad en muchas casas de aquí.",
+      "eu": "gizonak",
+      "es": "los hombres",
+      "nota": "«Gizona» es un hombre; «gizonak», los hombres.",
+      "audio": "palabras-del-dia/gizonak.mp3",
+      "partes": [],
+      "contexto": "En registro popular vale además para «marido».",
       "pistas": [
-        "Es un postre de invierno.",
-        "Lleva nueces."
+        "Son personas.",
+        "La otra mitad del mundo."
       ],
       "revisar": true
     },
@@ -1215,12 +1344,12 @@
           "es": "entre"
         }
       ],
-      "contexto": "En castellano hay una palabra con la misma idea dentro: emparedado.",
+      "contexto": "En castellano hay una palabra con la misma idea dentro, «emparedado», y en catalán otra: «entrepà», entre pan.",
       "pistas": [
         "Dentro se ve «ogi», el pan.",
         "Y algo que va en medio."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-05",
@@ -1369,7 +1498,7 @@
         "Se toma con una cinta.",
         "Y también se toma cuando algo va mal."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-15",
@@ -1383,21 +1512,21 @@
         "Es un edificio con campanario.",
         "Y también es la gente que va a él."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-16",
       "eu": "maindirea",
       "es": "la sábana",
-      "nota": "La sábana. «Azpiko maindire» es la bajera.",
+      "nota": "La sábana. «Azpiko maindirea» es la bajera y «gaineko maindirea», la de encima.",
       "audio": "palabras-del-dia/maindirea.mp3",
       "partes": [],
-      "contexto": "En Bizkaia se oye además «izarak».",
+      "contexto": "«Maindireak aldatu» es cambiar las sábanas. En Bizkaia se oye además «izarak».  «gaineko eta azpiko maindirea» — la sábana de encima y la de debajo",
       "pistas": [
         "Es de tela y está en la cama.",
         "Va debajo de todo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-17",
@@ -1420,7 +1549,7 @@
         "Se canta, y solo en estas fechas.",
         "Dentro se ve «kanta»."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-18",
@@ -1438,12 +1567,12 @@
           "es": "golpe de agua"
         }
       ],
-      "contexto": "El euskera tiene muchas para la lluvia: «euri-langar» es la llovizna y «euri-zirin», el sirimiri.",
+      "contexto": "El euskera tiene muchas palabras para la lluvia, según cómo caiga: «euri-zirin», por ejemplo, es la más fina de todas.",
       "pistas": [
         "Viene del cielo.",
         "Dura poco, pero te deja empapado."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-19",
@@ -1457,7 +1586,7 @@
         "Puede salir bien o mal.",
         "También es un programa de radio, y un escrito."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-20",
@@ -1480,21 +1609,21 @@
         "Huele a brasa desde la calle.",
         "Dentro se ve «erre», asar."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-21",
       "eu": "talo",
       "es": "la torta de maíz",
-      "nota": "La torta de maíz, fina y sin levadura.",
+      "nota": "La torta de maíz: fina, redonda y sin levadura.",
       "audio": "palabras-del-dia/talo.mp3",
       "partes": [],
-      "contexto": "Se vende en las ferias, muchas veces con txistorra dentro.",
+      "contexto": "Se vende en las ferias, casi siempre rellena: con chistorra, con solomo o con panceta. Y «talo-burdina» es la pala con que se ponen al fuego.",
       "pistas": [
         "Se come en la calle, hecho en una plancha redonda.",
         "Es de maíz."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-22",
@@ -1503,12 +1632,12 @@
       "nota": "Torta, panecillo, bollo.",
       "audio": "palabras-del-dia/opila.mp3",
       "partes": [],
-      "contexto": "«Nork bere opilari ikatza» — cada uno, el carbón a su propia torta.",
+      "contexto": "«Nork bere opilari ikatza» —cada uno, el carbón a su propia torta— es refrán de toda la vida por aquí: cada cual arrima el ascua a su sardina.",
       "pistas": [
         "Se hornea.",
         "Es redondo y pequeño."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-23",
@@ -1522,24 +1651,10 @@
         "Es un árbol que crece junto al río.",
         "Y la misma palabra significa «débil»."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-24",
-      "eu": "ikatza",
-      "es": "el carbón",
-      "nota": "El carbón.",
-      "audio": "palabras-del-dia/ikatza.mp3",
-      "partes": [],
-      "contexto": "«Ikatz bizi» es la brasa; «egur-ikatz», el carbón vegetal, el que hacía el carbonero.",
-      "pistas": [
-        "Es negro, y arde.",
-        "Lo recibe quien no se ha portado bien."
-      ],
-      "revisar": true
-    },
-    {
-      "fecha": "12-25",
       "eu": "Eguberri on",
       "es": "¡Feliz Navidad!",
       "nota": "«Eguberri» (Navidad) + «on» (bueno). Literalmente: buena Navidad.",
@@ -1557,9 +1672,23 @@
       "contexto": "«Eguberri egun» es el día; en plural, «Eguberriak», son las fiestas enteras.",
       "pistas": [
         "Se dice una vez al año.",
-        "Son dos palabras, y la segunda significa «bueno»."
+        "La segunda palabra significa «bueno»."
       ],
-      "revisar": true
+      "revisar": false
+    },
+    {
+      "fecha": "12-25",
+      "eu": "ikatza",
+      "es": "el carbón",
+      "nota": "El carbón. Y lo que Olentzero deja en lugar del regalo a quien no se ha portado bien.",
+      "audio": "palabras-del-dia/ikatza.mp3",
+      "partes": [],
+      "contexto": "«Ikatz bizi» es la brasa; «egur-ikatz», el carbón vegetal, el que hacía el carbonero.",
+      "pistas": [
+        "Es negro, y arde.",
+        "Lo recibe quien no se ha portado bien."
+      ],
+      "revisar": false
     },
     {
       "fecha": "12-26",
@@ -1573,7 +1702,7 @@
         "Van en los pies, y suelen ir de dos en dos.",
         "Se pierden en la lavadora."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-27",
@@ -1587,7 +1716,7 @@
         "Es lo de dentro; lo de fuera es la corteza.",
         "Y también es el fondo de un asunto."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-28",
@@ -1601,42 +1730,51 @@
         "Se dice de un postre, y también de una persona.",
         "Y hasta de una tierra."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-29",
-      "eu": "Oporrengatik itxita",
-      "es": "cerrado por vacaciones",
-      "nota": "«Oporrengatik» (por vacaciones) + «itxita» (cerrado). Ese es el orden.",
-      "audio": "palabras-del-dia/oporrengatik-itxita.mp3",
+      "eu": "beherapenak",
+      "es": "las rebajas",
+      "nota": "La temporada en que las tiendas bajan los precios. Dentro se ven «behera» (hacia abajo) y «-pen», el sufijo que convierte una acción en nombre: la bajada.",
+      "audio": "",
       "partes": [
         {
-          "eu": "oporrengatik",
-          "es": "por vacaciones"
+          "eu": "behera",
+          "es": "hacia abajo"
         },
         {
-          "eu": "itxita",
-          "es": "cerrado"
+          "eu": "-pen",
+          "es": "la acción, el resultado"
         }
       ],
-      "contexto": "Es la fórmula de los carteles oficiales. Al revés, «itxita oporrengatik», no se pone.",
+      "contexto": "En singular, «beherapena», es la rebaja de un precio concreto: «beherapena egingo didazu, ezta?», «ya me harás una rebaja, ¿no?». Para la temporada se ve también «merkealdiak».  «Alkandora erosi dut beherapenetan.» — He comprado una camisa en las rebajas.",
       "pistas": [
-        "Es un cartel que ves en una puerta.",
-        "Y te deja fuera."
+        "Se leen en el escaparate.",
+        "Y empiezan en cuanto se acaban las fiestas."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-30",
-      "eu": "gizonak",
-      "es": "los hombres",
-      "nota": "«Gizona» es un hombre; «gizonak», los hombres.",
-      "audio": "palabras-del-dia/gizonak.mp3",
-      "partes": [],
-      "contexto": "En registro popular vale además para «marido».",
+      "eu": "intxaur-saltsa",
+      "es": "la crema de nueces",
+      "nota": "«Intxaur» (nuez) + «saltsa» (salsa), y se escribe con guion.",
+      "audio": "palabras-del-dia/intxaur-saltsa.mp3",
+      "partes": [
+        {
+          "eu": "intxaur",
+          "es": "nuez"
+        },
+        {
+          "eu": "saltsa",
+          "es": "salsa"
+        }
+      ],
+      "contexto": "Postre de Navidad en muchas casas de aquí.",
       "pistas": [
-        "Son personas.",
-        "La otra mitad del mundo."
+        "Es un postre de invierno.",
+        "Lleva nueces."
       ],
       "revisar": true
     },

@@ -5275,13 +5275,21 @@
 
   /* De las respuestas válidas (puede haber sinónimos), la que menos se
      aleja de lo escrito — para juzgar "casi correcto" contra la más
-     parecida, no contra la primera de la lista al azar. */
+     parecida, no contra la primera de la lista al azar.
+     Si dos quedan igual contando palabras, gana la que se parece más
+     letra a letra: a «etxe polita bat da» le falta una letra para ser
+     «etxe polit bat da», y enseñarle «etxe polita da» tachándole el
+     «bat» le decía que el fallo era el «bat» (lo vio Ric). */
   function respuestaMasCercana(dado, respuestas) {
-    var mejorTexto = normalizar(respuestas[0]), mejorDistancia = Infinity;
+    var mejorTexto = normalizar(respuestas[0]), mejorDistancia = Infinity, mejorLetras = Infinity;
     respuestas.forEach(function (r) {
       var texto = normalizar(r);
       var d = distanciaAlineada(dado, texto, texto.indexOf(' ') !== -1);
-      if (d < mejorDistancia) { mejorDistancia = d; mejorTexto = texto; }
+      if (d > mejorDistancia) return;
+      var letras = distanciaAlineada(dado, texto, false);
+      if (d < mejorDistancia || letras < mejorLetras) {
+        mejorDistancia = d; mejorLetras = letras; mejorTexto = texto;
+      }
     });
     return { texto: mejorTexto, distancia: mejorDistancia };
   }
