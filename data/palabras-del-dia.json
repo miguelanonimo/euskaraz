@@ -223,10 +223,10 @@
       ],
       "contexto": "«Eskularru-kaxa» es la guantera del coche.  «Eskuak eskularru zuriez jantziak» — las manos calzadas con guantes blancos",
       "pistas": [
-        "Van en las manos.",
+        "Se usan cuando hace frío.",
         "Dentro se ve «esku», la mano."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-15",
@@ -268,7 +268,7 @@
         "Llega al final del día.",
         "Y también después de un esfuerzo grande."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-18",
@@ -277,12 +277,12 @@
       "nota": "La jarra, y también lo que cabe dentro de ella.",
       "audio": "palabras-del-dia/pitxerra.mp3",
       "partes": [],
-      "contexto": "Antes era además una medida de volumen: la azumbre.  «Pitxer handi bat sagardoz betea» — una jarra grande llena de sidra",
+      "contexto": "Antes era además una medida de volumen: la azumbre.  «Bi pitxer garagardo» — dos jarras de cerveza",
       "pistas": [
         "Se pone en el centro de la mesa.",
         "Y de ahí se sirve."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-19",
@@ -305,12 +305,12 @@
       "nota": "El tambor, y también quien lo toca.",
       "audio": "palabras-del-dia/danborra.mp3",
       "partes": [],
-      "contexto": "«Danbor-jolea» es el tamborrero. Y de una tripa bien comida también se dice danborra.",
+      "contexto": "«Danbor-jolea» es el tamborrero. Y a una buena barriga, también se le llama danborra.",
       "pistas": [
         "Suena al golpearlo.",
         "En la Danborrada de Donostia no para en toda la noche."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-21",
@@ -329,7 +329,7 @@
         "Van por la calle.",
         "Dentro se ve «oin», el pie."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-22",
@@ -347,26 +347,26 @@
     },
     {
       "fecha": "01-23",
-      "eu": "sutondoa",
-      "es": "el rincón junto al fuego",
-      "nota": "El sitio junto al fuego bajo: el de las casas y, sobre todo, el de los caseríos.",
+      "eu": "zorte on!",
+      "es": "¡buena suerte!",
+      "nota": "¡Buena suerte! «Zorte» es la suerte y «on», bueno.",
       "audio": "",
       "partes": [
         {
-          "eu": "su",
-          "es": "fuego"
+          "eu": "zorte",
+          "es": "suerte"
         },
         {
-          "eu": "ondo",
-          "es": "al lado"
+          "eu": "on",
+          "es": "bueno"
         }
       ],
-      "contexto": "Dentro se ven «su» (fuego) y «ondo» (al lado). «Supazter» es lo mismo, y «sutondoan» quiere decir «junto al fuego».  «Neguko gau luzeetan sutondoan bildurik» — reunidos junto al fuego en las largas noches de invierno",
+      "contexto": "Se le desea a quien va a un examen, a una entrevista o a un partido. La mala suerte es «zorte txarra».  «Ez du zorterik izan.» — No ha tenido suerte.",
       "pistas": [
-        "Es un rincón de la casa.",
-        "Y en invierno es el mejor sitio."
+        "Se dice antes de algo que puede salir bien o mal.",
+        "Por ejemplo, a quien va a un examen."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-24",
@@ -433,15 +433,15 @@
       "fecha": "01-28",
       "eu": "ereinotza",
       "es": "el laurel",
-      "nota": "El laurel.",
+      "nota": "El laurel: el árbol de hoja perenne y olorosa.",
       "audio": "palabras-del-dia/ereinotza.mp3",
       "partes": [],
-      "contexto": "«Ereinotz-pikorra» es su fruto, la baya.",
+      "contexto": "«Ereinotz-pikorra» es su fruto, la baya. Y «ereinotzezko koroa» es la corona de laurel, la que se ponía en la cabeza.",
       "pistas": [
         "Es un árbol.",
         "Su hoja acaba en el guiso."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-29",
@@ -455,7 +455,7 @@
         "No es andar.",
         "Y no es una cosa: es cómo se hace algo."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-30",
@@ -469,7 +469,7 @@
         "Lo verás en un escaparate.",
         "Y también en la primera página de un libro."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "01-31",
@@ -487,12 +487,1429 @@
           "es": "lluvia menuda"
         }
       ],
-      "contexto": "El euskera distingue muchas: «euri-zirin» es el sirimiri y «euri-jasa», el chaparrón.",
+      "contexto": "El euskera distingue muchas lluvias, y esta es de las suaves: «euri-zirin», todavía más fina, es la que apenas se nota.",
       "pistas": [
         "Cae del cielo.",
         "Tan fina que casi no se ve."
       ],
-      "revisar": true
+      "revisar": false
+    },
+    {
+      "fecha": "02-01",
+      "eu": "on egin!",
+      "es": "¡que aproveche!",
+      "nota": "¡Que aproveche!, ¡buen provecho! Viene de «on egin», sentar bien: a quien come se le desea que la comida le siente bien.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "on",
+          "es": "bien, provecho"
+        },
+        {
+          "eu": "egin",
+          "es": "hacer"
+        }
+      ],
+      "contexto": "La frase entera es «on egin diezazula», que te aproveche, pero en la mesa basta con «On egin!».  «Atsedenaldi hark on egin zion.» — Aquel periodo de descanso le sentó bien.",
+      "pistas": [
+        "Se dice en la mesa.",
+        "A quien va a empezar a comer."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-02",
+      "eu": "itxita",
+      "es": "cerrado",
+      "nota": "Cerrado. Viene de «itxi», cerrar, pero no es la acción: es el estado en que se queda.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "itxi",
+          "es": "cerrar"
+        },
+        {
+          "eu": "-ta",
+          "es": "ya hecho"
+        }
+      ],
+      "contexto": "«Itxita dago» es «está cerrado», lo que dice el cartel. Y «ahoa itxita» es con la boca cerrada, callado.  «Atea itxita dago.» — La puerta está cerrada.",
+      "pistas": [
+        "Se lee en una puerta.",
+        "Y entonces te das la vuelta."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-03",
+      "eu": "harategia",
+      "es": "la carnicería",
+      "nota": "Dentro se ven «haragi» (carne) y «-tegi», el sufijo del sitio de algo: el sitio de la carne.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "haragi",
+          "es": "carne"
+        },
+        {
+          "eu": "-tegi",
+          "es": "sitio"
+        }
+      ],
+      "contexto": "«Harakina» es quien está detrás del mostrador: el carnicero, la carnicera.",
+      "pistas": [
+        "Es una tienda.",
+        "Y hay mostrador, cuchillo y balanza."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-04",
+      "eu": "udaletxea",
+      "es": "el ayuntamiento",
+      "nota": "«Udal» es el ayuntamiento como institución y «etxe» es casa: la casa del ayuntamiento, o sea, el edificio. El castellano dice lo mismo con otras palabras: casa consistorial.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "udal",
+          "es": "ayuntamiento, municipio"
+        },
+        {
+          "eu": "etxe",
+          "es": "casa"
+        }
+      ],
+      "contexto": "Para la institución basta «udala»: «udal-idazkaria» es el secretario del ayuntamiento.  «udaletxeko erlojua» — el reloj del ayuntamiento",
+      "pistas": [
+        "Es un edificio, y en cada pueblo hay uno.",
+        "Dentro se ve «etxe», casa."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-05",
+      "eu": "pintxoak",
+      "es": "los pintxos",
+      "nota": "El pintxo. Va en plural porque así es como se piden: «-ak» es la marca del plural con artículo, de modo que «pintxoak» son los pintxos.",
+      "audio": "",
+      "partes": [],
+      "contexto": "En singular, «pintxoa». Y «pintxo-pote», la ronda de pintxo y vaso, se dice igual en las dos lenguas.",
+      "pistas": [
+        "Se comen de pie.",
+        "Y van en la barra, uno al lado de otro."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-06",
+      "eu": "arreta",
+      "es": "la atención",
+      "nota": "La atención y la concentración. Y también el cuidado y el esmero con que se hace algo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Arreta jarri» es prestar atención; «arreta galdu», despistarse; y «bezeroarentzako arreta», la atención al cliente.  «Arretaz entzun ezazue.» — Escuchad con atención.",
+      "pistas": [
+        "Hace falta para no equivocarse.",
+        "Se presta, se pierde y se llama."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-07",
+      "eu": "artzaina",
+      "es": "el pastor, la pastora",
+      "nota": "Quien guarda el ganado. Una sola palabra para hombre y para mujer: el euskera no la cambia.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Artzain-makila» es el cayado, y «artzain-txakurra», el perro pastor.  «artzain eta gaztagile gisa lan egiten duen kirolari olinpikoa» — una deportista olímpica que trabaja como pastora y quesera",
+      "pistas": [
+        "Anda por el monte.",
+        "Y va detrás de un rebaño."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-08",
+      "eu": "iturria",
+      "es": "la fuente",
+      "nota": "La fuente de la que mana el agua, la que está construida en la plaza y el grifo de casa. Y en sentido figurado, el origen de algo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Iturriko ura» es el agua del grifo, y «diru-iturria», una fuente de ingresos.  «Harkaitz arteko iturritik edan dut ura.» — He bebido agua de la fuente que hay entre las rocas.",
+      "pistas": [
+        "De ahí sale agua.",
+        "Y de ahí sale también una idea, o el dinero."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-09",
+      "eu": "giltza",
+      "es": "la llave",
+      "nota": "La llave de la puerta y la del mecánico, la tecla del ordenador, y la llave que se aplica en la lucha. Y en sentido figurado, la clave de algo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Giltza-zuloa» es el ojo de la cerradura, y «giltza-hitza», la palabra clave.  «Hor dago arazoaren giltza.» — Ahí está la clave del problema.",
+      "pistas": [
+        "Entra en una cerradura.",
+        "Pero con una de ésas también se aprieta un tornillo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-10",
+      "eu": "kezka",
+      "es": "la preocupación",
+      "nota": "La preocupación, el desasosiego, la inquietud. También el recelo y el remordimiento.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ez egon kezketan» es «no os preocupéis», y «kezka eman», preocupar a alguien.  «Zerbaitek kezka ematen badizu, esaidazu.» — Si algo te preocupa, dímelo.",
+      "pistas": [
+        "Aparece de noche, cuando no puedes dormir.",
+        "Y no se va sola."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-11",
+      "eu": "oihala",
+      "es": "la tela",
+      "nota": "La tela, el paño. Y lo que está hecho de tela: el trapo de la mesa, la vela de un barco, el telón del teatro.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Oihal-denda» es la tienda de telas, y «atze-oihala», el telón de fondo.  «Haize bigunak oihala haizatzen du.» — El viento suave hincha la vela.",
+      "pistas": [
+        "Se corta y se cose.",
+        "Pero también cae en un teatro y empuja un barco."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-12",
+      "eu": "albistea",
+      "es": "la noticia",
+      "nota": "La noticia: la que se da y la que se recibe.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Eguneko albisteak» son las noticias del día; «albiste laburrak», los breves.  «Albiste faltsuak zabaltzea egotzi diote elkarri.» — Se han acusado mutuamente de difundir noticias falsas.",
+      "pistas": [
+        "Llega, se da y se comenta.",
+        "Y a veces es falsa."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-13",
+      "eu": "izugarri",
+      "es": "enorme, terrible — y «muy, mucho»",
+      "nota": "Aterrador, terrible, y de ahí enorme, descomunal. Pero donde más se oye es para exagerar, con el sentido de «muy» o «mucho»: «izugarri ona» es muy bueno.",
+      "audio": "",
+      "partes": [],
+      "contexto": "El castellano hace el mismo viaje con «tremendo»: de lo que hace temblar a «tremendamente bueno».  «Izugarri gustatu zait.» — Me ha gustado muchísimo.",
+      "pistas": [
+        "Empieza siendo algo que da miedo.",
+        "Y acaba queriendo decir «muy»."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-14",
+      "eu": "txistua",
+      "es": "el silbido",
+      "nota": "El silbido. En plural, la pitada o el abucheo. También la saliva. Y además el txistu, la flauta vasca.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Txistu egin» vale para silbar y para abuchear. Quien lo toca es «txistularia».  «Galtzen banaiz, txistu egingo dut!» — ¡Si me pierdo, silbaré!",
+      "pistas": [
+        "Sale de la boca.",
+        "Y en plural es lo que el público dedica a quien juega mal."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-15",
+      "eu": "artea",
+      "es": "la encina",
+      "nota": "La encina. Sin la -a final, «arte» es además otras tres palabras: el arte, el rato o intervalo, y «hasta».",
+      "audio": "",
+      "partes": [],
+      "contexto": "Su madera es dura y compacta, y con ella se hace carbón.  «Artearen zura ikatza egiteko erabiltzen da.» — La madera de la encina se usa para hacer carbón.",
+      "pistas": [
+        "Es un árbol, y no pierde la hoja.",
+        "Da bellotas, como el roble."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-16",
+      "eu": "orea",
+      "es": "la masa",
+      "nota": "La masa y la pasta: la del pan, la de las tortas, la de modelar.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ore ama» es la masa madre, y «modelatzeko orea», la plastilina.  «taloak egiteko orea» — masa para hacer talos",
+      "pistas": [
+        "Se amasa con las manos.",
+        "Y luego va al horno o a la plancha."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-17",
+      "eu": "mozorroa",
+      "es": "el disfraz",
+      "nota": "La máscara o careta, y también el disfraz completo. Incluso la persona disfrazada.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Mozorro-jantzian» es disfrazado, y «mozorro-dantza», el baile de máscaras.  «inauterietako mozorroak» — los disfraces de los carnavales",
+      "pistas": [
+        "Tapa la cara.",
+        "O el cuerpo entero, en carnaval."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-18",
+      "eu": "joaldunak",
+      "es": "los de los cencerros",
+      "nota": "Los personajes del carnaval de Ituren y Zubieta, en Navarra, que llevan cencerros a la espalda y los hacen sonar al andar. Dentro se ven «joare» (cencerro) y «-dun», el sufijo de quien lleva algo.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "joare",
+          "es": "cencerro"
+        },
+        {
+          "eu": "-dun",
+          "es": "que lleva"
+        }
+      ],
+      "contexto": "De la oveja que lleva cencerro se dice también «joaldun».  «Ardi horietan badira bi joaldun.» — Entre esas ovejas hay dos que llevan cencerro.",
+      "pistas": [
+        "Se oyen antes de verse.",
+        "Llevan cencerros colgados a la espalda."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-19",
+      "eu": "usaina",
+      "es": "el olor",
+      "nota": "El olor, bueno o malo. Y en sentido figurado, un asomo, una pizca de algo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Usaina hartu» es olerse algo, sospecharlo; «usainean», al olor de algo.  «Diru-usainean etorri dira.» — Han venido al olor del dinero.",
+      "pistas": [
+        "Entra por la nariz.",
+        "Y también sirve para decir que sospechas algo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-20",
+      "eu": "ikaskidea",
+      "es": "el compañero de clase",
+      "nota": "Dentro se ven «ikas-», de «ikasi» (aprender), y «-kide», el sufijo de quien comparte algo: quien aprende contigo.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "ikas-",
+          "es": "aprender"
+        },
+        {
+          "eu": "-kide",
+          "es": "compañero"
+        }
+      ],
+      "contexto": "Ese «-kide» sirve para mucho más: «kidea» a secas es el compañero, el colega, y también el miembro o socio de algo.  «Bere ikaskide guztiak gonbidatu zituen.» — Invitó a todos sus compañeros de clase.",
+      "pistas": [
+        "Se sienta al lado.",
+        "Dentro se ve «ikasi», aprender."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-21",
+      "eu": "aukera",
+      "es": "la opción",
+      "nota": "La opción y la elección entre varias. Además, la ocasión o la oportunidad. Y también la variedad, el surtido.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Aukera izan» es tener la oportunidad de algo, y «aukeran», puestos a elegir.  «Bi aukeraren artean hautatu beharko duzu.» — Tendrás que elegir entre las dos opciones.",
+      "pistas": [
+        "Aparece cuando hay más de un camino.",
+        "Y también cuando llega el momento justo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-22",
+      "eu": "muga",
+      "es": "la frontera, el límite",
+      "nota": "La frontera entre territorios, el linde de una finca y el límite de cualquier cosa. Al otro lado de esa frontera, en el País Vasco francés, significa además el momento o la hora.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Mugaz bestalde» es al otro lado de la frontera; «muga-eguna», la fecha de vencimiento; y «mugaz», a tiempo.  «Haren ausardiak ez du mugarik.» — Su osadía no tiene límite.",
+      "pistas": [
+        "Separa dos lados.",
+        "Y también dice hasta dónde se puede llegar."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-23",
+      "eu": "zuritoa",
+      "es": "el zurito",
+      "nota": "Medio vaso de cerveza: el corto.",
+      "audio": "",
+      "partes": [],
+      "contexto": "La palabra es «zurito» y, con el artículo pegado detrás, «zuritoa». Se dice igual en las dos lenguas.",
+      "pistas": [
+        "Se pide en la barra.",
+        "Y es pequeño."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-24",
+      "eu": "jostuna",
+      "es": "la costurera, el sastre",
+      "nota": "Quien cose. Una sola palabra para la costurera y para el sastre, y vale igual para la modista de alta costura.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Josteko orratza» es la aguja de coser, y «josteko haria», el hilo.  «Balentziaga goi-mailako jostuna izan zen.» — Balenciaga fue un modisto de alta costura.",
+      "pistas": [
+        "Trabaja con tela, hilo y aguja.",
+        "Dentro se ve «josi», coser."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-25",
+      "eu": "samurra",
+      "es": "tierno, blando",
+      "nota": "Blando o tierno: la carne, el pan, la tierra. De una persona, cariñoso o sensible. Y de una tarea, fácil.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Bihotz samurrekoa» es de corazón tierno, y «egiteko samurra», fácil de hacer.  «haragi, ogi samurra» — carne tierna, pan tierno",
+      "pistas": [
+        "Se dice de una tarea que no cuesta.",
+        "Y de la carne, y del pan recién hecho."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-26",
+      "eu": "zubia",
+      "es": "el puente",
+      "nota": "El puente de piedra y el del calendario. También el de las gafas, el que pone el dentista y el arco que forman los dantzaris con las espadas.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Datorren astean zubia dago» es «la próxima semana hay un puente», y «zubiak zabaldu», tender puentes.  «Errekak zubia eraman du.» — El arroyo se ha llevado el puente.",
+      "pistas": [
+        "Pasa por encima de algo.",
+        "Y en el calendario, une dos fiestas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-27",
+      "eu": "odola",
+      "es": "la sangre",
+      "nota": "La sangre. En sentido figurado, el linaje y la casta; y además el valor, el arrojo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Odol hotzean» es a sangre fría; «odol-emailea», donante de sangre; e «ibaira odolik ez joan», «no llegar la sangre al río».  «Odolak baino lokarri sendoagoak elkartzen gaitu.» — Nos unen lazos más fuertes que la sangre.",
+      "pistas": [
+        "Corre por dentro.",
+        "Y también se dice del coraje, y de la familia."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "02-28",
+      "eu": "hauspoa",
+      "es": "el fuelle",
+      "nota": "El fuelle, el que aviva el fuego. En plural, los pulmones.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Hauspoetako gaixotasuna» es una enfermedad de los pulmones.  «Hauspoa non utzi duzu?» — ¿Dónde has dejado el fuelle?",
+      "pistas": [
+        "Sopla aire sin ser una boca.",
+        "Y en plural, son los pulmones."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-01",
+      "eu": "lorea",
+      "es": "la flor",
+      "nota": "La flor de la planta. Y en sentido figurado, lo mejor de algo: «adinaren lorea» es la mejor edad.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Lore-sorta» es un ramo, y «loreak bota», echarle flores a alguien.  «Sagarrondoa loretan dago.» — El manzano está en flor.",
+      "pistas": [
+        "Se abre en primavera.",
+        "Y se regala en ramo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-02",
+      "eu": "hiribidea",
+      "es": "la avenida",
+      "nota": "«Hiri» es ciudad y «bide», camino: el camino de la ciudad, la vía ancha.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "hiri",
+          "es": "ciudad"
+        },
+        {
+          "eu": "bide",
+          "es": "camino"
+        }
+      ],
+      "contexto": "Aparece en los nombres de las calles, detrás del nombre propio, no delante.  «Gasteiz hiribidea» — avenida Gasteiz",
+      "pistas": [
+        "Es una calle, pero más ancha.",
+        "Dentro se ve «bide», camino."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-03",
+      "eu": "abeslaria",
+      "es": "el cantante, la cantante",
+      "nota": "Dentro se ven «abes-», de «abestu» (cantar), y «-lari», el sufijo de quien se dedica a algo: quien canta.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "abes-",
+          "es": "cantar"
+        },
+        {
+          "eu": "-lari",
+          "es": "quien se dedica a eso"
+        }
+      ],
+      "contexto": "Ese «-lari» va en muchos oficios: «igerilaria» es quien nada, el nadador.  «Abeslari onenetakoa da.» — Es uno de los mejores cantantes.",
+      "pistas": [
+        "Se sube a un escenario.",
+        "Dentro se ve «abestu», cantar."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-04",
+      "eu": "gozotegia",
+      "es": "la pastelería",
+      "nota": "Dentro se ven «gozo» (dulce) y «-tegi», el sufijo del sitio de algo: el sitio de lo dulce.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "gozo",
+          "es": "dulce"
+        },
+        {
+          "eu": "-tegi",
+          "es": "sitio"
+        }
+      ],
+      "contexto": "«Gozo» sirve para mucho más que el azúcar: «usain gozoa» es un olor agradable, y «amets gozoa», un sueño dulce.",
+      "pistas": [
+        "Es una tienda, y huele bien.",
+        "Dentro se ve «gozo», dulce."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-05",
+      "eu": "otsoa",
+      "es": "el lobo",
+      "nota": "El lobo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Otsoa belarrietatik hartu» es coger al lobo por las orejas, lo que en castellano se hace con el toro y los cuernos.  «Otsoa aipatu, otsoa agertu.» — Hablando del lobo, aparece el lobo.",
+      "pistas": [
+        "Vive en el monte.",
+        "Y aúlla."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-06",
+      "eu": "basoa",
+      "es": "el bosque",
+      "nota": "El bosque. Y «baso» es además el vaso: dos palabras distintas con una sola forma.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Baso zerratua» es un bosque tupido, y «baso-soiltzea», la deforestación.  «Iratiko basoa» — el bosque de Irati",
+      "pistas": [
+        "Está lleno de árboles.",
+        "Pero con la misma forma se pide algo de beber."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-07",
+      "eu": "ukuilua",
+      "es": "el establo",
+      "nota": "Sitio cerrado y cubierto donde se guardan los animales grandes, sobre todo el que está dentro del propio caserío.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ukuilu-aitzurra» es la azada de dos púas con la que se limpia. Y hay más palabras para lo mismo según la zona: «korta», «heia».",
+      "pistas": [
+        "Está pegado al caserío.",
+        "Y dentro hay vacas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-08",
+      "eu": "upela",
+      "es": "la barrica",
+      "nota": "La cuba, el tonel. Y como medida, el barril: «petrolio-upela» es el barril de petróleo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Beste upeleko sagardoa izan» es ser sidra de otra cuba: ser harina de otro costal.  «gaztainazko sagardo-upelak» — cubas de sidra de madera de castaño",
+      "pistas": [
+        "Es de madera, y guarda líquido.",
+        "En una sidrería hay muchas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-09",
+      "eu": "hamaiketakoa",
+      "es": "el almuerzo de media mañana",
+      "nota": "Literalmente, «lo de las once»: el bocado de media mañana.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "hamaika",
+          "es": "once"
+        },
+        {
+          "eu": "-ko",
+          "es": "lo de"
+        }
+      ],
+      "contexto": "«Hamaiketakoa egin» es almorzar a media mañana. Y «hamaika» vale además para «un montón»: «hamaika aldiz» es infinidad de veces.",
+      "pistas": [
+        "Se hace entre el desayuno y la comida.",
+        "Dentro se ve «hamaika», once."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-10",
+      "eu": "baratzea",
+      "es": "la huerta",
+      "nota": "La huerta o el huerto. También el jardín.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Lore-baratzea» es un jardín de flores. Y en la mitología vasca, «baratze» nombra además el cementerio.  «Urazak hazten ditu bere baratzean.» — Cultiva lechugas en su huerto.",
+      "pistas": [
+        "Se cava, se siembra y se riega.",
+        "Y de ahí sale la comida."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-11",
+      "eu": "satorra",
+      "es": "el topo",
+      "nota": "El topo del campo, y el topo infiltrado.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Sator-lana» es un trabajo de zapa, una conspiración, y «sator-zuloa», la topera.  «Alderdian satorra zutela ohartu ziren.» — Se dieron cuenta de que tenían un topo en el partido.",
+      "pistas": [
+        "Vive bajo tierra.",
+        "Y también se dice de quien se infiltra en un grupo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-12",
+      "eu": "zura",
+      "es": "la madera",
+      "nota": "La madera. Ojo con «egurra»: es sobre todo la leña, la que se quema, aunque en Bizkaia y Gipuzkoa también se llama así a la madera.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Zura ukitu» es tocar madera, y en la calle también se oye «egurra ukitu». «Nolako zura, halako ezpala» —de tal madera, tal astilla— es de tal palo tal astilla; y «zur eta lur gelditu», quedarse de piedra.  «zurezko altzariak» — muebles de madera",
+      "pistas": [
+        "Sale de un árbol.",
+        "Y se toca para no tener mala suerte."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-13",
+      "eu": "irrintzia",
+      "es": "el relincho",
+      "nota": "El relincho del caballo. Y el grito largo y agudo que se lanza en las fiestas y los bailes. También el chirrido de un carro.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Azken irrintzia» es el último grito, la última moda.  «Abestia bukatu ondoren irrintzi egin zuten.» — Después de terminar la canción lanzaron un irrintzi.",
+      "pistas": [
+        "Lo hace un caballo.",
+        "Y también una persona, en fiestas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-14",
+      "eu": "eltzea",
+      "es": "la olla",
+      "nota": "La olla, el puchero. Y también lo que se guisa dentro.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Presio-eltzea» es la olla a presión, y «eltze-joaldia», una cacerolada. «Inork nire eltzean sudurra ez dezan sartu» es que nadie meta la nariz en mi olla: en mis asuntos.  «eltzeko zopa» — sopa de cocido",
+      "pistas": [
+        "Se pone al fuego.",
+        "Y dentro se cuece la comida."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-15",
+      "eu": "enara",
+      "es": "la golondrina",
+      "nota": "La golondrina. La misma palabra vale para los aviones, los pájaros primos suyos: «enara azpizuria» es el avión común.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Haitz-enara» es el avión roquero, el de los acantilados.",
+      "pistas": [
+        "Es un pájaro, y se va en invierno.",
+        "Y vuelve en primavera."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-16",
+      "eu": "ilunabarra",
+      "es": "el atardecer",
+      "nota": "El atardecer, el anochecer: cuando empieza lo oscuro. «Ilun» es oscuro.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ilunabarrean esan» es hablar sin claridad, con ambigüedad.  «Arratsaldean etortzekotan ziren, baina ilunabarrean heldu ziren.» — Tenían intención de venir por la tarde, pero llegaron al anochecer.",
+      "pistas": [
+        "Pasa una vez al día.",
+        "Dentro se ve «ilun», oscuro."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-17",
+      "eu": "egosi",
+      "es": "cocer",
+      "nota": "Cocer, cocerse. Vale para la comida, para la cal y los ladrillos, y para una idea que va tomando forma.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Buruko asmoak egosiz eta umotuz doa» es que va cociendo y madurando los proyectos que tiene en la cabeza.  «Presio-eltzean barazkiak azkar egosten dira.» — En la olla a presión las verduras se cuecen rápido.",
+      "pistas": [
+        "Pasa dentro de una olla.",
+        "Y también en la cabeza, con una idea."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-18",
+      "eu": "irteera",
+      "es": "la salida",
+      "nota": "La salida: la de un edificio, la del sol y la de una carrera. Viene de «irten», salir.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "irten",
+          "es": "salir"
+        },
+        {
+          "eu": "-era",
+          "es": "la acción"
+        }
+      ],
+      "contexto": "«Eguzkiaren irteera» es la salida del sol.  «Irteera hamarretan izango da.» — La salida será a las diez.",
+      "pistas": [
+        "Se lee escrito encima de una puerta.",
+        "Dentro se ve «irten», salir."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-19",
+      "eu": "egunkaria",
+      "es": "el periódico",
+      "nota": "Dentro se ven «egun» (día) y «-kari», el sufijo de las publicaciones: lo del día.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "egun",
+          "es": "día"
+        },
+        {
+          "eu": "-kari",
+          "es": "publicación"
+        }
+      ],
+      "contexto": "«Astekaria» es el semanario. Y «egunkaria» sirve también para el diario personal, el que se escribe.",
+      "pistas": [
+        "Sale todos los días.",
+        "Dentro se ve «egun», día."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-20",
+      "eu": "ahalegina",
+      "es": "el esfuerzo",
+      "nota": "El esfuerzo, el empeño. También el intento.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ahalegina egin» es esforzarse, hacer lo posible, y «ahaleginean», con todas las fuerzas.  «Ahaleginak egingo ditut.» — Haré todo lo que pueda.",
+      "pistas": [
+        "Se hace cuando algo cuesta.",
+        "Y a veces no basta."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-21",
+      "eu": "arkupeak",
+      "es": "los soportales",
+      "nota": "Los soportales, la galería de arcos. Como en castellano, se oye casi siempre en plural.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Arkupeetan» es «en los soportales»: la terminación de lugar va pegada detrás, sin preposición delante.  «plazako arkupeetan» — en los soportales de la plaza",
+      "pistas": [
+        "Están en la plaza.",
+        "Y debajo no te mojas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-22",
+      "eu": "besarkada",
+      "es": "el abrazo",
+      "nota": "El abrazo. En Bizkaia significa además la brazada, lo que se abarca con los brazos.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Bergarako besarkada» es el Abrazo de Bergara, con el que se cerró la primera guerra carlista.  «Negarrez besarkatu zuten elkar bi anaiek.» — Los dos hermanos se abrazaron llorando.",
+      "pistas": [
+        "Se da con los brazos.",
+        "Dentro se ve «beso», brazo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-23",
+      "eu": "landarea",
+      "es": "la planta",
+      "nota": "La planta, el vegetal. Y también el plantón, la planta joven que se lleva a la tierra.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Landare inbaditzailea» es una planta invasora.  «Landare ederrak ditu aitak.» — El padre tiene plantas hermosas.",
+      "pistas": [
+        "Tiene raíz, tallo y hoja.",
+        "Y se compra en maceta."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-24",
+      "eu": "ortzia",
+      "es": "el cielo",
+      "nota": "El cielo, el firmamento. En el País Vasco francés, además, la tempestad, el rayo y el trueno. Y es el nombre del antiguo dios de los vascos.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ortzi-muga» es el horizonte: el límite del cielo.  «ortziko izarrak» — las estrellas del firmamento",
+      "pistas": [
+        "Está encima de todo.",
+        "Y antes fue un dios."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-25",
+      "eu": "txanda",
+      "es": "el turno",
+      "nota": "El turno, la vez. También la tanda o la vuelta, en el deporte.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Txanda hartu» es coger vez, y también pedir cita; «txandan», por turnos; y «txanda-pasa egin», perder el turno.  «Arrandegian txanda eskatzera noa.» — Voy a pedir la vez en la pescadería.",
+      "pistas": [
+        "Se pide al entrar en una tienda.",
+        "Y luego se espera."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-26",
+      "eu": "txikiteoa",
+      "es": "el txikiteo",
+      "nota": "La ronda de vasos pequeños de bar en bar. «Txikito» es el vaso pequeño, o medio vaso, de vino.",
+      "audio": "",
+      "partes": [],
+      "contexto": "Vale igual «poteo». Las dos son palabras de la calle, no de los papeles.",
+      "pistas": [
+        "Se hace de bar en bar.",
+        "Y en grupo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-27",
+      "eu": "lehorra",
+      "es": "seco",
+      "nota": "Seco, árido. De una persona, seco o adusto. De un vino, seco. Y de sustantivo, la tierra firme, lo contrario del mar.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Itsasoz eta lehorrez» es por mar y por tierra.  «Lehorrera heltzen den ontzia» — el barco que llega a tierra",
+      "pistas": [
+        "Se dice de la tierra sin agua.",
+        "Y de un vino blanco."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-28",
+      "eu": "salgai",
+      "es": "en venta",
+      "nota": "Dentro se ven «sal-», de «saldu» (vender), y «gai» (materia, objeto): lo que es objeto de venta.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "sal-",
+          "es": "vender"
+        },
+        {
+          "eu": "gai",
+          "es": "materia, objeto"
+        }
+      ],
+      "contexto": "De sustantivo y en plural, «salgaiak» son las mercancías: «salgai-trena» es el tren de mercancías.  «Etxea salgai dago.» — La casa está en venta.",
+      "pistas": [
+        "Se lee en un cartel, colgado de un balcón.",
+        "Dentro se ve «saldu», vender."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-29",
+      "eu": "izerdia",
+      "es": "el sudor",
+      "nota": "El sudor. Y la savia de las plantas. En sentido figurado, el trabajo y el esfuerzo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Izerdi-patsetan» es empapado de sudor, y «izerditan», sudando.  «nire izerdiz irabazitako dirua» — el dinero ganado con mi sudor",
+      "pistas": [
+        "Sale por la piel.",
+        "Y las plantas también tienen el suyo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-30",
+      "eu": "barrea",
+      "es": "la risa",
+      "nota": "La risa.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Barre egin» es reír, y «norbaiti barre egin», reírse de alguien. «Barre-algarak» son las carcajadas, y «barrez hesteak bota» —echar los intestinos de risa— es partirse.  «Barreari ezin eutsi.» — No poder aguantar la risa.",
+      "pistas": [
+        "Se oye desde lejos.",
+        "Y cuesta aguantarla."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "03-31",
+      "eu": "aurrera",
+      "es": "¡adelante!",
+      "nota": "Adelante, hacia delante. Como grito: «¡adelante!», «¡vamos!», «¡ánimo!».",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Aurrera egin» es avanzar, y también progresar. «Hemendik aurrera» es de aquí en adelante.  «Aurrera segitu zuen gelditu gabe.» — Siguió adelante sin detenerse.",
+      "pistas": [
+        "Se grita para animar.",
+        "Y dicho sin gritar, significa hacia delante."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-01",
+      "eu": "ados!",
+      "es": "¡de acuerdo!",
+      "nota": "«¡De acuerdo!», «¡conforme!». Y en el deporte, empatados: «39an ados» es empatados a treinta y nueve.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Ados naiz zurekin» es «estoy de acuerdo contigo», y «ados jarri», ponerse de acuerdo.  «Ados naiz zurekin.» — Estoy de acuerdo contigo.",
+      "pistas": [
+        "Es una respuesta corta.",
+        "La das cuando te proponen algo y te parece bien."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-02",
+      "eu": "haritza",
+      "es": "el roble",
+      "nota": "El roble. En Bizkaia, «haritz» vale además para la bellota, y antiguamente servía para cualquier árbol.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Haritz eroriari orok egur» es del roble caído, todos leña: hacer leña del árbol caído.  «Txerriek haritzak jaten dituzte.» — Los cerdos comen bellotas.",
+      "pistas": [
+        "Es un árbol, y aguanta siglos.",
+        "Y el de Gernika es un símbolo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-03",
+      "eu": "labea",
+      "es": "el horno",
+      "nota": "El horno: el de la cocina, el del pan y el de la industria.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Labe garaia» es el alto horno, y «mikrouhin-labea», el microondas.  «Oilaskoa labean erreta jan genuen.» — Comimos pollo asado al horno.",
+      "pistas": [
+        "Se calienta mucho.",
+        "Y dentro se asa."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-04",
+      "eu": "astoa",
+      "es": "el burro",
+      "nota": "El burro. También el caballete: el de pintar y el de dos patas con una tabla encima. Y de adjetivo, bruto o rudo dicho de alguien.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Asto-lana» es un trabajo que exige mucho esfuerzo.  «Ohola bi astoren gainean jarrita, mahai ederra duzu.» — Con la tabla sobre dos caballetes, tienes una mesa estupenda.",
+      "pistas": [
+        "Tiene cuatro patas y las orejas largas.",
+        "Y también se le dice a una persona."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-05",
+      "eu": "aberria",
+      "es": "la patria",
+      "nota": "La patria, la nación. Dentro se ve «herri», que es pueblo, país y tierra.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Aberri Eguna» es el día de la patria vasca, y «aberri ama», la madre patria.",
+      "pistas": [
+        "No es el mapa: es la tierra propia.",
+        "Dentro se ve «herri», pueblo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-06",
+      "eu": "hazia",
+      "es": "la semilla",
+      "nota": "La semilla. «Hazi» es además el verbo crecer y criar: la semilla es, justamente, lo que crece.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Hazia bota» es sembrar.  «eguzkitan hazten diren loreak» — las flores que crecen al sol",
+      "pistas": [
+        "Es pequeña, y se mete en la tierra.",
+        "Dentro se ve «hazi», crecer."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-07",
+      "eu": "biharamuna",
+      "es": "el día siguiente",
+      "nota": "Tiene tres caras: el día siguiente; en sentido figurado, el porvenir, lo que viene después; y la resaca, el malestar del día siguiente a una fiesta.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Biharamunean» es al día siguiente. Y «ez genuen biharamunaz pentsatzen» es «no pensábamos en el día siguiente», dicho del porvenir.  «Biharamun galanta dauka.» — Menuda resaca tiene.",
+      "pistas": [
+        "Es el día que viene detrás de otro.",
+        "Y después de una fiesta, a veces llega con dolor de cabeza."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-08",
+      "eu": "kaioa",
+      "es": "la gaviota",
+      "nota": "Ave palmípeda de la costa, grande, de pluma blanca y con el lomo y las alas grisáceos, que vive en grupo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Kaio beltza» es el gavión, el grande, y «kaio iluna», la gaviota sombría.  «kaioen garrasiak» — los chillidos de las gaviotas",
+      "pistas": [
+        "Es un pájaro, y chilla.",
+        "Y en el puerto hay muchas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-09",
+      "eu": "urrea",
+      "es": "el oro",
+      "nota": "El oro: el metal, la medalla y los oros de las cartas.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Urrezko eraztuna» es una sortija de oro, y «urrea balio izan», valer un potosí.  «bateko urrea» — as de oros",
+      "pistas": [
+        "Brilla, y pesa.",
+        "Y es uno de los cuatro palos de la baraja."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-10",
+      "eu": "eraikina",
+      "es": "el edificio",
+      "nota": "El edificio, la construcción. Dentro se ve «eraiki», construir.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Etxebizitza-eraikina» es un bloque de viviendas, y «industria-eraikina», una nave.  «eraikin publikoa» — edificio público",
+      "pistas": [
+        "Tiene paredes, pisos y tejado.",
+        "Dentro se ve «eraiki», construir."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-11",
+      "eu": "merkea",
+      "es": "barato",
+      "nota": "Barato, de bajo precio. Y en sentido figurado, lo que cuesta poco esfuerzo: «hitz merkeak» son palabras vacías.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Merke erosi eta garesti saldu» es comprar barato y vender caro, y «merke-zurrean», a bajo precio.  «Fruta merkea erosi du.» — Ha comprado fruta barata.",
+      "pistas": [
+        "Lo buscas al comprar.",
+        "Y también se dice de una palabra que no vale nada."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-12",
+      "eu": "prest",
+      "es": "listo, dispuesto",
+      "nota": "Listo, dispuesto, preparado.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Abiatzeko prest» es listos para partir. No cambia de forma: no lleva artículo detrás.  «abiatzeko prest» — listos para partir",
+      "pistas": [
+        "Vale para una persona, y también para la comida.",
+        "Quiere decir que no falta nada."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-13",
+      "eu": "mordoa",
+      "es": "el racimo",
+      "nota": "El racimo de uvas. Y de ahí, el montón, el grupo, la gran cantidad de algo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Diru mordoa» es un montón de dinero.  «Automobil horrek diru mordoa balio du.» — Ese coche cuesta un montón de dinero.",
+      "pistas": [
+        "Lo corta quien vendimia.",
+        "Y también vale para un montón de cualquier cosa."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-14",
+      "eu": "liburu-denda",
+      "es": "la librería",
+      "nota": "«Liburu» es libro y «denda», tienda: la tienda de libros. Va con guion.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "liburu",
+          "es": "libro"
+        },
+        {
+          "eu": "denda",
+          "es": "tienda"
+        }
+      ],
+      "contexto": "La biblioteca es otra cosa: «liburutegia», con «-tegi», el sufijo del sitio de algo.",
+      "pistas": [
+        "Es una tienda.",
+        "Pero no es la biblioteca."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-15",
+      "eu": "tximista",
+      "es": "el rayo",
+      "nota": "El rayo.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Tximista bezain azkar» es rápido como el rayo.  «Tximista bezain azkar joan zen.» — Se fue rápido como el rayo.",
+      "pistas": [
+        "Cae del cielo.",
+        "Y se ve antes de oírse."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-16",
+      "eu": "hitzordua",
+      "es": "la cita",
+      "nota": "«Hitz» es palabra y «ordu», hora: la hora dada de palabra, es decir, la cita.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "hitz",
+          "es": "palabra"
+        },
+        {
+          "eu": "ordu",
+          "es": "hora"
+        }
+      ],
+      "contexto": "«Hitzordua eskatu» es pedir hora, y «hitzordua eman», dar hora o citar a alguien.  «ezkutuko hitzordua» — cita secreta",
+      "pistas": [
+        "Se pone con alguien.",
+        "Dentro se ven «hitz» (palabra) y «ordu» (hora)."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-17",
+      "eu": "oroitzapena",
+      "es": "el recuerdo",
+      "nota": "El recuerdo. En plural, las memorias que alguien escribe. Dentro se ve «oroitu», acordarse.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«-en oroitzapenetan» es «en recuerdo de» alguien.  «haurtzaroko oroitzapenak» — los recuerdos de la niñez",
+      "pistas": [
+        "Queda de algo que pasó.",
+        "Dentro se ve «oroitu», acordarse."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-18",
+      "eu": "omenaldia",
+      "es": "el homenaje",
+      "nota": "Dentro se ven «omen» (fama, buen nombre) y «aldi» (tiempo, vez): el tiempo de la honra de alguien.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "omen",
+          "es": "fama, buen nombre"
+        },
+        {
+          "eu": "aldi",
+          "es": "tiempo, vez"
+        }
+      ],
+      "contexto": "El verbo es «omendu», homenajear. Y «omen» tiene otra vida como partícula: colada en una frase, significa «según parece».",
+      "pistas": [
+        "Se le hace a alguien.",
+        "Y suele haber discursos."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-19",
+      "eu": "erlea",
+      "es": "la abeja",
+      "nota": "La abeja.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Erle erregina» es la abeja reina, «erle langilea» la obrera, y «erle nagia» el zángano: literalmente, la abeja perezosa.  «erlearen burrunba» — el zumbido de las abejas",
+      "pistas": [
+        "Es pequeña, y zumba.",
+        "Y trabaja en grupo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-20",
+      "eu": "erreka",
+      "es": "el arroyo",
+      "nota": "El arroyo, el riachuelo. En el País Vasco francés, además, la zanja, el barranco o el valle.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Erreka jo» es, literalmente, dar en el arroyo: arruinarse. Y «errekan egon», estar en la ruina.  «errekak eta ibaiak» — los riachuelos y los ríos",
+      "pistas": [
+        "Lleva agua, pero no es un río grande.",
+        "Y también sirve para decir que alguien lo ha perdido todo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-21",
+      "eu": "aizkolaria",
+      "es": "el cortador de troncos",
+      "nota": "Quien corta troncos a hacha. También el leñador. Dentro se ven «aizkora» (hacha) y «-lari», el sufijo de quien se dedica a algo.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "aizkora",
+          "es": "hacha"
+        },
+        {
+          "eu": "-lari",
+          "es": "quien se dedica a eso"
+        }
+      ],
+      "contexto": "«Aizkora-proba» es la prueba de corte, y «aizkora-apustua», la apuesta.  «aizkolari-txapelketa» — campeonato de cortadores de troncos",
+      "pistas": [
+        "Compite de pie, encima de lo que corta.",
+        "Dentro se ve «aizkora», hacha."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-22",
+      "eu": "hezurra",
+      "es": "el hueso",
+      "nota": "El hueso. También la espina del pescado y el hueso de la fruta.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Hezur eta mami izan» —ser hueso y carne— es ser carne y uña, y «hezurretaraino bustita», calado hasta los huesos.  «gereziaren hezurra» — el hueso de la cereza",
+      "pistas": [
+        "Está debajo de todo lo demás.",
+        "Y el pescado también tiene."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-23",
+      "eu": "okerra",
+      "es": "torcido",
+      "nota": "Torcido, retorcido. De una persona, travieso o malo. De sustantivo, el error. Y además, tuerto.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Oker zaude» es estás equivocado, y «okerrera jo», ir a peor.  «Txapela oker zeraman.» — Llevaba la boina torcida.",
+      "pistas": [
+        "Se dice de lo que no está derecho.",
+        "Y de un niño que no para quieto."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-24",
+      "eu": "igerilekua",
+      "es": "la piscina",
+      "nota": "«Igeri» es nadando y «leku», sitio: el sitio donde se nada.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "igeri",
+          "es": "nadando"
+        },
+        {
+          "eu": "leku",
+          "es": "sitio"
+        }
+      ],
+      "contexto": "«Igerilaria» es quien nada, el nadador.  «Igerian ikasteko ikastaroak antolatu dituzte igerilekuan.» — Han organizado cursillos para aprender a nadar en la piscina.",
+      "pistas": [
+        "Está lleno de agua, y tiene calles.",
+        "Dentro se ve «leku», sitio."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-25",
+      "eu": "nahia",
+      "es": "el deseo",
+      "nota": "El deseo, la voluntad. También la ambición.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Nahi eta nahi ez» es a la fuerza, sin más remedio.  «Bere nahia betetzen lagundu zion.» — Le ayudó a cumplir su deseo.",
+      "pistas": [
+        "Está dentro, y empuja.",
+        "Y a veces se cumple."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-26",
+      "eu": "bakea",
+      "es": "la paz",
+      "nota": "La paz entre pueblos, y la paz como tranquilidad y sosiego.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Bakean utzi» es dejar en paz, y «bakeak egin», hacer las paces.  «Utz nazazu bakean!» — ¡Déjame en paz!",
+      "pistas": [
+        "Es lo contrario de la guerra.",
+        "Y lo que pides cuando quieren molestarte."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-27",
+      "eu": "ile-apaindegia",
+      "es": "la peluquería",
+      "nota": "«Ile» es pelo y «apaindegi», el salón de belleza, de «apaindu», arreglar o adornar: el sitio donde se arregla el pelo.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "ile",
+          "es": "pelo"
+        },
+        {
+          "eu": "apaindegi",
+          "es": "salón de belleza"
+        }
+      ],
+      "contexto": "Se escribe en dos piezas, con guion o separadas, nunca pegadas en una palabra.",
+      "pistas": [
+        "Se va con cita.",
+        "Dentro se ve «ile», pelo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-28",
+      "eu": "atsegina",
+      "es": "el placer",
+      "nota": "El placer, el gusto. Y de adjetivo, agradable: «lan atsegina» es un trabajo agradable.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Atsegin izan» es gustar o agradar, y «atseginez», con gusto.  «Lan atseginagoa nahi nuke.» — Querría un trabajo más agradable.",
+      "pistas": [
+        "Es lo que se siente cuando algo gusta.",
+        "Y también se dice de la cosa que gusta."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-29",
+      "eu": "gorostia",
+      "es": "el acebo",
+      "nota": "Árbol o arbusto de madera dura, con hojas brillantes de borde espinoso y frutos pequeños, redondos y rojos.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Gorosti-makila» es un palo de acebo —de los recios, por lo dura que es la madera— y «gorosti-alea», su baya.",
+      "pistas": [
+        "Es una planta de hoja perenne, y pincha.",
+        "Y da bolitas rojas."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "04-30",
+      "eu": "igela",
+      "es": "la rana",
+      "nota": "La rana.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Igel-hankak» son las ancas de rana, y «ur-igela», la rana verde.",
+      "pistas": [
+        "Salta, y vive cerca del agua.",
+        "Croa."
+      ],
+      "revisar": false
     },
     {
       "fecha": "05-07",
@@ -537,6 +1954,43 @@
       "pistas": [
         "Se hace con piedra, hacha y soga.",
         "Dentro se ven «herri» (pueblo) y «kirol» (deporte)."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-21",
+      "eu": "doan",
+      "es": "gratis",
+      "nota": "Gratis.",
+      "audio": "",
+      "partes": [],
+      "contexto": "Es un adverbio: no lleva artículo detrás ni cambia de forma. Con este sentido se oye también «debalde», pero es coloquial; y en el norte «debalde» significa justo otra cosa: en balde, en vano.  «sarrera doan» — entrada gratis",
+      "pistas": [
+        "Se lee en un cartel, y alegra.",
+        "No cuesta nada."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "06-21",
+      "eu": "gazta zaharra",
+      "es": "queso curado",
+      "nota": "«Gazta» es queso y «zahar», viejo: el queso curado, el que ha pasado tiempo.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "gazta",
+          "es": "queso"
+        },
+        {
+          "eu": "zahar",
+          "es": "viejo"
+        }
+      ],
+      "contexto": "En las etiquetas lo verás escrito «gazta ondua». Y «gazta», en lenguaje coloquial, es además la cabeza.",
+      "pistas": [
+        "Lo hay de oveja, de cabra y de vaca.",
+        "Y se llama así cuando ha pasado tiempo."
       ],
       "revisar": false
     },
