@@ -1912,6 +1912,90 @@
       "revisar": false
     },
     {
+      "fecha": "05-01",
+      "eu": "laster",
+      "es": "pronto, enseguida",
+      "nota": "Enseguida, pronto. De adjetivo, rápido o veloz. Y de sustantivo, la velocidad.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Laster arte!» es «¡hasta pronto!», y «ur-lasterra», la corriente de un río.  «laster dabilen zaldia» — un caballo que anda rápido",
+      "pistas": [
+        "Dice cuándo, no qué.",
+        "Y es poco tiempo."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-02",
+      "eu": "inurria",
+      "es": "la hormiga",
+      "nota": "La hormiga.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Inurri beltza» es la hormiga negra; «inurri gorria», la roja; y «inurri lehoia», la hormiga león, que no es hormiga.",
+      "pistas": [
+        "Es pequeñísima, y va en fila.",
+        "Y acarrea más de lo que pesa."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-03",
+      "eu": "odolkia",
+      "es": "la morcilla",
+      "nota": "La morcilla.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Tipula-odolkia» es la de cebolla, y «arroz-odolkia», la de arroz. Y «odolkiak ordainetan» —morcillas a cambio— es «donde las dan las toman».",
+      "pistas": [
+        "Se come, y viene de la matanza.",
+        "Lleva cebolla, o arroz."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-04",
+      "eu": "goizaldea",
+      "es": "la madrugada",
+      "nota": "La madrugada, el amanecer. Y también el este: el lado por donde se hace de día.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Goizaldeko loa» es el sueño de la madrugada.  «goizaldean argitzen duen izarra» — la estrella que brilla al amanecer",
+      "pistas": [
+        "Es la hora en que casi nadie está despierto.",
+        "Y además es un punto cardinal."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-05",
+      "eu": "ontzia",
+      "es": "el recipiente",
+      "nota": "El recipiente, la vasija. En plural, la vajilla. Y también el barco: al fin y al cabo, otra cosa que contiene.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Zakarrontzia» es el cubo de la basura; «ontzi-garbigailua», el lavavajillas; y «urpeko ontzia», el submarino.  «Sukaldean ontziak garbitzen ari da.» — Está en la cocina fregando la vajilla.",
+      "pistas": [
+        "Sirve para guardar algo dentro.",
+        "Y en plural, es lo que se friega."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "05-06",
+      "eu": "mailua",
+      "es": "el martillo",
+      "nota": "El martillo: el de clavar, el del oído, el del piano. Y el del antiguo deporte vasco de ese nombre.",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Mailu-arraina» es el pez martillo, y «mailu pneumatikoa», el martillo neumático.  «Iltze hau sartzeko mailua behar dut.» — Necesito el martillo para clavar este clavo.",
+      "pistas": [
+        "Sirve para clavar.",
+        "Y hubo un deporte que se llamaba así."
+      ],
+      "revisar": false
+    },
+    {
       "fecha": "05-07",
       "eu": "ogi beroa",
       "es": "pan caliente",
@@ -2014,6 +2098,20 @@
       "pistas": [
         "Es una flor, y está seca.",
         "Y se clava en la puerta de los caseríos."
+      ],
+      "revisar": false
+    },
+    {
+      "fecha": "07-10",
+      "eu": "hautsa",
+      "es": "el polvo",
+      "nota": "El polvo. En plural, los polvos de maquillaje. Vale también para la ceniza, aunque la palabra propia de la ceniza es «errautsa».",
+      "audio": "",
+      "partes": [],
+      "contexto": "«Hauts-eguna» es, en Bizkaia, el miércoles de ceniza.  «tabako-hautsa» — tabaco en polvo",
+      "pistas": [
+        "Se acumula sin que nadie lo traiga.",
+        "Y también es lo que queda del fuego."
       ],
       "revisar": false
     },
@@ -2736,22 +2834,31 @@
       "partes": [],
       "contexto": "«Izotz zuri» es la escarcha; «izotz-kandela», el carámbano que cuelga del alero.",
       "pistas": [
-        "Es agua que se ha parado.",
+        "Es frío, y resbala.",
         "Hay que rascarlo del cristal del coche."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-02",
-      "eu": "gizonak",
-      "es": "los hombres",
-      "nota": "«Gizona» es un hombre; «gizonak», los hombres.",
-      "audio": "palabras-del-dia/gizonak.mp3",
-      "partes": [],
-      "contexto": "En registro popular vale además para «marido».",
+      "eu": "elurtea",
+      "es": "la nevada",
+      "nota": "La nevada, y también la temporada de nieves. Es «elur», la nieve, con «-te», que habla de un tiempo de algo: «gosete» es una época de hambre.",
+      "audio": "",
+      "partes": [
+        {
+          "eu": "elur",
+          "es": "nieve"
+        },
+        {
+          "eu": "-te",
+          "es": "tiempo de…"
+        }
+      ],
+      "contexto": "«Elurte handia bota du» es «ha caído una fuerte nevada».  «Aspaldian ez dugu honelako elurterik ikusi.» — Hace mucho que no vemos una nevada como esta.",
       "pistas": [
-        "Son personas.",
-        "La otra mitad del mundo."
+        "Llega con el frío, y a veces corta las carreteras del monte.",
+        "Cuando termina, todo está blanco."
       ],
       "revisar": true
     },
@@ -2777,10 +2884,10 @@
       ],
       "contexto": "La verás en los carteles de aquí, donde todo va escrito en dos lenguas.",
       "pistas": [
-        "Se dice de una persona, y también de un cartel.",
-        "Tiene que ver con hablar dos."
+        "Tiene que ver con hablar.",
+        "Y se dice de una persona, y también de un cartel."
       ],
-      "revisar": true
+      "revisar": false
     },
     {
       "fecha": "12-04",
